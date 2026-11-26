@@ -339,7 +339,7 @@ p{text-wrap:pretty}
 .svc-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
 .svc-links a{display:inline-flex;gap:6px;align-items:center;padding:8px 16px;border-radius:var(--pill);border:1px solid rgba(14,31,77,.18);color:var(--navy);font-size:.9rem;font-weight:700;text-decoration:none;transition:background .3s,border-color .3s,color .3s}
 .svc-links a:hover{background:var(--navy);border-color:var(--navy);color:#fff}
-.svc-links a:focus-visible,.comm-btn:focus-visible,.memo-copy:focus-visible{outline:2px solid var(--sky);outline-offset:3px}
+.svc-links a:focus-visible,.comm-btn:focus-visible{outline:2px solid var(--sky);outline-offset:3px}
 .community{padding-bottom:0}
 .comm-box{display:flex;align-items:center;justify-content:space-between;gap:24px 40px;flex-wrap:wrap;background:var(--card);border-radius:var(--r-lg);box-shadow:var(--sh-sm);padding:32px clamp(24px,4vw,48px)}
 .comm-text{min-width:0;flex:1 1 320px}
@@ -347,16 +347,37 @@ p{text-wrap:pretty}
 .comm-desc{color:var(--ink-2);font-size:.95rem;line-height:1.8;margin:0}
 .comm-btn{background:transparent;color:var(--navy);border:1.5px solid var(--navy)}
 .comm-btn:hover{background:var(--navy);color:#fff}
-.memo{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px 40px;align-items:center;margin-top:40px;padding:28px 32px;border-radius:var(--r-lg);background:rgba(255,255,255,.07)}
-.memo-title .nw{display:inline-block}
-.memo-title{font-size:1.1rem;font-weight:700;margin:0 0 14px;color:#fff}
-.memo-list{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0}
-.memo-list li{padding:6px 14px;border-radius:var(--pill);background:rgba(255,255,255,.12);font-size:.92rem;color:#fff}
-.memo-r{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:flex-end;max-width:420px}
-.memo-copy{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.55);cursor:pointer}
-.memo-copy:hover{border-color:#fff;background:rgba(255,255,255,.1)}
-.memo-hint{flex-basis:100%;text-align:right;font-size:.85rem;color:rgba(255,255,255,.72);margin:0}
-@media (max-width:760px){.memo{grid-template-columns:1fr;padding:24px 20px}.memo-r{justify-content:flex-start;max-width:none}.memo-r .btn{flex:1 1 100%;text-align:center}.memo-hint{text-align:left}.comm-btn{width:100%;text-align:center}}
+@media (max-width:760px){.comm-btn{width:100%;text-align:center}}
+/* 需求小表單：五組欄位，深藍底上的半透明輸入框 */
+.inq{margin-top:40px;padding:32px clamp(20px,3vw,36px) 28px;border-radius:var(--r-lg);background:rgba(255,255,255,.07);display:flex;flex-direction:column;gap:6px}
+.inq-head{margin-bottom:14px}
+.inq-title{font-size:1.15rem;font-weight:700;color:#fff;margin:0 0 6px}
+.inq-title .nw{display:inline-block}
+.inq-sub{font-size:.92rem;color:rgba(255,255,255,.75);margin:0;line-height:1.8}
+.inq-g{border:0;border-top:1px solid rgba(255,255,255,.12);margin:0;padding:16px 0;display:grid;grid-template-columns:104px minmax(0,1fr);gap:8px 20px;align-items:start}
+.inq-g legend{float:left;padding:0;font-weight:700;color:var(--gold);font-size:.98rem;padding-top:10px}
+.inq-row{display:flex;flex-wrap:wrap;gap:12px 16px;min-width:0}
+.inq-f{display:flex;flex-direction:column;gap:6px;flex:1 1 180px;min-width:0}
+.inq-f.full{flex-basis:100%}
+.inq .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.inq-f>span{font-size:.85rem;color:rgba(255,255,255,.8)}
+.inq input[type=text],.inq textarea{font:inherit;font-size:1rem;color:#fff;background:rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.26);border-radius:14px;padding:11px 14px;width:100%;min-width:0}
+.inq textarea{resize:vertical;line-height:1.6}
+.inq input::placeholder,.inq textarea::placeholder{color:#C3CEF0;opacity:1}
+.inq input[type=text]:focus,.inq textarea:focus{outline:2px solid var(--sky);outline-offset:1px;border-color:transparent}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chips label{position:relative}
+.chips input{position:absolute;opacity:0;width:1px;height:1px}
+.chips span{display:inline-block;padding:9px 16px;border-radius:var(--pill);border:1px solid rgba(255,255,255,.28);color:#fff;font-size:.95rem;cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.chips input:checked+span{background:#fff;color:var(--navy);border-color:#fff;font-weight:700}
+.chips input:focus-visible+span{outline:2px solid var(--sky);outline-offset:2px}
+.inq-act{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;margin-top:14px}
+.inq-act .btn{border:0;cursor:pointer}
+.inq-skip{color:rgba(255,255,255,.85);font-size:.95rem;text-underline-offset:4px}
+.inq-skip:hover{color:#fff}
+.inq-hint{margin:0;font-size:.9rem;color:rgba(255,255,255,.8);min-height:1.2em}
+.inq-out{font:inherit;font-size:.95rem;color:var(--navy);background:#fff;border:0;border-radius:14px;padding:14px;width:100%;line-height:1.7}
+@media (max-width:760px){.inq-g{grid-template-columns:1fr;gap:6px}.inq-g legend{padding-top:0;margin-bottom:6px}.inq-act .btn{width:100%;text-align:center}.inq-f{flex-basis:100%}.inq-f.half{flex:1 1 calc(50% - 8px)}}
 </style>
 </head>
 <body>
@@ -498,17 +519,50 @@ p{text-wrap:pretty}
 <section class="sec" id="contact">
   <div class="sec-label">Contact</div>
   <h2 class="sec-title">立即<span>聯絡</span>我們</h2>
-  <div class="memo">
-    <div class="memo-l">
-      <h3 class="memo-title">LINE 諮詢時提供以下資訊，<span class="nw">即可快速為您報價</span></h3>
-      <ul class="memo-list"><li>目的地</li><li>出發日期／天數</li><li>人數（大人／小孩）</li><li>每人預算</li><li>特殊需求</li></ul>
+  <form class="inq" id="inq" novalidate>
+    <div class="inq-head">
+      <h3 class="inq-title">填寫旅遊需求，<span class="nw">一鍵帶入 LINE 諮詢</span></h3>
+      <p class="inq-sub">按下按鈕後，需求會自動整理並複製，同時開啟 LINE，貼上即可送出。尚未確定的項目可以留空。</p>
     </div>
-    <div class="memo-r">
-      <button type="button" class="btn memo-copy" id="memo-copy">複製諮詢範本</button>
-      <a href="https://line.me/ti/p/7Lmq5-BJrV" class="btn btn-gold">LINE 即時諮詢</a>
-      <p class="memo-hint" id="memo-hint" aria-live="polite">複製後貼到 LINE 對話框，填寫內容即可。</p>
+    <fieldset class="inq-g">
+      <legend>目的地</legend>
+      <div class="inq-row"><label class="inq-f full"><span class="sr">目的地</span><input id="q-dest" type="text" placeholder="例：大阪、北海道、峇里島" autocomplete="off"></label></div>
+    </fieldset>
+    <fieldset class="inq-g">
+      <legend>日期</legend>
+      <div class="inq-row">
+        <label class="inq-f"><span>出發區間</span><input id="q-when" type="text" placeholder="例：3 月中旬、2/10–2/20" autocomplete="off"></label>
+        <label class="inq-f"><span>天數</span><input id="q-days" type="text" placeholder="例：5 天 4 夜" autocomplete="off"></label>
+        <div class="inq-f" role="radiogroup" aria-labelledby="l-wk"><span id="l-wk">卡週末</span><div class="chips">
+          <label><input type="radio" name="q-wk" value="是"><span>是</span></label><label><input type="radio" name="q-wk" value="否"><span>否</span></label><label><input type="radio" name="q-wk" value="都可以"><span>都可以</span></label></div></div>
+      </div>
+    </fieldset>
+    <fieldset class="inq-g">
+      <legend>人數</legend>
+      <div class="inq-row">
+        <label class="inq-f half"><span>大人</span><input id="q-adult" type="text" inputmode="numeric" placeholder="例：2" autocomplete="off"></label>
+        <label class="inq-f half"><span>小孩（請附年齡）</span><input id="q-kid" type="text" placeholder="例：1 位 6 歲" autocomplete="off"></label>
+      </div>
+    </fieldset>
+    <fieldset class="inq-g">
+      <legend>預算</legend>
+      <div class="inq-row">
+        <label class="inq-f"><span>每人預算</span><input id="q-budget" type="text" placeholder="例：3 萬以內" autocomplete="off"></label>
+        <div class="inq-f" role="radiogroup" aria-labelledby="l-lcc"><span id="l-lcc">可搭廉航</span><div class="chips">
+          <label><input type="radio" name="q-lcc" value="是"><span>是</span></label><label><input type="radio" name="q-lcc" value="否"><span>否</span></label><label><input type="radio" name="q-lcc" value="都可以"><span>都可以</span></label></div></div>
+      </div>
+    </fieldset>
+    <fieldset class="inq-g">
+      <legend>特殊需求</legend>
+      <div class="inq-row"><label class="inq-f full"><span class="sr">特殊需求</span><textarea id="q-note" rows="2" placeholder="例：長輩同行、想住環球影城附近、需要包車"></textarea></label></div>
+    </fieldset>
+    <div class="inq-act">
+      <button type="submit" class="btn btn-gold" id="inq-go">複製並開啟 LINE</button>
+      <a class="inq-skip" href="https://line.me/ti/p/7Lmq5-BJrV">不填寫，直接 LINE 諮詢</a>
     </div>
-  </div>
+    <p class="inq-hint" id="inq-hint" aria-live="polite"></p>
+    <textarea class="inq-out" id="inq-out" rows="9" readonly hidden aria-label="整理好的需求訊息"></textarea>
+  </form>
   <div class="contact-grid">
     <div class="c-item gc"><div class="ibox"><svg viewBox="0 0 24 24"><path d="M21 11.5C21 16.19 16.97 20 12 20c-1.4 0-2.73-.3-3.9-.84L3 21l1.5-4.5A8.38 8.38 0 0 1 3 11.5C3 6.81 7.03 3 12 3s9 3.81 9 8.5z"/><line x1="8" y1="11.5" x2="8.01" y2="11.5"/><line x1="12" y1="11.5" x2="12.01" y2="11.5"/><line x1="16" y1="11.5" x2="16.01" y2="11.5"/></svg></div><div class="c-label">LINE</div><div class="c-val"><a href="https://line.me/ti/p/7Lmq5-BJrV">howard790518</a></div></div>
     <div class="c-item gc"><div class="ibox"><svg viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><circle cx="12" cy="17" r="1"/></svg></div><div class="c-label">手機</div><div class="c-val"><a href="tel:0958646332">0958-646-332</a></div></div>
@@ -530,10 +584,26 @@ p{text-wrap:pretty}
 </footer>
 
 <script>
-(function(){var b=document.getElementById('memo-copy'),h=document.getElementById('memo-hint');if(!b)return;
-var t='【旅遊諮詢】\n目的地：\n出發日期／天數：\n人數（大人／小孩）：\n每人預算：\n特殊需求：';
-var done=function(){h.textContent='已複製，請貼到 LINE 對話框填寫。'};
-var fail=function(){h.textContent='無法自動複製，請手動複製：'+t.replace(/\n/g,' ')};
-b.addEventListener('click',function(){try{navigator.clipboard.writeText(t).then(done,fail)}catch(e){fail()}});})();
+(function(){
+var f=document.getElementById('inq');if(!f)return;
+var LINE='https://line.me/ti/p/7Lmq5-BJrV',hint=document.getElementById('inq-hint'),out=document.getElementById('inq-out');
+function v(id){var e=document.getElementById(id);return e?e.value.trim():''}
+function r(n){var e=f.querySelector('input[name="'+n+'"]:checked');return e?e.value:''}
+function msg(){
+  var a=v('q-adult'),k=v('q-kid'),ppl=(a||k)?('大人 '+(a||'未定')+'／小孩 '+(k||'無')):'未定';
+  return ['【旅遊諮詢】','目的地：'+(v('q-dest')||'未定'),'出發區間：'+(v('q-when')||'未定'),'天數：'+(v('q-days')||'未定'),
+    '卡週末：'+(r('q-wk')||'未定'),'人數：'+ppl,'每人預算：'+(v('q-budget')||'未定'),'廉航：'+(r('q-lcc')||'未定'),'特殊需求：'+(v('q-note')||'無')].join('\n');
+}
+function manual(t){out.value=t;out.hidden=false;out.focus();out.select();
+  hint.innerHTML='';hint.append('瀏覽器不允許自動複製，請複製下方文字後，');
+  var l=document.createElement('a');l.href=LINE;l.textContent='開啟 LINE';l.style.color='#fff';hint.append(l);hint.append('貼上送出。');}
+f.addEventListener('submit',function(e){
+  e.preventDefault();var t=msg();
+  try{navigator.clipboard.writeText(t).then(function(){
+    out.hidden=true;hint.textContent='已複製，正在開啟 LINE，請在對話框貼上送出。';
+    setTimeout(function(){location.href=LINE},600);
+  },function(){manual(t)})}catch(err){manual(t)}
+});
+})();
 </script>
 </body></html>
