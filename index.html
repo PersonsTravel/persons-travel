@@ -334,6 +334,29 @@ p{text-wrap:pretty}
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;transition:none!important}
   }
+
+/* ── 服務卡證照連結／LINE 社群橫條／LINE 諮詢範本（2026-11 T-10） ── */
+.svc-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.svc-links a{display:inline-flex;gap:6px;align-items:center;padding:8px 16px;border-radius:var(--pill);border:1px solid rgba(14,31,77,.18);color:var(--navy);font-size:.9rem;font-weight:700;text-decoration:none;transition:background .3s,border-color .3s,color .3s}
+.svc-links a:hover{background:var(--navy);border-color:var(--navy);color:#fff}
+.svc-links a:focus-visible,.comm-btn:focus-visible,.memo-copy:focus-visible{outline:2px solid var(--sky);outline-offset:3px}
+.community{padding-bottom:0}
+.comm-box{display:flex;align-items:center;justify-content:space-between;gap:24px 40px;flex-wrap:wrap;background:var(--card);border-radius:var(--r-lg);box-shadow:var(--sh-sm);padding:32px clamp(24px,4vw,48px)}
+.comm-text{min-width:0;flex:1 1 320px}
+.comm-title{font-size:1.25rem;font-weight:700;color:var(--navy);margin:0 0 6px}
+.comm-desc{color:var(--ink-2);font-size:.95rem;line-height:1.8;margin:0}
+.comm-btn{background:transparent;color:var(--navy);border:1.5px solid var(--navy)}
+.comm-btn:hover{background:var(--navy);color:#fff}
+.memo{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px 40px;align-items:center;margin-top:40px;padding:28px 32px;border-radius:var(--r-lg);background:rgba(255,255,255,.07)}
+.memo-title .nw{display:inline-block}
+.memo-title{font-size:1.1rem;font-weight:700;margin:0 0 14px;color:#fff}
+.memo-list{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0}
+.memo-list li{padding:6px 14px;border-radius:var(--pill);background:rgba(255,255,255,.12);font-size:.92rem;color:#fff}
+.memo-r{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:flex-end;max-width:420px}
+.memo-copy{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.55);cursor:pointer}
+.memo-copy:hover{border-color:#fff;background:rgba(255,255,255,.1)}
+.memo-hint{flex-basis:100%;text-align:right;font-size:.85rem;color:rgba(255,255,255,.72);margin:0}
+@media (max-width:760px){.memo{grid-template-columns:1fr;padding:24px 20px}.memo-r{justify-content:flex-start;max-width:none}.memo-r .btn{flex:1 1 100%;text-align:center}.memo-hint{text-align:left}.comm-btn{width:100%;text-align:center}}
 </style>
 </head>
 <body>
@@ -386,7 +409,7 @@ p{text-wrap:pretty}
   <div class="svc-grid">
     <div class="svc-card gc"><div class="svc-num">01</div><div class="svc-name">客製化行程</div><p class="svc-desc">提供完整旅遊建議，自由行機票 / 飯店、客製化包團，從五人精緻小團到百人員工旅遊，一站式打造最完善體驗。</p><div class="svc-icon"><svg viewBox="0 0 24 24"><path d="M22 2L11 13"/><path d="M22 2L15 22l-4-9-9-4 20-7z"/></svg></div></div>
     <div class="svc-card gc"><div class="svc-num">02</div><div class="svc-name">代理團體行程</div><p class="svc-desc">優質服務搭配具競爭力的價格，代理雄獅、可樂、東南等各大旅行社精選團體行程，安心出遊首選。</p><div class="svc-icon"><svg viewBox="0 0 24 24"><circle cx="9" cy="7" r="3"/><path d="M3 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"/><circle cx="17" cy="7" r="2"/><path d="M21 21v-2a3 3 0 0 0-2-2.83"/></svg></div></div>
-    <div class="svc-card gc"><div class="svc-num">03</div><div class="svc-name">護照及簽證辦理</div><p class="svc-desc">提供護照、台胞證、電子簽等代辦服務，省時省力，讓您出行無憂。</p><div class="svc-icon"><svg viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="2"/><circle cx="12" cy="13" r="2.5"/><path d="M8 7h5"/></svg></div></div>
+    <div class="svc-card gc"><div class="svc-num">03</div><div class="svc-name">護照及簽證辦理</div><p class="svc-desc">提供護照、台胞證、電子簽等代辦服務，省時省力，讓您出行無憂。</p><div class="svc-links"><a href="passport/">護照須知<span aria-hidden="true">→</span></a><a href="mtp/">台胞證須知<span aria-hidden="true">→</span></a></div><div class="svc-icon"><svg viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="2"/><circle cx="12" cy="13" r="2.5"/><path d="M8 7h5"/></svg></div></div>
   </div>
 </section>
 
@@ -462,9 +485,30 @@ p{text-wrap:pretty}
   </div>
 </section>
 
+<section class="sec community" aria-label="LINE 社群">
+  <div class="comm-box">
+    <div class="comm-text">
+      <h2 class="comm-title">昊昊旅遊推薦團</h2>
+      <p class="comm-desc">精選團體行程與優惠機票，第一時間在 LINE 社群公告；想先了解行情，歡迎加入。</p>
+    </div>
+    <a class="btn comm-btn" href="https://line.me/ti/g2/rCnWWrXVJ0GzeaP7WMc6xzpjP1_yRmU4eNcdHg?utm_source=invitation&amp;utm_medium=link_copy&amp;utm_campaign=default">加入 LINE 社群</a>
+  </div>
+</section>
+
 <section class="sec" id="contact">
   <div class="sec-label">Contact</div>
   <h2 class="sec-title">立即<span>聯絡</span>我們</h2>
+  <div class="memo">
+    <div class="memo-l">
+      <h3 class="memo-title">LINE 諮詢時提供以下資訊，<span class="nw">即可快速為您報價</span></h3>
+      <ul class="memo-list"><li>目的地</li><li>出發日期／天數</li><li>人數（大人／小孩）</li><li>每人預算</li><li>特殊需求</li></ul>
+    </div>
+    <div class="memo-r">
+      <button type="button" class="btn memo-copy" id="memo-copy">複製諮詢範本</button>
+      <a href="https://line.me/ti/p/7Lmq5-BJrV" class="btn btn-gold">LINE 即時諮詢</a>
+      <p class="memo-hint" id="memo-hint" aria-live="polite">複製後貼到 LINE 對話框，填寫內容即可。</p>
+    </div>
+  </div>
   <div class="contact-grid">
     <div class="c-item gc"><div class="ibox"><svg viewBox="0 0 24 24"><path d="M21 11.5C21 16.19 16.97 20 12 20c-1.4 0-2.73-.3-3.9-.84L3 21l1.5-4.5A8.38 8.38 0 0 1 3 11.5C3 6.81 7.03 3 12 3s9 3.81 9 8.5z"/><line x1="8" y1="11.5" x2="8.01" y2="11.5"/><line x1="12" y1="11.5" x2="12.01" y2="11.5"/><line x1="16" y1="11.5" x2="16.01" y2="11.5"/></svg></div><div class="c-label">LINE</div><div class="c-val"><a href="https://line.me/ti/p/7Lmq5-BJrV">howard790518</a></div></div>
     <div class="c-item gc"><div class="ibox"><svg viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><circle cx="12" cy="17" r="1"/></svg></div><div class="c-label">手機</div><div class="c-val"><a href="tel:0958646332">0958-646-332</a></div></div>
@@ -480,9 +524,16 @@ p{text-wrap:pretty}
     <div><div class="footer-brand">PERSONS TRAVEL · 百聖旅行社有限公司</div><div class="footer-reg">負責人：徐岑 ｜ 交觀甲0657號 ｜ 品保(北)0295號 ｜ 統編：23149291</div></div>
   </div>
   <div style="text-align:right;font-size:.64rem">
-    <a href="https://colossal-calendula-6de.notion.site/171edf1e385a48cb87a790d99219d167" style="color:var(--gray);text-decoration:none;margin-right:14px">護照辦理</a>
-    <a href="https://colossal-calendula-6de.notion.site/391e59efacf74b2ab594634aeb4cd358" style="color:var(--gray);text-decoration:none">台胞證辦理</a>
+    <a href="passport/" style="color:var(--gray);text-decoration:none;margin-right:14px">護照辦理</a>
+    <a href="mtp/" style="color:var(--gray);text-decoration:none">台胞證辦理</a>
   </div>
 </footer>
 
+<script>
+(function(){var b=document.getElementById('memo-copy'),h=document.getElementById('memo-hint');if(!b)return;
+var t='【旅遊諮詢】\n目的地：\n出發日期／天數：\n人數（大人／小孩）：\n每人預算：\n特殊需求：';
+var done=function(){h.textContent='已複製，請貼到 LINE 對話框填寫。'};
+var fail=function(){h.textContent='無法自動複製，請手動複製：'+t.replace(/\n/g,' ')};
+b.addEventListener('click',function(){try{navigator.clipboard.writeText(t).then(done,fail)}catch(e){fail()}});})();
+</script>
 </body></html>
