@@ -191,5 +191,17 @@ footer{max-width:var(--wrap);margin:72px auto 0;padding:36px 6% 44px;display:fle
   </div>
   <div class="footer-links"><a href="../passport/">護照辦理</a><a href="../mtp/" aria-current="page">台胞證辦理</a></div>
 </footer>
+<script>
+/* LINE 點擊追蹤（GA4 事件）：line_chat_click＝LINE 一對一諮詢、line_community_click＝LINE 社群、line_inquiry_form＝送出旅遊需求表單 */
+(function(){
+function send(name,p){if(typeof gtag==='function'){p=p||{};p.page=location.pathname;p.transport_type='beacon';gtag('event',name,p)}}
+document.addEventListener('click',function(e){
+  var a=e.target.closest&&e.target.closest('a[href*="line.me"]');if(!a)return;
+  var sec=a.closest('section,nav,footer,header'),where=sec?(sec.id||sec.className||sec.tagName).toString().split(' ')[0]:'';
+  send(a.href.indexOf('/ti/g2/')>-1?'line_community_click':'line_chat_click',{link_location:where,link_text:(a.textContent||'').trim().slice(0,40)});
+},true);
+var f=document.getElementById('inq');if(f)f.addEventListener('submit',function(){send('line_inquiry_form',{dest:((document.getElementById('q-dest')||{}).value||'').trim().slice(0,40)})},true);
+})();
+</script>
 </body>
 </html>
