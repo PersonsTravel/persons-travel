@@ -28,6 +28,94 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "百聖旅行社是合法旅行社嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "是。百聖旅行社有限公司 1989 年成立，是交通部觀光署核准的甲種旅行社（交觀甲0657號），也是品保協會會員（品保(北)0295號），統編 23149291。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "可以幫忙安排哪些旅遊？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "客製化行程（自由行機票＋飯店、包團）、家族旅遊、蜜月、員工旅遊（五人小團到百人員旅），也代理雄獅、可樂、東南、旅天下等旅行社的團體行程，另有企業差旅與機票抽獎活動規劃。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "怎麼詢價？多久回覆？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "用 LINE（ID：howard790518）告訴我們目的地、日期、人數和預算，越詳細越快。需求清楚的話，通常當天就會回覆完整報價。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "人數不多也可以找你們嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "可以。從一張機票、兩人蜜月到百人員旅都能服務；十人以上自由行的主辦人，最適合把報價整合和細節協調交給我們。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "跟團和找你們訂有什麼不同？價格會比較貴嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "代理團體行程的價格和原旅行社相同，但會提供優惠給旅客；且我們會一對一幫你比較各家行程，出發前後有問題也直接找我們處理。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "護照代辦要多久？多少錢？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "大人 1,900 元、未滿 14 歲 1,500 元；急件加 900 元。普通件 12+1 天、急件 3+1 天。所需文件見「辦護照須知」頁。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "台胞證代辦要多久？多少錢？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "一般件 1,900 元、7 個工作天；急件 2,600 元、5 個工作天（回件以快遞為主）。所需文件見「辦台胞證須知」頁。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "役男可以出國嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "年滿 19 歲的役男，出境前要先申請短期出境，可在內政部役政署網站線上申請；「辦護照須知」頁有連結。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "公司在哪裡？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "台北市中山區復興北路 60 號 12 樓之1，電話 (02) 2523-1595。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "付款方式有哪些？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "匯款、刷卡、現金都可以。"
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
   "@type": "TravelAgency",
   "@id": "https://www.personstravel.com/#organization",
   "name": "百聖旅行社有限公司",
@@ -445,6 +533,14 @@ p{text-wrap:pretty}
 .inq-hint{margin:0;font-size:.9rem;color:rgba(255,255,255,.8);min-height:1.2em}
 .inq-out{font:inherit;font-size:.95rem;color:var(--navy);background:#fff;border:0;border-radius:14px;padding:14px;width:100%;line-height:1.7}
 @media (max-width:760px){.inq-g{grid-template-columns:1fr;gap:6px}.inq-g legend{padding-top:0;margin-bottom:6px}.inq-act .btn{width:100%;text-align:center}.inq-f{flex-basis:100%}.inq-f.half{flex:1 1 calc(50% - 8px)}}
+.faq-list{display:flex;flex-direction:column;gap:12px;margin-top:24px}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:var(--r-md);box-shadow:var(--sh-sm);overflow:hidden}
+.faq-item summary{cursor:pointer;list-style:none;padding:18px 52px 18px 22px;font-weight:700;color:var(--navy);position:relative;line-height:1.5}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:"+";position:absolute;right:22px;top:50%;transform:translateY(-50%);font-size:1.4rem;color:var(--blue);transition:transform .2s var(--ease)}
+.faq-item[open] summary::after{transform:translateY(-50%) rotate(45deg)}
+.faq-item p{padding:0 22px 20px;color:var(--ink-2);line-height:1.8}
+.faq-item a{color:var(--blue);text-decoration:underline}
 </style>
 </head>
 <body>
@@ -580,6 +676,23 @@ p{text-wrap:pretty}
       <p class="comm-desc">精選團體行程與優惠機票，第一時間在 LINE 社群公告；想先了解行情，歡迎加入。</p>
     </div>
     <a class="btn comm-btn" href="https://line.me/ti/g2/rCnWWrXVJ0GzeaP7WMc6xzpjP1_yRmU4eNcdHg?utm_source=invitation&amp;utm_medium=link_copy&amp;utm_campaign=default">加入 LINE 社群</a>
+  </div>
+</section>
+
+<section class="sec faq" id="faq">
+  <div class="sec-label">FAQ</div>
+  <h2 class="sec-title">常見<span>問題</span></h2>
+  <div class="faq-list">
+    <details class="faq-item"><summary>百聖旅行社是合法旅行社嗎？</summary><p>是。百聖旅行社有限公司 1989 年成立，是交通部觀光署核准的甲種旅行社（交觀甲0657號），也是品保協會會員（品保(北)0295號），統編 23149291。</p></details>
+    <details class="faq-item"><summary>可以幫忙安排哪些旅遊？</summary><p>客製化行程（自由行機票＋飯店、包團）、家族旅遊、蜜月、員工旅遊（五人小團到百人員旅），也代理雄獅、可樂、東南、旅天下等旅行社的團體行程，另有企業差旅與機票抽獎活動規劃。</p></details>
+    <details class="faq-item"><summary>怎麼詢價？多久回覆？</summary><p>用 LINE（ID：howard790518）告訴我們目的地、日期、人數和預算，越詳細越快。需求清楚的話，通常當天就會回覆完整報價。</p></details>
+    <details class="faq-item"><summary>人數不多也可以找你們嗎？</summary><p>可以。從一張機票、兩人蜜月到百人員旅都能服務；十人以上自由行的主辦人，最適合把報價整合和細節協調交給我們。</p></details>
+    <details class="faq-item"><summary>跟團和找你們訂有什麼不同？價格會比較貴嗎？</summary><p>代理團體行程的價格和原旅行社相同，但會提供優惠給旅客；且我們會一對一幫你比較各家行程，出發前後有問題也直接找我們處理。</p></details>
+    <details class="faq-item"><summary>護照代辦要多久？多少錢？</summary><p>大人 1,900 元、未滿 14 歲 1,500 元；急件加 900 元。普通件 12+1 天、急件 3+1 天。所需文件見<a href="/passport/">「辦護照須知」</a>頁。</p></details>
+    <details class="faq-item"><summary>台胞證代辦要多久？多少錢？</summary><p>一般件 1,900 元、7 個工作天；急件 2,600 元、5 個工作天（回件以快遞為主）。所需文件見<a href="/mtp/">「辦台胞證須知」</a>頁。</p></details>
+    <details class="faq-item"><summary>役男可以出國嗎？</summary><p>年滿 19 歲的役男，出境前要先申請短期出境，可在內政部役政署網站線上申請；<a href="/passport/">「辦護照須知」</a>頁有連結。</p></details>
+    <details class="faq-item"><summary>公司在哪裡？</summary><p>台北市中山區復興北路 60 號 12 樓之1，電話 (02) 2523-1595。</p></details>
+    <details class="faq-item"><summary>付款方式有哪些？</summary><p>匯款、刷卡、現金都可以。</p></details>
   </div>
 </section>
 
