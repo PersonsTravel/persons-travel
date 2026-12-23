@@ -1025,7 +1025,7 @@ function openTicket(id,date,more,d){
     h+='</details>';
   }else{
     /* 第一層：哪裡＋幾天＋價格 → 標籤 → 航空與去回程航班 → 需求單／行李 → 更多 */
-    h+='<div class="d-head">'+where+'<div class="pp num">'+money(f.price)+(f.prevPrice>f.price?'<small class="save">比上週便宜 '+money(f.prevPrice-f.price)+'</small>':'')+'</div></div>'
+    h+='<div class="d-head">'+where+'<div class="pp num">'+money(f.price)+(f.prevPrice>f.price?'<small class="save">'+(f.priceCut?'降價 ':'比上週便宜 ')+money(f.prevPrice-f.price)+'</small>':'')+'</div></div>'
      +'<div class="d-when" id="d-title">'+esc(mdw(f.date))+' 去 → '+esc(mdw(x.ret))+' 回<small>'+esc(b.from+'出發'+(holName(f.date)?' · '+holName(f.date)+'出發':''))+'</small></div>'
      +'<div class="d-tags">'+tags+'</div>'
      +'<div class="d-air"><div class="an">'+esc(b.airline)+'<small>'+esc(b.go.flight+'／'+b.back.flight)+'</small></div><div class="legs">'
