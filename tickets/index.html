@@ -719,7 +719,7 @@ function init(f,h){
   if(FEATURES.shortlist)SL=slLoad();
   if(FEATURES.priceHistory)loadHistory();
   document.getElementById('upd').textContent=md(F.updated);
-  if(F.demo||ALL.some(function(x){return x.f.demo}))document.getElementById('demo-note').hidden=false;
+  var dn=document.getElementById('demo-note');if(dn&&(F.demo||ALL.some(function(x){return x.f.demo})))dn.hidden=false;
   var q=parseHash(),s0=hstate(),tp=q.t?q.t.split('_'):null;if(q.from)st.from=q.from;if(q.dest)st.dest=q.dest;
   st.month=q.m||(tp&&/^\d{4}-\d\d-\d\d$/.test(tp[1]||'')?tp[1].slice(0,7):q.day?q.day.slice(0,7):defaultMonth());
   if(s0&&s0.dlg){render();if(!renderView(s0.dlg,s0.d))closeAll();return}  /* 重新整理時停在視窗裡 */
