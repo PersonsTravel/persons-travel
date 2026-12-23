@@ -1,0 +1,1113 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<!-- Google tag (gtag.js) - GA4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-W6S9DTWJEP"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-W6S9DTWJEP');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>團體機票日曆｜日韓星特價機票每週更新｜百聖旅行社</title>
+<meta name="description" content="東京、大阪、名古屋、福岡、沖繩、石垣島、北海道、首爾、釜山、新加坡特價機票，依出發日排成月曆，每天最低價一眼看到。台北、高雄出發，含稅含行李，每週更新，LINE 直接詢問。">
+<link rel="canonical" href="https://www.personstravel.com/tickets/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="百聖旅行社 Persons Travel">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="團體機票日曆｜百聖旅行社">
+<meta property="og:description" content="日韓星特價機票，依出發日排好，每天最低價一眼看到，每週更新。">
+<meta property="og:url" content="https://www.personstravel.com/tickets/">
+<meta property="og:image" content="https://www.personstravel.com/assets/logo.png">
+<meta property="og:image:width" content="220">
+<meta property="og:image:height" content="220">
+<meta property="og:image:alt" content="百聖旅行社">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0E1F4D">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700&family=Noto+Serif+TC:wght@700&display=swap" rel="stylesheet">
+<style>
+/* 百聖旅行社 · 機票月曆 v5（依設計審查 P1–P6）
+   白色票卡、價格為主角；目的地＝實色小色塊＋白字城市名；每格右上角寫當天最低價，全月最低那天加金框 */
+:root{
+  --navy:#0E1F4D;--blue:#1C3A8A;--sky:#2B8FE0;--orange:#E8762A;--orange-ink:#B4531A;--gold:#E8C97A;
+  --bg:#F5F6F8;--card:#FFFFFF;--ink:#0E1F4D;--ink-2:#46536F;--ink-3:#5E6B84;
+  --line:rgba(14,31,77,.12);--sky-tint:rgba(43,143,224,.10);
+  --we-bg:#FBF4EE;--off:#B4531A;
+  --drop-bg:#E3F3E8;--drop-ink:#1D6B38;
+  --r-sm:12px;--r-md:20px;--r-lg:28px;--r-xl:36px;--pill:999px;
+  --sh-sm:0 1px 2px rgba(14,31,77,.04),0 4px 14px rgba(14,31,77,.06);
+  --sh-md:0 2px 6px rgba(14,31,77,.05),0 12px 32px rgba(14,31,77,.09);
+  --sh-lg:0 4px 12px rgba(14,31,77,.06),0 24px 60px rgba(14,31,77,.16);
+  --sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+  --en:"Helvetica Neue",Helvetica,Arial,sans-serif;
+  --serif:"Noto Serif TC","Songti TC",serif;
+  --ease:cubic-bezier(.2,.7,.2,1);--wrap:1320px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--bg);line-height:1.6;overflow-x:clip;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:3px;z-index:101;background:linear-gradient(90deg,#1C3A8A 0%,#2B8FE0 50%,#E8762A 100%)}
+a{color:inherit}
+button,select{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+a:focus-visible,button:focus-visible,select:focus-visible{outline:2px solid var(--blue);outline-offset:2px;border-radius:8px}
+.num{font-variant-numeric:tabular-nums}
+
+nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);width:min(1240px,calc(100% - 28px));z-index:100;display:flex;justify-content:space-between;align-items:center;padding:8px 8px 8px 16px;border-radius:var(--pill);background:rgba(255,255,255,.9);backdrop-filter:blur(32px) saturate(1.6);-webkit-backdrop-filter:blur(32px) saturate(1.6);border:1px solid rgba(255,255,255,.7);box-shadow:0 8px 32px rgba(14,31,77,.14)}
+.nav-logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.nav-logo img{width:40px;height:40px;object-fit:contain}
+.nav-logo-text{font-family:var(--en);font-weight:700;font-size:.9rem;letter-spacing:.14em;color:var(--navy);line-height:1}
+.nav-logo-text span{display:block;font-family:var(--sans);font-size:.75rem;font-weight:400;letter-spacing:.28em;color:var(--ink-2);margin-top:5px}
+.nav-cta{font-size:.875rem;font-weight:700;letter-spacing:.06em;color:#fff;text-decoration:none;padding:11px 22px;border-radius:var(--pill);background:var(--navy);white-space:nowrap;transition:background .3s}
+.nav-cta:hover{background:var(--blue)}
+
+/* 頁首：縮短，資訊併成一行小字 */
+.page-head{position:relative;margin:12px 12px 0;border-radius:var(--r-xl);background:var(--navy);color:#fff;padding:112px 6% 36px;overflow:hidden;isolation:isolate}
+.page-head-in{max-width:var(--wrap);margin:0 auto}
+.crumb{font-size:.88rem;color:rgba(255,255,255,.72);margin-bottom:10px}
+.crumb a{text-decoration:none;border-bottom:1px solid rgba(255,255,255,.3)}
+h1{font-family:var(--serif);font-weight:700;font-size:clamp(1.7rem,4.4vw,3rem);line-height:1.2;letter-spacing:.02em}
+.meta{margin-top:10px;font-size:.92rem;color:rgba(255,255,255,.82)}
+.meta b{color:var(--gold);font-weight:700}
+.demo-note{margin-top:8px;font-size:.8rem;color:var(--gold)}
+.page-head::before{content:"";position:absolute;right:-28px;bottom:-34px;width:150px;height:150px;border-radius:32px;background:var(--blue);transform:rotate(-12deg);z-index:-1}
+.page-head::after{content:"";position:absolute;right:92px;bottom:-52px;width:88px;height:88px;border-radius:22px;background:var(--orange);transform:rotate(14deg);z-index:-1}
+
+main{max-width:var(--wrap);margin:0 auto;padding:28px 6% 0;box-sizing:content-box}
+
+/* 篩選（電腦版） */
+.filters{background:var(--card);border-radius:var(--r-lg);box-shadow:var(--sh-sm);padding:16px 22px;display:flex;flex-direction:column;gap:10px}
+.frow{display:grid;grid-template-columns:64px minmax(0,1fr);align-items:center;gap:12px}
+.flabel{font-size:.88rem;font-weight:700;color:var(--ink-2)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{padding:6px 14px;border-radius:var(--pill);background:var(--bg);font-size:.9rem;color:var(--navy);border:1.5px solid transparent;display:inline-flex;align-items:center;gap:7px;white-space:nowrap}
+.chip:hover{border-color:var(--line)}
+.chip[aria-pressed="true"]{background:var(--navy);color:#fff}
+.chip:disabled{opacity:.38;cursor:default}
+.chip .dot{width:11px;height:11px;border-radius:3px;background:var(--c);flex-shrink:0}
+.chip.dest[aria-pressed="true"]{background:var(--c);color:#fff}
+.chip.dest[aria-pressed="true"] .dot{background:#fff}
+
+/* 月份列 */
+.cal{margin-top:20px}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.bar h2{font-size:1.4rem;font-weight:700;color:var(--navy);letter-spacing:.02em}
+.mbtn{padding:9px 18px;border-radius:var(--pill);background:var(--card);box-shadow:var(--sh-sm);font-weight:700;font-size:.92rem;color:var(--navy);white-space:nowrap}
+.mbtn:disabled{opacity:.35;cursor:default}
+.m-tabs{display:flex;gap:6px;margin:12px 0 10px;overflow-x:auto;scrollbar-width:none}
+.m-tabs::-webkit-scrollbar{display:none}
+.mtab{flex-shrink:0;padding:6px 14px;border-radius:var(--pill);font-size:.86rem;color:var(--ink-2);border:1px solid var(--line);background:#fff}
+.mtab[aria-current="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.mtab:disabled{opacity:.35;cursor:default}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;font-size:.82rem;color:var(--ink-2);margin:0 2px 10px}
+.legend .sw{display:inline-block;width:16px;height:16px;border-radius:5px;vertical-align:-3px;margin-right:5px;border:1px solid var(--line)}
+.legend .gf{display:inline-block;width:16px;height:16px;border-radius:5px;vertical-align:-3px;margin-right:5px;box-shadow:inset 0 0 0 2.5px var(--gold)}
+
+/* 月曆格 */
+.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.wd{padding:4px 0;text-align:center;font-size:.85rem;font-weight:700;color:var(--ink-2)}
+.wd.we{color:var(--off)}
+.cell{position:relative;min-height:120px;padding:8px 6px 8px;border-radius:14px;background:#fff;box-shadow:inset 0 0 0 1px var(--line);display:flex;flex-direction:column;gap:5px;min-width:0}
+.cell.out{background:transparent;box-shadow:none}
+.cell.we,.cell.off{background:var(--we-bg)}
+.cell.past{opacity:.55}
+.cell.best{box-shadow:inset 0 0 0 3px var(--gold)}
+.dh{display:flex;align-items:baseline;gap:6px;padding:0 4px;min-width:0}
+.dh .dn{font-size:.9rem;font-weight:700;color:var(--ink-2)}
+.cell.we .dn,.cell.off .dn{color:var(--off)}
+.dh .hn{font-size:.74rem;font-weight:700;color:var(--off);white-space:nowrap}
+.dh .lo{margin-left:auto;font-size:.74rem;color:var(--ink-2);white-space:nowrap}
+.dh .lo b{color:var(--navy)}
+.more{font-size:.8rem;font-weight:700;color:var(--blue);padding:2px 6px;text-align:left;border-radius:8px}
+.more:hover{background:var(--sky-tint)}
+
+/* 票卡：白底細框，價格為主角 */
+.tk{display:block;width:100%;text-align:left;background:#fff;border-radius:10px;box-shadow:inset 0 0 0 1px var(--line);padding:6px 8px 7px;line-height:1.3;transition:box-shadow .15s}
+.tk:hover{box-shadow:inset 0 0 0 1px var(--navy),var(--sh-sm)}
+.tk .r1{display:flex;align-items:center;gap:5px;min-width:0;flex-wrap:wrap}
+.city{display:inline-block;background:var(--c);color:#fff;font-weight:700;font-size:.78rem;line-height:1.5;padding:0 7px;border-radius:6px;white-space:nowrap}
+.tk .r2{display:flex;align-items:baseline;justify-content:space-between;gap:6px;margin-top:3px}
+.tk .p{font-size:1.06rem;font-weight:700;color:var(--navy)}
+.tk .al{font-size:.72rem;color:var(--ink-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tk .r3{font-size:.74rem;color:var(--ink-2);margin-top:1px;display:flex;gap:6px;flex-wrap:wrap}
+.tk .fl{display:none}
+.tk .da{display:none}
+.tk .tm2{color:var(--ink-3)}
+.rd{color:var(--orange-ink);font-weight:700;font-size:.74rem;margin-left:5px;white-space:nowrap}
+.tk .r3 .rd{margin-left:0}
+.tk .r3:empty{display:none}
+.tsel select{background:#fff;border:1px solid var(--line);border-radius:var(--pill);padding:4px 10px;font-size:.84rem;font-weight:700;color:var(--navy)}
+.seg{display:inline-flex;background:var(--bg);border-radius:var(--pill);padding:2px}
+.segb{padding:4px 12px;border-radius:var(--pill);font-size:.84rem;color:var(--navy)}
+.segb[aria-pressed="true"]{background:var(--navy);color:#fff}
+.tk.wait .p{color:var(--ink-3)}
+/* 促銷標籤（一張一個）＋狀態文字（一張一個） */
+.bd{font-size:.7rem;font-weight:700;padding:0 6px;border-radius:5px;line-height:1.6;white-space:nowrap}
+.bd.promo{background:var(--orange-ink);color:#fff}
+.bd.low{background:var(--gold);color:var(--navy)}
+.bd.drop{background:var(--drop-bg);color:var(--drop-ink)}
+.bd.cheap{background:#E7EEF9;color:var(--blue)}
+.bd.new{background:#fff;color:var(--blue);box-shadow:inset 0 0 0 1.5px var(--blue)}
+.stt{font-size:.74rem;font-weight:700;white-space:nowrap}
+.stt.seat{color:var(--orange-ink)}
+.stt.wait{color:var(--ink-3)}
+.stt.demo{color:var(--ink-3);font-weight:400}
+.stt.demo::before{content:"·";margin-right:4px}
+
+/* 手機清單 */
+.list{display:none}
+.empty{margin-top:16px;padding:28px;border-radius:var(--r-lg);background:var(--card);text-align:center;color:var(--ink-2)}
+.fine{margin-top:16px;font-size:.85rem;color:var(--ink-3)}
+
+/* 加入 LINE 社群 */
+.join{margin-top:40px;background:var(--navy);color:#fff;border-radius:var(--r-lg);padding:30px 34px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;position:relative;overflow:hidden;isolation:isolate}
+.join::after{content:"";position:absolute;right:-24px;top:-30px;width:120px;height:120px;border-radius:28px;background:var(--blue);transform:rotate(14deg);z-index:-1}
+.join h2{font-family:var(--serif);font-size:1.7rem;line-height:1.3}
+.join p{color:rgba(255,255,255,.85);margin-top:4px}
+.btn-join{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:15px 34px;border-radius:var(--pill);background:var(--orange);color:var(--navy);font-weight:700;font-size:1.05rem;letter-spacing:.04em;text-decoration:none;box-shadow:0 8px 20px rgba(0,0,0,.18);white-space:nowrap}
+.btn-join:hover{background:#F08A44}
+.btn-join .ln{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:6px;background:#06C755;color:#fff;font-size:.58rem;font-weight:700;letter-spacing:0}
+
+/* 細節視窗 */
+dialog{border:0;padding:0;border-radius:var(--r-lg);box-shadow:var(--sh-lg);width:min(560px,calc(100% - 24px));max-height:calc(100dvh - 40px);color:var(--ink);margin:auto}
+dialog::backdrop{background:rgba(14,31,77,.45)}
+.dlg{padding:26px 26px 22px;position:relative;outline:0}
+.x{position:absolute;top:14px;right:14px;width:38px;height:38px;border-radius:50%;background:var(--bg);font-size:1.3rem;line-height:1;color:var(--navy)}
+.d-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding-right:44px}
+.d-top .city{font-size:.9rem;padding:1px 9px}
+.d-top .sub{font-size:.88rem;color:var(--ink-2);font-weight:700}
+.d-title{font-size:1.5rem;font-weight:700;color:var(--navy);margin-top:6px}
+.d-sel{margin-top:14px;padding:14px 16px;border-radius:var(--r-md);background:var(--bg);display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.d-sel .dd{font-weight:700;color:var(--navy)}
+.d-sel .dd small{display:block;font-weight:400;color:var(--ink-2);font-size:.85rem}
+.d-sel .pp{font-size:1.6rem;font-weight:700;color:var(--navy);text-align:right;line-height:1.2}
+.d-sel .pp .was{display:block;font-size:.8rem;font-weight:400;color:var(--ink-3);text-decoration:line-through}
+.d-sel .tags{display:flex;gap:6px;width:100%;flex-wrap:wrap;align-items:center}
+.d-sel .tags:empty{display:none}
+.d-sel .bd{font-size:.8rem;padding:1px 9px}
+.d-sel .stt{font-size:.85rem}
+.legs{margin-top:14px;display:grid}
+.leg{display:grid;grid-template-columns:48px 1fr;gap:2px 12px;padding:12px 0;border-top:1px solid var(--line)}
+.leg .lb{grid-row:1 / span 2;font-size:.82rem;font-weight:700;color:#fff;background:var(--navy);border-radius:10px;text-align:center;align-self:start;padding:5px 0}
+.leg.back .lb{background:var(--blue)}
+.leg .fn{font-weight:700;color:var(--navy)}
+.leg .tm{color:var(--ink-2);font-size:.95rem}
+.d-info{font-size:.92rem;color:var(--ink-2);padding:10px 0;border-top:1px solid var(--line)}
+.d-info b{color:var(--navy)}
+.d-dates summary{font-size:.95rem;font-weight:700;color:var(--navy);margin:14px 0 6px;cursor:pointer}
+.d-dates .mh{font-size:.8rem;color:var(--ink-3);margin:8px 0 6px;font-weight:700}
+.dchips{display:flex;flex-wrap:wrap;gap:6px}
+.dchip{padding:5px 10px;border-radius:10px;background:var(--bg);font-size:.84rem;color:var(--navy)}
+.dchip b{font-weight:700}
+.dchip.on{background:var(--navy);color:#fff}
+.dchip.w{color:var(--ink-3)}
+.dchip.on.w{color:#fff}
+.d-cta{position:sticky;bottom:0;background:#fff;padding:16px 0 2px;margin-top:8px}
+.btn-line{display:flex;justify-content:center;align-items:center;gap:8px;width:100%;padding:15px 26px;border-radius:var(--pill);font-weight:700;font-size:1rem;letter-spacing:.04em;text-decoration:none;background:var(--orange);color:var(--navy);box-shadow:0 8px 20px rgba(0,0,0,.12)}
+.btn-line:hover{background:#F08A44}
+.hint{font-size:.82rem;color:var(--ink-3);text-align:center;margin-top:8px;min-height:1.2em}
+.join-mini{display:block;text-align:center;margin-top:8px;font-size:.85rem;font-weight:700;color:var(--blue);text-decoration:none}
+.join-mini:hover{text-decoration:underline}
+.day-list{display:grid;gap:8px;margin-top:14px}
+.day-list .tk{padding:9px 12px}
+.day-list .tk .p{font-size:1.15rem}
+.day-list .tk .fl{display:block;font-size:.78rem;color:var(--ink-3)}
+
+footer{max-width:var(--wrap);margin:64px auto 0;padding:36px 6% 44px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;box-sizing:content-box;border-top:1px solid var(--line)}
+.footer-l{display:flex;align-items:center;gap:12px}
+.footer-logo{width:40px;height:40px;object-fit:contain}
+.footer-brand{font-size:.95rem;font-weight:700;color:var(--navy)}
+.footer-reg{font-size:.78rem;color:var(--ink-3);margin-top:4px;line-height:1.6}
+.footer-reg span,.footer-brand span{white-space:nowrap}
+.footer-links{display:flex;gap:8px;flex-wrap:wrap}
+.footer-links a{padding:9px 18px;border-radius:var(--pill);background:var(--card);box-shadow:var(--sh-sm);color:var(--navy);text-decoration:none;font-size:.85rem}
+.footer-links a[aria-current]{background:var(--navy);color:#fff}
+
+
+/* ===== 追加功能（各自有開關，關掉就不產生任何元素） ===== */
+.qf{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+.qg{display:inline-flex;align-items:center;gap:6px;flex-wrap:wrap}
+.qg .qc{font-size:.8rem;color:var(--ink-3);margin-right:2px}
+.chip.sm{padding:4px 11px;font-size:.84rem}
+.chip.wdc{width:32px;height:32px;padding:0;justify-content:center}
+.chip.play[aria-pressed="true"]{background:var(--orange-ink);color:#fff}
+/* 熱度條 */
+.hb{background:#fff;border-radius:var(--r-md);box-shadow:var(--sh-sm);padding:12px 16px;margin:12px 0}
+.hb-h{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:.84rem;color:var(--ink-2);margin-bottom:8px}
+.hb-h b{color:var(--navy);font-size:.92rem}
+.hb-scale{display:inline-flex;align-items:center;gap:3px;font-size:.74rem;color:var(--ink-3);white-space:nowrap}
+.hb-scale i{width:12px;height:12px;border-radius:3px;display:inline-block}
+.hb-rows{display:grid;gap:2px}
+.hb-row{display:grid;grid-template-columns:40px repeat(31,minmax(0,1fr));gap:2px;align-items:center}
+.hb-row .ml{font-size:.72rem;line-height:1;color:var(--ink-2);font-weight:700}
+.hb-row.cur .ml{color:var(--navy)}
+.hd0{background:#E9EDF4}.hd1{background:#C9D6EE}.hd2{background:#8FA8D8}.hd3{background:#4A6CB8}.hd4{background:#1C3A8A}
+.hc2{height:10px;border-radius:2px;display:block}
+button.hc2:hover{outline:2px solid var(--orange);outline-offset:0}
+.hc2.no{background:transparent;box-shadow:inset 0 0 0 1px #EEF1F5}
+.hc2.x{visibility:hidden}
+.hb-strip{display:none}
+.flash{animation:flash 1.6s ease}
+@keyframes flash{0%,40%{box-shadow:inset 0 0 0 3px var(--orange)}100%{}}
+/* 細節：玩滿、前後比、走勢、分享／候選 */
+.d-play{margin-top:10px;font-size:.9rem;color:var(--navy);background:#FBF4EE;border-radius:12px;padding:8px 12px}
+.d-play b{color:var(--orange-ink)}
+.near h3,.trend h3{font-size:.95rem;color:var(--navy);margin:14px 0 8px}
+.near-row{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
+.nd{border-radius:10px;background:var(--bg);padding:6px 2px;text-align:center;font-size:.76rem;color:var(--ink-2);line-height:1.35}
+.nd b{display:block;font-size:.86rem;color:var(--navy)}
+button.nd:hover{box-shadow:inset 0 0 0 1px var(--navy)}
+.nd.on{box-shadow:inset 0 0 0 2px var(--navy)}
+.nd.cheap{background:var(--drop-bg)}
+.nd.cheap b{color:var(--drop-ink)}
+.nd.none b{color:var(--ink-3);font-weight:400}
+.trend .acc{font-size:.86rem;color:var(--ink-3);background:var(--bg);border-radius:10px;padding:8px 12px}
+.trend svg{width:100%;height:auto;display:block}
+.acts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}
+.act{display:flex;justify-content:center;align-items:center;gap:6px;padding:11px 10px;border-radius:var(--pill);font-weight:700;font-size:.9rem;color:var(--navy);background:#fff;box-shadow:inset 0 0 0 1.5px var(--navy);text-decoration:none}
+.act:hover{background:var(--bg)}
+.act.on{background:var(--navy);color:#fff}
+.act:disabled{opacity:.45;cursor:default}
+/* 揪團候選浮動列 */
+.slbar{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:90;display:flex;align-items:center;gap:4px;background:var(--navy);color:#fff;border-radius:var(--pill);box-shadow:var(--sh-lg);padding:6px 6px 6px 18px;font-size:.92rem;white-space:nowrap}
+.slbar[hidden]{display:none}
+.slbar b{color:var(--gold)}
+.slbar button{color:#fff;font-weight:700;padding:8px 14px;border-radius:var(--pill)}
+.slbar .go{background:var(--orange);color:var(--navy)}
+.vote-list{list-style:none;display:grid;gap:6px;margin:12px 0}
+.vote-list li{display:flex;justify-content:space-between;align-items:center;gap:8px;background:var(--bg);border-radius:12px;padding:8px 12px;font-size:.9rem}
+.vote-list li button{color:var(--ink-3);font-size:1.1rem;padding:0 6px}
+.vote-txt{width:100%;min-height:150px;border:1px solid var(--line);border-radius:12px;padding:10px 12px;font:inherit;font-size:.86rem;color:var(--ink);resize:vertical}
+
+/* ===== v7 工具列：月份＋出發地＋目的地＋篩選＋ⓘ（電腦與手機同一套） ===== */
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.tools{position:sticky;top:84px;z-index:50;background:rgba(245,246,248,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 14px;align-items:center;padding:10px 0;margin-bottom:12px}
+.tools .m-tabs{margin:0}
+.mtab{position:relative;padding:6px 14px 10px}
+.mtab .hl{position:absolute;left:12px;right:12px;bottom:4px;height:3px;border-radius:2px}
+.mtab[aria-current="true"] .hl{box-shadow:0 0 0 1px rgba(255,255,255,.7)}
+.selects{display:flex;gap:8px;align-items:center}
+.sel{position:relative}
+.sel select{appearance:none;-webkit-appearance:none;background:#fff;border:1px solid var(--line);border-radius:var(--pill);padding:7px 32px 7px 16px;font-size:.88rem;font-weight:700;color:var(--navy)}
+.sel::after{content:"▾";position:absolute;right:13px;top:50%;transform:translateY(-50%);font-size:.75rem;color:var(--ink-2);pointer-events:none}
+.fbtn{display:inline-flex;align-items:center;background:#fff;border:1px solid var(--line);border-radius:var(--pill);padding:7px 16px;font-size:.88rem;font-weight:700;color:var(--navy);white-space:nowrap}
+.fbtn.has,.fbtn[aria-expanded="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.ibtn{width:34px;height:34px;border-radius:50%;background:#fff;border:1px solid var(--line);color:var(--ink-2);font-size:1rem;line-height:1}
+.ibtn[aria-expanded="true"]{background:var(--navy);color:#fff}
+.mpanel,.ipanel{grid-column:1 / -1;background:#fff;border-radius:16px;box-shadow:var(--sh-sm);padding:14px 18px}
+.mpanel[hidden],.ipanel[hidden],.fbtn[hidden],.ibtn[hidden]{display:none!important}
+.mpanel .qf{gap:12px 22px}
+.mp-foot{display:flex;justify-content:flex-end;border-top:1px solid var(--line);margin-top:12px;padding-top:8px}
+.clr{font-weight:700;color:var(--blue);font-size:.86rem;padding:4px 10px}
+.clr:disabled{opacity:.35;cursor:default}
+.ipanel ul{list-style:none;display:grid;gap:7px;font-size:.86rem;color:var(--ink-2)}
+.ipanel .bd{margin-right:6px}
+.ipanel .gf{display:inline-block;width:16px;height:16px;border-radius:5px;vertical-align:-3px;margin-right:6px;box-shadow:inset 0 0 0 2.5px var(--gold)}
+.ml-demo{display:inline-block;width:24px;height:3px;border-radius:2px;background:linear-gradient(90deg,#C9D6EE,#1C3A8A);vertical-align:3px;margin-right:6px}
+/* 細節視窗兩層 */
+.d-more{margin-top:12px;border-top:1px solid var(--line)}
+.d-more>summary{list-style:none;cursor:pointer;padding:12px 0 4px;font-weight:700;color:var(--blue);font-size:.92rem}
+.d-more>summary::-webkit-details-marker{display:none}
+.d-more>summary::after{content:" ▾"}
+.d-more[open]>summary::after{content:" ▴"}
+.shr{position:relative;margin-top:10px}
+.shr-menu{display:grid;gap:6px;margin-top:8px}
+.shr-menu[hidden]{display:none}
+.shr-menu .act{justify-content:flex-start;padding:10px 16px;box-shadow:inset 0 0 0 1px var(--line)}
+.d-top .sub{font-weight:400}
+
+/* ===== v8 票卡：一行、細分隔線、價格靠右 ===== */
+.tk2{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:6px;width:100%;text-align:left;padding:6px 4px;border-top:1px solid var(--line);line-height:1.3;border-radius:0;transition:background .15s}
+.cell .tk2:first-of-type{border-top:0}
+.tk2:hover{background:rgba(14,31,77,.04)}
+.tk2 .c1{display:flex;align-items:center;gap:5px;min-width:0;overflow:hidden}
+.tk2 .dy{font-size:.74rem;color:var(--ink-2);white-space:nowrap}
+.tk2 .dk{display:inline-flex;min-width:0}
+.tk2 .mb,.tk2 .c2{display:none}
+.tk2 .p{font-size:1rem;font-weight:700;color:var(--navy);white-space:nowrap}
+.tk2.wait .p{color:var(--ink-3)}
+.cell{gap:0;padding:8px 8px 6px}
+.cell .dh{padding:0 2px 4px}
+.cell .more{margin-top:2px}
+.mtab .mp{display:block;font-size:.68rem;font-weight:400;line-height:1.2;color:var(--ink-3);margin-top:1px}
+.mtab[aria-current="true"] .mp{color:rgba(255,255,255,.8)}
+.grid{gap:5px}
+.tk2{column-gap:4px;padding:5px 2px}
+.tk2 .city{font-size:.72rem;padding:0 5px}
+.tk2 .dk .bd{font-size:.64rem;padding:0 4px}
+.tk2 .dk,.tk2 .city{flex-shrink:0}
+.tk2 .p{font-size:.95rem}
+.bd.drop,.tk2 .dk .bd.drop{background:none;color:var(--drop-ink);font-size:.9rem;font-weight:700;padding:0 2px;line-height:1}
+/* 月份列放不下時橫向捲動，右緣淡出提示還有月份 */
+.tools .m-tabs{padding-right:24px;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent)}
+.tools{column-gap:20px}
+/* 月曆左右緣和頁首標題對齊（頁首有 12px 外距＋6% 內距） */
+@media(min-width:761px){main{padding-left:calc(12px + (100vw - 24px) * .06);padding-right:calc(12px + (100vw - 24px) * .06)}}
+.mtab.v8{padding:5px 14px 6px;line-height:1.25;text-align:center}
+.d-sel .save{display:block;font-size:.82rem;font-weight:700;color:var(--drop-ink);margin-top:2px}
+.tg-red{display:inline-flex;align-items:center;gap:8px;font-size:.88rem;font-weight:700;color:var(--navy)}
+.tg-red .sw2{width:38px;height:22px;border-radius:11px;background:#D5DBE5;position:relative;transition:background .2s}
+.tg-red .sw2::after{content:"";position:absolute;left:3px;top:3px;width:16px;height:16px;border-radius:50%;background:#fff;transition:left .2s}
+.tg-red[aria-pressed="true"] .sw2{background:var(--navy)}
+.tg-red[aria-pressed="true"] .sw2::after{left:19px}
+.tg-red small{font-weight:400;color:var(--ink-3)}
+@media(max-width:1000px){.tk .p{font-size:.95rem}.city{font-size:.72rem;padding:0 5px}.dh .lo{font-size:.68rem}}
+/* ===== v9 月曆票卡：目的地＋天數＋價格優先，窄格自動改短名、換行；標籤最先拿掉 ===== */
+.cell{container-type:inline-size}
+.dh{flex-wrap:wrap;row-gap:0}
+.tk2{display:flex;flex-wrap:wrap;align-items:center;gap:2px 4px}
+.tk2 .c1{display:contents}
+.tk2 .city{flex-shrink:0}
+.tk2 .city .cs{display:none}
+.tk2 .dy{font-size:.76rem;font-weight:700;color:var(--ink-2);white-space:nowrap}
+.tk2 .p{margin-left:auto}
+.tk2 .tg{flex-basis:100%;display:flex;flex-wrap:wrap;align-items:center;gap:3px 4px;min-width:0}
+.tk2 .tg .tgp{display:contents}
+.tk2 .tg .bd{font-size:.64rem;padding:0 4px}
+.tk2 .tg .stt{font-size:.7rem}
+.tk2 .tg .bd.drop{font-size:.86rem;padding:0 1px}
+.tk2 .pa{color:var(--drop-ink);font-weight:700;margin-right:2px}
+.bd.req{background:#EEF0F4;color:var(--ink-2);box-shadow:inset 0 0 0 1px rgba(14,31,77,.22)}
+@container (max-width:132px){
+  .tk2 .city .cf{display:none}
+  .tk2 .city .cs{display:inline}
+}
+@container (max-width:112px){
+  .dh .lo{display:none}
+}
+@container (max-width:96px){
+  .tk2 .tg .tgp,.tk2 .pa{display:none}
+  .tk2 .city{font-size:.7rem;padding:0 4px}
+  .tk2 .dy{font-size:.72rem}
+  .tk2 .p{font-size:.9rem}
+}
+/* 1200 以下：月曆拉到和頁首卡片同寬，格子多一點空間 */
+@media(min-width:761px) and (max-width:1200px){
+  main{padding-left:12px;padding-right:12px}
+  .page-head{padding-left:28px;padding-right:28px}
+  .cell{padding:7px 6px 6px}
+  .grid{gap:4px}
+}
+/* 細節視窗 v9：第一層＝哪裡＋幾天＋價格 → 標籤 → 航空＋航班 */
+.d-nav{display:flex;align-items:center;min-height:38px;padding-right:48px;margin:-6px 0 6px}
+.d-back{display:inline-flex;align-items:center;gap:4px;padding:7px 14px 7px 10px;border-radius:var(--pill);background:var(--bg);font-weight:700;font-size:.9rem;color:var(--navy)}
+.d-back:hover{background:#E8EBF1}
+.d-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding-right:44px}
+.d-nav+.d-head{padding-right:0}
+.d-where{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.d-where .city{font-size:1.25rem;line-height:1.4;padding:1px 12px;border-radius:8px}
+.d-where .d-days{font-size:1.25rem;font-weight:700;color:var(--navy)}
+.d-head .pp{font-size:1.7rem;font-weight:700;color:var(--navy);line-height:1.15;text-align:right;white-space:nowrap}
+.d-head .pp .save{display:block;font-size:.8rem;font-weight:700;color:var(--drop-ink);margin-top:2px}
+.d-when{margin-top:8px;font-weight:700;color:var(--navy);font-size:1rem}
+.d-when small{display:block;font-weight:400;color:var(--ink-2);font-size:.86rem}
+.d-tags{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:8px}
+.d-tags:empty{display:none}
+.d-tags .bd{font-size:.8rem;padding:1px 9px}
+.d-tags .stt{font-size:.85rem}
+.d-air{margin-top:14px;padding:12px 14px 4px;border-radius:var(--r-md);background:var(--bg)}
+.d-air .an{font-weight:700;color:var(--navy);font-size:.95rem}
+.d-air .an small{font-weight:400;color:var(--ink-2);font-size:.82rem;margin-left:6px}
+.d-air .legs{margin-top:6px}
+.d-air .leg{grid-template-columns:44px 1fr;padding:9px 0}
+.d-air .leg .fn{font-size:1rem}
+.d-air .leg .fn small{font-weight:400;color:var(--ink-2);font-size:.84rem;margin-left:6px}
+.d-req{margin-top:12px;font-size:.9rem;color:var(--navy);background:#EEF0F4;border-radius:12px;padding:9px 12px}
+.d-req b{margin-right:4px}
+.d-morebtn{display:flex;justify-content:space-between;align-items:center;width:100%;margin-top:10px;padding:12px 2px;border-top:1px solid var(--line);font-weight:700;color:var(--blue);font-size:.92rem;text-align:left}
+.d-morebtn small{font-weight:400;color:var(--ink-3);font-size:.82rem;margin-left:6px}
+.d-morebtn:hover{color:var(--navy)}
+.d-sub{font-size:.88rem;color:var(--ink-2);margin-top:2px}
+.nw{white-space:nowrap}
+.nd i.cur{font-style:normal}
+.d-req+.d-info{border-top:0}
+/* 篩選 v9：航空公司、出發時間拉桿 */
+.mpanel .qg.al{max-width:100%}
+.rg{display:grid;grid-template-columns:1fr auto;align-items:center;gap:2px 10px;width:min(100%,360px)}
+.rg .qc{font-size:.84rem;font-weight:700;color:var(--ink-2)}
+.rg-v{font-size:.92rem;font-weight:700;color:var(--navy);text-align:right;white-space:nowrap}
+.rg-v small{font-weight:400;color:var(--ink-3);font-size:.78rem;margin-left:4px}
+.rg-w{grid-column:1 / -1;position:relative;height:36px;touch-action:pan-y}
+.rg-t{position:absolute;left:13px;right:13px;top:16px;height:4px;border-radius:2px;background:#D5DBE5}
+.rg-f{position:absolute;top:0;bottom:0;border-radius:2px;background:var(--navy)}
+.rg-w input{position:absolute;left:0;top:0;width:100%;height:36px;margin:0;padding:0;background:none;-webkit-appearance:none;appearance:none;pointer-events:none;outline:0}
+.rg-w input::-webkit-slider-runnable-track{height:36px;background:none;border:0}
+.rg-w input::-moz-range-track{height:36px;background:none;border:0}
+.rg-w input::-webkit-slider-thumb{-webkit-appearance:none;pointer-events:auto;width:26px;height:26px;margin-top:5px;border-radius:50%;background:#fff;border:2px solid var(--navy);box-shadow:0 1px 4px rgba(14,31,77,.25);cursor:grab}
+.rg-w input::-moz-range-thumb{pointer-events:auto;width:22px;height:22px;border-radius:50%;background:#fff;border:2px solid var(--navy);box-shadow:0 1px 4px rgba(14,31,77,.25);cursor:grab}
+.rg-w input:focus-visible::-webkit-slider-thumb{outline:2px solid var(--sky);outline-offset:2px}
+.rg-w input:active::-webkit-slider-thumb{cursor:grabbing;background:var(--bg)}
+.rg-s{grid-column:1 / -1;display:flex;justify-content:space-between;padding:0 4px;font-size:.7rem;color:var(--ink-3);margin-top:-4px}
+/* ===== 手機：第一屏要看到票 ===== */
+@media(max-width:760px){
+  nav{top:10px;width:calc(100% - 20px);padding:6px 6px 6px 12px}
+  .nav-logo img{width:34px;height:34px}
+  .nav-logo-text{font-size:.78rem;letter-spacing:.1em}
+  .nav-logo-text span{letter-spacing:.14em;margin-top:4px}
+  .nav-cta{font-size:.8rem;padding:10px 16px}
+  .page-head{margin:8px 8px 0;border-radius:24px;padding:80px 20px 18px}
+  .crumb{display:none}
+  h1{font-size:1.6rem}
+  .meta{font-size:.78rem;margin-top:4px;line-height:1.5}
+  .demo-note{font-size:.72rem;margin-top:4px}
+  .page-head::before{width:80px;height:80px;right:-26px;bottom:-34px;border-radius:20px}
+  .page-head::after{width:44px;height:44px;right:44px;bottom:-30px;border-radius:12px}
+  main{padding:10px 10px 0}
+  .filters{display:none}
+  .cal{margin-top:0}
+  /* 置頂列：月份＋出發地／目的地下拉 */
+  .tools{display:block;position:sticky;top:68px;z-index:50;background:rgba(245,246,248,.96);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);margin:0 -10px;padding:8px 10px 6px;border-bottom:1px solid var(--line)}
+  .bar{display:none}
+  .m-tabs{margin:0}
+  .mtab{padding:5px 12px;font-size:.84rem}
+  .selects{display:grid;grid-template-columns:1fr 1.4fr;gap:6px;margin-top:6px}
+  .sel{position:relative}
+  .sel select{appearance:none;-webkit-appearance:none;width:100%;background:#fff;border:1px solid var(--line);border-radius:var(--pill);padding:6px 30px 6px 14px;font-size:.86rem;font-weight:700;color:var(--navy)}
+  .sel::after{content:"▾";position:absolute;right:12px;top:50%;transform:translateY(-50%);font-size:.75rem;color:var(--ink-2);pointer-events:none}
+  .legend{display:none}
+  .grid{display:none}
+  .list{display:flex;flex-direction:column;gap:10px;margin-top:10px}
+  .day{background:var(--card);border-radius:var(--r-md);box-shadow:var(--sh-sm);padding:10px 14px 4px}
+  .day.we,.day.off{background:var(--we-bg)}
+  .day.best{box-shadow:inset 0 0 0 2.5px var(--gold),var(--sh-sm)}
+  .day h3{font-size:1rem;font-weight:700;color:var(--navy);padding:2px 0 8px;display:flex;justify-content:space-between;align-items:baseline;gap:8px;border-bottom:1px solid var(--line)}
+  .day.we h3 .d,.day.off h3 .d{color:var(--off)}
+  .day h3 small{font-size:.8rem;font-weight:400;color:var(--ink-2);white-space:nowrap}
+  .day h3 small b{color:var(--navy)}
+  /* 手機票卡：價格（右）→ 城市 → 天數＋回程 → 航班時間 */
+  .day .tk{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:10px;row-gap:2px;align-items:start;background:transparent;box-shadow:none;border-radius:0;padding:10px 0;border-top:1px solid var(--line)}
+  .day .tk:first-child{border-top:0}
+  .day .tk:hover{box-shadow:none}
+  .day .tk .r1{grid-column:1;grid-row:1}
+  .day .tk .city{font-size:.88rem;padding:1px 8px}
+  .day .tk .r2{display:contents}
+  .day .tk .p{grid-column:2;grid-row:1;font-size:20px;line-height:1.3;text-align:right}
+  .day .tk .al{display:none}
+  .day .tk .r3{grid-column:1;grid-row:2;font-size:.86rem;color:var(--ink);margin:0}
+  .day .tk .r3 .stt,.day .tk .r3 .tm2,.day .tk .r3 .rd{display:none}
+  .day .tk .da{display:inline}
+  .day-list .tk .da{display:none}
+  .day .tk .st2{grid-column:2;grid-row:2;text-align:right}
+  .day .tk .fl{display:block;grid-column:1 / -1;grid-row:3;font-size:.78rem;color:var(--ink-3)}
+  .day .showall{width:100%;margin:2px 0 8px;padding:8px;border-radius:10px;background:var(--bg);font-size:.86rem;font-weight:700;color:var(--blue)}
+  .join{padding:24px 20px;margin-top:28px}
+  .join h2{font-size:1.4rem}
+  .btn-join{width:100%}
+
+  .hb{padding:10px 12px;margin:10px 0 0;border-radius:16px}
+  .hb-h{font-size:.76rem;margin-bottom:6px}
+  .hb-rows{display:none}
+  .hb-ex{display:none}
+  .hb-strip{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+  .hb-strip::-webkit-scrollbar{display:none}
+  .hs-m{flex-shrink:0}
+  .hs-m .ml{font-size:.7rem;color:var(--ink-2);font-weight:700;display:block;line-height:1.3}
+  .hs-d{display:flex;gap:1px}
+  .hs-d .hc2{width:7px;height:16px;border-radius:2px}
+  .selects{display:grid;grid-template-columns:1fr 1.2fr auto auto}
+  .sel select{width:100%;padding:6px 28px 6px 12px;font-size:.86rem}
+  .fbtn{padding:6px 12px;font-size:.86rem}
+  .mtab{padding:5px 12px 9px}
+  .mtab .hl{left:10px;right:10px;bottom:3px}
+  .mpanel,.ipanel{margin-top:8px;padding:12px}
+  .fbtn{display:inline-flex;align-items:center;gap:4px;background:#fff;border:1px solid var(--line);border-radius:var(--pill);padding:6px 12px;font-size:.86rem;font-weight:700;color:var(--navy);white-space:nowrap}
+  .fbtn[aria-expanded="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+  .mpanel{display:block;margin-top:8px;background:#fff;border-radius:14px;box-shadow:var(--sh-sm);padding:10px 12px}
+  .mpanel[hidden]{display:none}
+  .mpanel .qf{gap:10px}
+  .mpanel .qg{width:100%}
+  .mpanel .qg.tsel{width:calc(50% - 5px);flex-wrap:nowrap}
+  .mpanel .tsel select{flex:1;min-width:0}
+  .mpanel .qg .qc{min-width:3.2em}
+  .chip.wdc{width:30px;height:30px}
+  .slbar{bottom:12px;font-size:.86rem;padding:5px 5px 5px 14px}
+  body.has-sl main{padding-bottom:64px}
+  .acts{grid-template-columns:1fr 1fr}
+
+  .day .tk2{grid-template-columns:minmax(0,1fr) auto;row-gap:2px;padding:10px 0}
+  .day .cards .tk2:first-child{border-top:0}
+  .day .tk2 .c1{grid-column:1;grid-row:1}
+  .day .tk2 .dk{display:none}
+  .day .tk2 .mb{display:inline-flex;align-items:center;gap:6px;font-size:.88rem;color:var(--ink);white-space:nowrap}
+  .day .tk2 .city{font-size:.86rem;padding:1px 8px}
+  .day .tk2 .p{grid-column:2;grid-row:1 / span 2;font-size:20px;align-self:center}
+  .day .tk2 .c2{display:block;grid-column:1;grid-row:2;font-size:.8rem;color:var(--ink-3)}
+  .day .tk2 .c2 .rd,.day .tk2 .c2 .stt{margin-left:6px}
+  .day .tk2 .c2 .stt.demo::before{content:"";margin:0}
+  .mtab.v8{padding:4px 11px 5px}
+  dialog{width:100%;max-width:100%;max-height:92dvh;margin:auto 0 0;border-radius:24px 24px 0 0}
+  .dlg{padding:22px 18px 16px}
+  footer{margin-top:48px;padding:28px 20px 36px;flex-direction:column;align-items:flex-start}
+  /* v9 手機清單票卡：一行 城市＋天數・航空＋價格，二行 出發時間＋狀態 */
+  .day .tk2{display:grid;gap:0}
+  .day .tk2 .c1{display:flex;align-items:center;gap:6px;min-width:0;flex-wrap:wrap}
+  .day .tk2 .dy,.day .tk2 .tg,.day .tk2 .pa{display:none}
+  .day .tk2 .p{margin-left:0}
+  .day .tk2 .c2 .bd.req{margin-left:6px;font-size:.7rem;padding:0 5px}
+  .day .tk2 .mb{flex-wrap:wrap}
+  .rg{width:100%}
+  .rg-w input::-webkit-slider-thumb{width:28px;height:28px;margin-top:4px}
+  .d-head .pp{font-size:1.5rem}
+  .nd{font-size:.7rem;padding:6px 0}
+  .nd b{font-size:.78rem;letter-spacing:-.01em}
+  .nd i.cur{display:none}
+  .d-where .city,.d-where .d-days{font-size:1.15rem}
+}
+@media(min-width:761px){.tk .st2{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<nav>
+  <a href="../" class="nav-logo"><img src="../assets/logo.png" alt="百聖旅行社"><div class="nav-logo-text">PERSONS TRAVEL<span>百聖旅行社</span></div></a>
+  <a href="https://line.me/ti/p/7Lmq5-BJrV" class="nav-cta">LINE 詢問</a>
+</nav>
+<header class="page-head"><div class="page-head-in">
+  <p class="crumb"><a href="../">首頁</a> ／ 團體機票日曆</p>
+  <h1>團體機票日曆</h1>
+  <p class="meta">含稅含行李 · 每週更新 · 位子以詢問為準 · <b id="upd">—</b> 更新</p>
+  <p class="demo-note" id="demo-note" hidden>樣品：標「示範」的特促、餘位與價格是假資料</p>
+</div></header>
+<main>
+  <section class="cal" id="cal" aria-label="月曆">
+    <div class="tools">
+      <h2 class="sr-only" id="m-title" aria-live="polite">—</h2>
+      <div class="m-tabs" id="m-tabs" aria-label="月份"></div>
+      <div class="selects">
+        <label class="sel"><span class="sr" hidden>出發地</span><select id="s-from" aria-label="出發地"></select></label>
+        <label class="sel"><span class="sr" hidden>目的地</span><select id="s-dest" aria-label="目的地"></select></label>
+        <button type="button" class="fbtn" id="fbtn" aria-expanded="false" aria-controls="mpanel" hidden>篩選</button>
+        <button type="button" class="ibtn" id="ibtn" aria-expanded="false" aria-controls="ipanel" aria-label="說明">ⓘ</button>
+      </div>
+      <div class="mpanel" id="mpanel" hidden><div class="qf" id="qf-m"></div><div class="mp-foot"><button type="button" class="clr" id="qf-clear">清除</button></div></div>
+      <div class="ipanel" id="ipanel" hidden><ul>
+        <li><i class="gf"></i>金框：這個月最便宜的一天</li>
+        <li>格子右上角：當天最低價</li>
+        <li><b class="bd drop">↓</b>比上週便宜（點開看差多少）　<b class="bd new">NEW</b>本週新上架</li>
+        <li><i class="ml-demo"></i>月份下的線：越深，那個月低於平常價的票越多</li>
+        <li>暖色底：週六日與國定假日；「需候補」要排候補位</li>
+        <li><b class="bd req">需求單</b>要先向航空公司申請，確認有位後才算訂位成功</li>
+      </ul></div>
+    </div>
+    <div id="heat"></div>
+    <div class="grid" id="grid"></div>
+    <div class="list" id="list"></div>
+    <p class="empty" id="empty" hidden>這個月沒有符合的票，換個月份或目的地看看。</p>
+  </section>
+  <section class="join" id="join" aria-label="加入 LINE 社群"><div><h2>想等更便宜？</h2><p>加入 LINE 社群，每週三第一手更新特價機票。</p></div><a class="btn-join" id="join-btn" href="https://line.me/ti/g2/rCnWWrXVJ0GzeaP7WMc6xzpjP1_yRmU4eNcdHg?utm_source=tickets_page&amp;utm_medium=web&amp;utm_campaign=calendar" target="_blank" rel="noopener"><span class="ln" aria-hidden="true">LINE</span>加入社群</a></section>
+</main>
+<div class="slbar" id="slbar" hidden><span>一起比 <b id="sl-n">0</b> 張</span><button type="button" class="go" id="sl-go">產生投票訊息</button></div>
+<dialog id="dlg" aria-labelledby="d-title"><div class="dlg" id="dlg-in" tabindex="-1"></div></dialog>
+<footer>
+  <div class="footer-l">
+    <img class="footer-logo" src="../assets/logo.png" alt="百聖旅行社">
+    <div><div class="footer-brand">PERSONS TRAVEL · <span>百聖旅行社有限公司</span></div><div class="footer-reg"><span>負責人：徐岑</span> ｜ <span>交觀甲0657號</span> ｜ <span>品保(北)0295號</span> ｜ <span>統編：23149291</span></div></div>
+  </div>
+  <div class="footer-links"><a href="../tickets/" aria-current="page">團體機票日曆</a><a href="../passport/">護照辦理</a><a href="../mtp/">台胞證辦理</a></div>
+</footer>
+<script>
+(function(){
+/* ===== 設定（改顏色、加標籤，改這一段就好） ===== */
+var LINE='https://line.me/ti/p/7Lmq5-BJrV';
+var COMMUNITY='https://line.me/ti/g2/rCnWWrXVJ0GzeaP7WMc6xzpjP1_yRmU4eNcdHg?utm_source=tickets_page&utm_medium=web&utm_campaign=calendar';
+/* 目的地色（設計審查 P1；白字對比皆 ≥4.89:1）；沒列到的目的地依序用 SPARE */
+var DEST_COLOR={'東京':'#7A3FB0','大阪':'#C2334D','名古屋':'#8A6A10','福岡':'#0F7A70','石垣島':'#2F7D24','沖繩':'#0A76B8','北海道':'#3F4BB8','首爾':'#A3307F','釜山':'#556018','新加坡':'#4A6A88'};
+var SPARE=['#5A5F6E','#6B4F8A','#4F6B2E','#8A4F3A'];
+var SHORT={'樂桃航空':'樂桃','亞洲航空':'亞航','台灣虎航':'虎航','濟州航空':'濟州','長榮航空':'長榮','中華航空':'華航','星宇航空':'星宇'};
+/* 月曆格子窄的時候用的短名（沒列的用原名） */
+var SHORT_DEST={'石垣島':'石垣'};
+/* 需求單：要先向航空公司申請、確認有位才算訂位成功。fares.json 的 requestOnly 會自動標；這裡可以另外加目的地 */
+var REQUEST_ONLY=[];
+var REQ_LABEL='需求單',REQ_NOTE='需先向航空公司申請，確認有位後才算訂位成功';
+var HOL_SHORT={'開國紀念日':'元旦','和平紀念日':'228','除夕前一日':'小年夜','臺灣光復節':'光復節','清明節':'清明'};
+/* 促銷標籤：一張最多 1 個，由上到下優先。v7 只留 特促 > 降價 > NEW（本月最低改由格子金框表示） */
+var PROMO=[
+  {id:'promo',on:true,label:'特促',test:function(x){return x.f.promo}},
+  {id:'drop',on:true,label:'↓',test:function(x){return x.f.prevPrice>x.f.price}},
+  {id:'low',on:false,label:'本月最低',test:function(x,c){return !!c.low[x.b.id+'|'+x.f.date]}},
+  {id:'cheap',on:true,label:'便宜',test:function(x,c){return FEATURES.cheapTag&&!x.f.waitlist&&x.f.price<=c.cheap[x.b.id]}},
+  {id:'new',on:true,label:'NEW',test:function(x){return !!x.f.isNew}}
+];
+/* 狀態文字：一張最多 1 個，放在價格下方，純文字 */
+var STATUS=[
+  {id:'seat',label:function(x){return '剩 '+x.f.seats+' 位'},test:function(x){return x.f.seats===1||x.f.seats===2}},
+  {id:'wait',label:'需候補',test:function(x){return x.f.waitlist}}
+];
+/* 排在格子前面的票（同類之內再依價格） */
+function front(x){return !!(x.f.promo||x.f.isNew||x.f.prevPrice>x.f.price)}
+var MAX_CELL=3,MAX_DAY=3,LOW_DAYS=3,NEXT_MONTH_IF_LEFT=10;
+/* 功能開關：false 就完全不顯示 */
+var FEATURES={
+  heatBar:false,     /* 1 大熱度條（v7 改成月份按鈕下的細線 monthHeat） */
+  monthHeat:false,   /* 月份按鈕下的細色線（v8 關閉，改寫「$X 起」monthLow） */
+  monthLow:true,     /* 月份按鈕下寫該月、目前篩選條件下的最低價「$X 起」 */
+  infoTip:true,      /* ⓘ 說明（金框、↓、NEW 等的意思） */
+  cheapTag:false,    /* 2「便宜」促銷標籤（v6 關閉） */
+  playFull:false,    /* 3 玩滿時段（v6 關閉） */
+  timeFilter:true,   /* 去程／回程出發時間篩選（v9 改成可拖拉的時間區間） */
+  airlineFilter:true,/* 航空公司篩選（可複選） */
+  redEye:true,       /* 紅眼班：手機票卡與細節視窗一律標「紅眼」，篩選有「避開紅眼班」 */
+  nearbyDays:true,   /* 4 前後幾天比一比（細節視窗） */
+  shareFriend:true,  /* 5 傳給旅伴（細節視窗） */
+  shortlist:true,    /* 6 揪團候選清單（細節視窗＋底部浮動列） */
+  priceHistory:false,/* 7 價格走勢（v7 關閉；history 快照照常寫入） */
+  quickFilter:true   /* 8 預算／出發星期／天數快篩 */
+};
+var PLAY={arriveBy:'12:00',returnFrom:'15:00'};   /* 去程抵達不晚於、回程起飛不早於 → 玩滿 */
+var REDEYE={before:'06:00',after:'22:00'};         /* 去程或回程任一段在這時間前／後起飛 → 紅眼 */
+var TIME_STEP=30,TIME_N=1440/TIME_STEP;           /* 出發時間拉桿：每格 30 分鐘，00:00–24:00 */
+var CHEAP_PCT=0.25,CHEAP_MIN_FARES=4;              /* 同航線未來價格最低 25% → 便宜（該航線至少 4 個日期才算） */
+var PRICE_CAPS=[8000,10000,15000];                 /* 預算級距 */
+var HEAT_MONTHS=10,NEARBY=3,SHORTLIST_MAX=5,HISTORY_MIN_WEEKS=3;
+var SITE_URL='https://www.personstravel.com/tickets/';
+var SL_KEY='pt_tickets_shortlist';
+/* ===== 以下為程式 ===== */
+var WD=['日','一','二','三','四','五','六'];
+var F,HOL={},WORK={},ALL=[],TODAY,st={from:'',dest:'',month:'',cap:0,wd:{},days:{},play:false,goR:[0,1440/30],backR:[0,1440/30],al:{},red:false};
+var HIST=null,SL=[],CTX={monthMin:{},low:{},cheap:{},avg:{},key:function(x){return x.b.from+'|'+x.b.dest+'|'+x.f.date.slice(0,7)}};
+
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function money(n){return '$'+n.toLocaleString('en-US')}
+function pd(s){var a=s.split('-');return new Date(+a[0],+a[1]-1,+a[2])}
+function fmt(d){return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2)}
+function md(s){var d=pd(s);return (d.getMonth()+1)+'/'+d.getDate()}
+function mdw(s){return md(s)+'（'+WD[pd(s).getDay()]+'）'}
+function add(s,n){var d=pd(s);d.setDate(d.getDate()+n);return fmt(d)}
+function mlabel(m){return m.slice(0,4)+'年'+(+m.slice(5))+'月'}
+function sa(a){return SHORT[a]||a}
+function uniq(a){var o=[],s={};a.forEach(function(v){if(!s[v]){s[v]=1;o.push(v)}});return o}
+function isWeekend(s){var w=pd(s).getDay();return (w===0||w===6)&&!WORK[s]}
+function holName(s){var n=HOL[s];return n?(HOL_SHORT[n]||n):''}
+var colorMap={};
+function color(d){if(!colorMap[d])colorMap[d]=DEST_COLOR[d]||SPARE[Object.keys(colorMap).length%SPARE.length];return colorMap[d]}
+function lbl(t,x){return esc(typeof t.label==='function'?t.label(x):t.label)}
+function promoOf(x,all){var on=PROMO.filter(function(t){return t.on&&t.test(x,CTX)});if(!all)on=on.slice(0,1);return on.map(function(t){return '<span class="bd '+t.id+'">'+lbl(t,x)+'</span>'}).join('')}
+function statusOf(x){var t=STATUS.filter(function(t){return t.test(x,CTX)})[0],h=t?'<span class="stt '+t.id+'">'+lbl(t,x)+'</span>':'';if(x.f.demo)h+='<span class="stt demo">示範</span>';return h}
+function isReq(b){return !!b.requestOnly||REQUEST_ONLY.indexOf(b.dest)>=0}
+function reqBadge(b){return isReq(b)?'<span class="bd req">'+esc(REQ_LABEL)+'</span>':''}
+function cityHtml(d){var sh=SHORT_DEST[d];return sh&&sh!==d?'<span class="cf">'+esc(d)+'</span><span class="cs" aria-hidden="true">'+esc(sh)+'</span>':esc(d)}
+function tmin(t){var a=String(t).split(':');return (+a[0])*60+parseInt(a[1],10)}
+function rFull(r){return r[0]<=0&&r[1]>=TIME_N}
+function inR(t,r){if(rFull(r))return true;var m=tmin(t);return m>=r[0]*TIME_STEP&&m<=r[1]*TIME_STEP}
+function hhmm(i){var m=i*TIME_STEP;return ('0'+Math.floor(m/60)).slice(-2)+':'+('0'+m%60).slice(-2)}
+function redT(t){return t<REDEYE.before||t>REDEYE.after}
+function isRed(b){return redT(b.go.dep)||redT(b.back.dep)}
+function isPlay(b){return b.go.arr.indexOf('+')<0&&b.go.arr<=PLAY.arriveBy&&b.back.dep>=PLAY.returnFrom}
+function tkUrl(id,date){return SITE_URL+'#t='+encodeURIComponent(id)+'_'+date}
+function share(text){return 'https://line.me/R/share?text='+encodeURIComponent(text)}
+function oneLine(x){return x.b.from+'→'+x.b.dest+' '+sa(x.b.airline)+' '+x.b.days+'日｜'+md(x.f.date)+' 去 '+md(x.ret)+' 回｜'+money(x.f.price)}
+/* v8：格子內一律依價格由低到高（候補放最後），第一張就是右上角的「最低 $X」 */
+function sortFn(a,b){return (a.f.waitlist-b.f.waitlist)||(a.f.price-b.f.price)}
+
+function init(f,h){
+  F=f;TODAY=fmt(new Date());if(TODAY<F.updated)TODAY=F.updated;
+  (h&&h.holidays||[]).forEach(function(x){HOL[x.date]=x.name});
+  (h&&h.makeup_workdays||[]).forEach(function(d){WORK[d]=1});
+  F.byId={};F.blocks.forEach(function(b){F.byId[b.id]=b;color(b.dest);b.fares.forEach(function(x){if(x.date>=TODAY)ALL.push({b:b,f:x,ret:add(x.date,b.days-1)})})});
+  ALL.forEach(function(x){if(x.f.waitlist)return;var k=CTX.key(x);if(!(k in CTX.monthMin)||x.f.price<CTX.monthMin[k])CTX.monthMin[k]=x.f.price});
+  /* 本月最低：每個出發地＋目的地＋月份的最低價，同價只標最早 LOW_DAYS 天 */
+  var days={};ALL.slice().sort(function(a,b){return a.f.date<b.f.date?-1:1}).forEach(function(x){if(x.f.waitlist)return;var k=CTX.key(x);if(x.f.price!==CTX.monthMin[k])return;var d=days[k]=days[k]||[];if(d.indexOf(x.f.date)<0){if(d.length>=LOW_DAYS)return;d.push(x.f.date)}CTX.low[x.b.id+'|'+x.f.date]=1});
+  /* 同航線統計：平均價（熱度條用）、最低 25% 門檻（便宜標籤用） */
+  var by={};ALL.forEach(function(x){if(!x.f.waitlist)(by[x.b.id]=by[x.b.id]||[]).push(x.f.price)});
+  Object.keys(by).forEach(function(id){var p=by[id].sort(function(a,b){return a-b});CTX.avg[id]=p.reduce(function(a,b){return a+b},0)/p.length;
+    if(p.length>=CHEAP_MIN_FARES&&p[0]<p[p.length-1])CTX.cheap[id]=p[Math.floor((p.length-1)*CHEAP_PCT)]});
+  if(FEATURES.shortlist)SL=slLoad();
+  if(FEATURES.priceHistory)loadHistory();
+  document.getElementById('upd').textContent=md(F.updated);
+  if(F.demo||ALL.some(function(x){return x.f.demo}))document.getElementById('demo-note').hidden=false;
+  var q=parseHash(),s0=hstate(),tp=q.t?q.t.split('_'):null;if(q.from)st.from=q.from;if(q.dest)st.dest=q.dest;
+  st.month=q.m||(tp&&/^\d{4}-\d\d-\d\d$/.test(tp[1]||'')?tp[1].slice(0,7):q.day?q.day.slice(0,7):defaultMonth());
+  if(s0&&s0.dlg){render();if(!renderView(s0.dlg,s0.d))closeAll();return}  /* 重新整理時停在視窗裡 */
+  if(tp||q.day){render();go(tp?{v:'t',id:tp[0],date:tp[1]}:{v:'day',ds:q.day});return}  /* 分享連結：底下先放月曆，返回＝關視窗留在本頁 */
+  render();
+}
+/* 預設月份：今天所在月份剩不到 NEXT_MONTH_IF_LEFT 天時開下個月 */
+function defaultMonth(){
+  var t=pd(TODAY),left=new Date(t.getFullYear(),t.getMonth()+1,0).getDate()-t.getDate()+1,m=TODAY.slice(0,7);
+  if(left<NEXT_MONTH_IF_LEFT){var n=new Date(t.getFullYear(),t.getMonth()+1,1);m=fmt(n).slice(0,7)}
+  return m;
+}
+function parseHash(){var o={};location.hash.replace(/^#/,'').split('&').forEach(function(kv){var p=kv.split('=');if(p[1])o[p[0]]=decodeURIComponent(p[1])});return o}
+function setHash(){if(depth()>0||!NAV)return;var p=[];if(st.month)p.push('m='+st.month);if(st.from)p.push('from='+encodeURIComponent(st.from));if(st.dest)p.push('dest='+encodeURIComponent(st.dest));try{history.replaceState(null,'','#'+p.join('&'))}catch(e){}}
+function pass(x,ign){
+  if(ign!=='from'&&st.from&&x.b.from!==st.from)return false;
+  if(ign!=='dest'&&st.dest&&x.b.dest!==st.dest)return false;
+  if(FEATURES.quickFilter){
+    if(st.cap&&x.f.price>st.cap)return false;
+    if(Object.keys(st.wd).length&&!st.wd[pd(x.f.date).getDay()])return false;
+    if(Object.keys(st.days).length&&!st.days[x.b.days])return false;
+  }
+  if(FEATURES.playFull&&st.play&&!isPlay(x.b))return false;
+  if(FEATURES.timeFilter){if(!inR(x.b.go.dep,st.goR))return false;if(!inR(x.b.back.dep,st.backR))return false}
+  if(FEATURES.airlineFilter&&Object.keys(st.al).length&&!st.al[x.b.airline])return false;
+  if(FEATURES.redEye&&st.red&&isRed(x.b))return false;
+  return true;
+}
+function qfCount(){return (rFull(st.goR)?0:1)+(rFull(st.backR)?0:1)+(Object.keys(st.al).length?1:0)+(st.red?1:0)+(st.cap?1:0)+(Object.keys(st.wd).length?1:0)+(Object.keys(st.days).length?1:0)+(st.play?1:0)}
+/* 快篩控制項（電腦版篩選卡、手機版「篩選」面板共用） */
+function qfHtml(){
+  function c(k,v,label,on,cls){return '<button type="button" class="chip sm'+(cls?' '+cls:'')+'" data-qf="'+k+'" data-v="'+v+'" aria-pressed="'+(on?'true':'false')+'">'+label+'</button>'}
+  var h='';
+  if(FEATURES.quickFilter){
+    h+='<span class="qg"><span class="qc">預算</span>'+c('cap',0,'不限',!st.cap)+PRICE_CAPS.map(function(p){return c('cap',p,money(p)+' 內',st.cap===p)}).join('')+'</span>';
+    h+='<span class="qg"><span class="qc">出發</span>'+WD.map(function(w,i){return c('wd',i,w,st.wd[i],'wdc')}).join('')+'</span>';
+    var ds=uniq(F.blocks.map(function(b){return b.days})).sort();
+    h+='<span class="qg"><span class="qc">天數</span>'+ds.map(function(d){return c('days',d,d+'日',st.days[d])}).join('')+'</span>';
+  }
+  if(FEATURES.playFull)h+='<span class="qg">'+c('play',1,'只看玩滿',st.play,'play')+'</span>';
+  if(FEATURES.airlineFilter){
+    var als=uniq(ALL.map(function(x){return x.b.airline}));
+    h+='<span class="qg al"><span class="qc">航空</span>'+als.map(function(a){return '<button type="button" class="chip sm" data-qal="'+esc(a)+'" aria-pressed="'+(st.al[a]?'true':'false')+'">'+esc(a)+'</button>'}).join('')+'</span>';
+  }
+  if(FEATURES.timeFilter)h+=rangeHtml('goR','去程出發時間')+rangeHtml('backR','回程出發時間');
+  if(FEATURES.redEye)h+='<span class="qg"><button type="button" class="tg-red" data-qred="1" aria-pressed="'+(st.red?'true':'false')+'"><span class="sw2"></span>避開紅眼班<small>（'+REDEYE.before+' 前或 '+REDEYE.after+' 後起飛）</small></button></span>';
+  return h;
+}
+/* 時間區間拉桿：兩個 range 疊在一起，只有圓鈕吃得到手指 */
+function rtxt(r){return hhmm(r[0])+'–'+hhmm(r[1])+(rFull(r)?'<small>不限</small>':'')}
+function rangeHtml(k,label){
+  var r=st[k];
+  return '<div class="qg rg" data-rg="'+k+'"><span class="qc">'+label+'</span><span class="rg-v num">'+rtxt(r)+'</span>'
+   +'<div class="rg-w"><div class="rg-t"><i class="rg-f" style="left:'+(r[0]/TIME_N*100)+'%;right:'+(100-r[1]/TIME_N*100)+'%"></i></div>'
+   +'<input type="range" class="rg-lo" min="0" max="'+TIME_N+'" step="1" value="'+r[0]+'" aria-label="'+label+' 最早" aria-valuetext="'+hhmm(r[0])+'">'
+   +'<input type="range" class="rg-hi" min="0" max="'+TIME_N+'" step="1" value="'+r[1]+'" aria-label="'+label+' 最晚" aria-valuetext="'+hhmm(r[1])+'"></div>'
+   +'<div class="rg-s" aria-hidden="true"><span>00</span><span>06</span><span>12</span><span>18</span><span>24</span></div></div>';
+}
+function rangeSync(w){
+  var k=w.getAttribute('data-rg'),lo=w.querySelector('.rg-lo'),hi=w.querySelector('.rg-hi'),r=st[k];
+  w.querySelector('.rg-v').innerHTML=rtxt(r);
+  var f=w.querySelector('.rg-f');f.style.left=(r[0]/TIME_N*100)+'%';f.style.right=(100-r[1]/TIME_N*100)+'%';
+  lo.setAttribute('aria-valuetext',hhmm(r[0]));hi.setAttribute('aria-valuetext',hhmm(r[1]));
+  lo.style.zIndex=r[0]>TIME_N-4?3:1;hi.style.zIndex=2;
+}
+var rgTimer=null;
+function renderQF(keep){
+  var any=FEATURES.quickFilter||FEATURES.playFull||FEATURES.timeFilter||FEATURES.redEye||FEATURES.airlineFilter,h=any&&!keep?qfHtml():'';
+  if(!keep){document.getElementById('qf-m').innerHTML=h;Array.prototype.forEach.call(document.querySelectorAll('[data-rg]'),rangeSync)}
+  var fb=document.getElementById('fbtn');fb.hidden=!any;var n=qfCount();fb.textContent=n?'篩選・'+n:'篩選';fb.classList.toggle('has',!!n);
+  document.getElementById('qf-clear').disabled=!n;document.getElementById('ibtn').hidden=!FEATURES.infoTip;
+}
+
+function chips(el,items,cb){
+  el.innerHTML='';items.forEach(function(it){var b=document.createElement('button');b.type='button';b.className='chip'+(it.c?' dest':'');b.setAttribute('aria-pressed',it.on?'true':'false');b.disabled=!!it.off;
+    if(it.c){b.style.setProperty('--c',it.c);b.innerHTML='<span class="dot"></span>'+esc(it.label)}else b.textContent=it.label;
+    b.onclick=function(){cb(it.v)};el.appendChild(b)});
+}
+function options(el,items,cb){
+  el.innerHTML=items.map(function(it){return '<option value="'+esc(it.v)+'"'+(it.on?' selected':'')+(it.off?' disabled':'')+'>'+esc(it.label)+'</option>'}).join('');
+  el.onchange=function(){cb(el.value)};
+}
+function setFrom(v){st.from=v;if(st.dest&&!ALL.some(function(x){return pass(x)}))st.dest='';render()}
+function setDest(v){st.dest=v;render()}
+function render(opt){
+  var order=['台北','台中','高雄'],froms=uniq(F.blocks.map(function(b){return b.from})).sort(function(a,b){return order.indexOf(a)-order.indexOf(b)});
+  var fromItems=[{label:'全部出發地',v:'',on:!st.from}].concat(froms.map(function(f){return{label:f+'出發',v:f,on:st.from===f}}));
+  var dests=uniq(F.blocks.map(function(b){return b.dest}));
+  var destItems=[{label:'全部目的地',v:'',on:!st.dest}].concat(dests.map(function(d){return{label:d,v:d,c:color(d),on:st.dest===d,off:!ALL.some(function(x){return x.b.dest===d&&pass(x,'dest')})}}));
+  options(document.getElementById('s-from'),fromItems,setFrom);
+  options(document.getElementById('s-dest'),destItems,setDest);
+  renderQF(opt&&opt.keepQF);
+
+  var rows=ALL.filter(function(x){return pass(x)}),cnt={};
+  rows.forEach(function(x){var k=x.f.date.slice(0,7);cnt[k]=(cnt[k]||0)+1});
+  var ms=Object.keys(cnt).sort();
+  if(!ms.length){document.getElementById('grid').innerHTML='';document.getElementById('list').innerHTML='';document.getElementById('heat').innerHTML='';document.getElementById('empty').hidden=false;renderSL();return}
+  if(!cnt[st.month])st.month=ms.filter(function(m){return m>=st.month})[0]||ms[0];
+  var all=[],y=+ms[0].slice(0,4),m=+ms[0].slice(5);while(true){var k=y+'-'+('0'+m).slice(-2);all.push(k);if(k===ms[ms.length-1])break;if(++m>12){m=1;y++}}
+  var i=ms.indexOf(st.month);
+  document.getElementById('m-title').textContent=mlabel(st.month);
+  /* 月份按鈕下的細線：那個月低於「該航線平常價」的票數，分 4 級 */
+  /* 每月最低價（目前篩選條件下，候補不算） */
+  var mlo={};rows.forEach(function(x){if(x.f.waitlist)return;var k=x.f.date.slice(0,7);if(!(k in mlo)||x.f.price<mlo[k])mlo[k]=x.f.price});
+  var mh={};if(FEATURES.monthHeat){rows.forEach(function(x){if(!x.f.waitlist&&x.f.price<CTX.avg[x.b.id]){var k=x.f.date.slice(0,7);mh[k]=(mh[k]||0)+1}})}
+  var mv=Object.keys(mh).map(function(k){return mh[k]}).sort(function(a,b){return a-b});
+  function mq(p){return mv[Math.min(mv.length-1,Math.floor((mv.length-1)*p))]}
+  function mlv(n){return !n?0:n<=mq(.25)?1:n<=mq(.5)?2:n<=mq(.75)?3:4}
+  var tabs=document.getElementById('m-tabs');tabs.innerHTML='';
+  all.forEach(function(k){var b=document.createElement('button');b.type='button';b.className='mtab'+(FEATURES.monthLow?' v8':'');b.textContent=(k.slice(0,4)!==st.month.slice(0,4)&&k.slice(5)==='12'?k.slice(2,4)+'年':'')+(+k.slice(5))+'月';if(FEATURES.monthLow&&mlo[k]){var mp=document.createElement('span');mp.className='mp num';mp.textContent=money(mlo[k])+' 起';b.appendChild(mp)}if(FEATURES.monthHeat&&cnt[k]){var hl=document.createElement('span');hl.className='hl hd'+mlv(mh[k]);b.appendChild(hl);b.title='低於平常價的票 '+(mh[k]||0)+' 張'}b.disabled=!cnt[k];b.setAttribute('aria-current',k===st.month?'true':'false');b.onclick=function(){st.month=k;render()};tabs.appendChild(b)});
+  var cur=tabs.querySelector('[aria-current="true"]');if(cur)tabs.scrollLeft=cur.offsetLeft-tabs.clientWidth/2+cur.offsetWidth/2;
+  var byDay={},mins={};
+  rows.forEach(function(x){if(x.f.date.slice(0,7)!==st.month)return;(byDay[x.f.date]=byDay[x.f.date]||[]).push(x);if(!x.f.waitlist&&(!(x.f.date in mins)||x.f.price<mins[x.f.date]))mins[x.f.date]=x.f.price});
+  Object.keys(byDay).forEach(function(k){byDay[k].sort(sortFn)});
+  var best=Math.min.apply(null,Object.keys(mins).map(function(k){return mins[k]}));
+  renderGrid(byDay,mins,best);renderList(byDay,mins,best);renderHeat(rows);renderSL();
+  document.getElementById('empty').hidden=Object.keys(byDay).length>0;
+  setHash();
+}
+
+/* 票卡：同一份 HTML，電腦版和手機版用 CSS 排成不同層級 */
+function card(x){
+  /* v9：月曆格＝城市＋天數＋價格（窄格換短名、價格換到第二行），標籤另起一行、格子太窄就先拿掉；
+     手機清單＝城市 天數・航空＋價格／出發時間（紅眼、候補、需求單）。航班細節點開才看 */
+  var b=x.b,f=x.f,pr=promoOf(x),stt=statusOf(x),rq=reqBadge(b),kh=b.from!=='台北'?b.from+'出發 · ':'';
+  var rd=FEATURES.redEye&&isRed(b)?'<span class="rd">紅眼</span>':'';
+  /* 降價只有一個箭頭，直接貼在價格前面，不另佔一行 */
+  var dn=pr.indexOf('bd drop')>-1,gp=dn?'':pr;
+  return '<button type="button" class="tk2'+(f.waitlist?' wait':'')+'" data-id="'+b.id+'" data-date="'+f.date+'" aria-label="'+esc(mdw(f.date)+' '+b.from+'出發 '+b.dest+' '+b.airline+' '+b.days+'日 '+money(f.price)+(f.waitlist?' 需候補':'')+(isReq(b)?' '+REQ_LABEL:''))+'">'
+   +'<span class="c1"><span class="city" style="--c:'+color(b.dest)+'">'+cityHtml(b.dest)+'</span>'
+   +'<span class="dy">'+b.days+'日</span>'
+   +'<span class="mb">'+esc(b.days+'日 · '+sa(b.airline))+pr+'</span></span>'
+   +'<span class="p num">'+(dn?'<span class="pa" aria-hidden="true">↓</span>':'')+money(f.price)+'</span>'
+   +(gp||stt||rq?'<span class="tg">'+(gp?'<span class="tgp">'+gp+'</span>':'')+stt+rq+'</span>':'')
+   +'<span class="c2">'+esc(kh+b.go.dep+' 出發')+rd+stt+rq+'</span></button>';
+}
+function dayClass(ds){return (holName(ds)?' off':'')+(isWeekend(ds)?' we':'')}
+function renderGrid(byDay,mins,best){
+  var h='';WD.forEach(function(w,i){h+='<div class="wd'+(i===0||i===6?' we':'')+'">'+w+'</div>'});
+  var y=+st.month.slice(0,4),m=+st.month.slice(5)-1,lead=new Date(y,m,1).getDay(),n=new Date(y,m+1,0).getDate(),total=Math.ceil((lead+n)/7)*7;
+  for(var c=0;c<total;c++){
+    var dn=c-lead+1;if(dn<1||dn>n){h+='<div class="cell out"></div>';continue}
+    var ds=st.month+'-'+('0'+dn).slice(-2),list=byDay[ds]||[];
+    h+='<div id="c-'+ds+'" class="cell'+dayClass(ds)+(ds<TODAY?' past':'')+(mins[ds]===best?' best':'')+'"><div class="dh"><span class="dn">'+dn+'</span>'+(holName(ds)?'<span class="hn">'+esc(holName(ds))+'</span>':'')+(ds in mins?'<span class="lo">最低 <b class="num">'+money(mins[ds])+'</b></span>':'')+'</div>';
+    list.slice(0,MAX_CELL).forEach(function(x){h+=card(x)});
+    if(list.length>MAX_CELL)h+='<button type="button" class="more" data-day="'+ds+'">＋'+(list.length-MAX_CELL)+' 筆</button>';
+    h+='</div>';
+  }
+  document.getElementById('grid').innerHTML=h;
+}
+function renderList(byDay,mins,best){
+  var h='';
+  Object.keys(byDay).sort().forEach(function(ds){
+    var list=byDay[ds],hn=holName(ds);
+    h+='<div id="l-'+ds+'" class="day'+dayClass(ds)+(mins[ds]===best?' best':'')+'"><h3><span class="d">'+mdw(ds)+(hn?' '+esc(hn):'')+'</span><small>'+(ds in mins&&list.length>1?'最低 <b class="num">'+money(mins[ds])+'</b> · ':'')+list.length+' 筆</small></h3><div class="cards">';
+    list.slice(0,MAX_DAY).forEach(function(x){h+=card(x)});
+    h+='</div>'+(list.length>MAX_DAY?'<button type="button" class="showall" data-day="'+ds+'">看這天全部 '+list.length+' 筆</button>':'')+'</div>';
+  });
+  document.getElementById('list').innerHTML=h;
+}
+
+/* ===== 1 價格熱度條：當天有幾張票低於「該航線自己的平均價」 ===== */
+function renderHeat(rows){
+  var el=document.getElementById('heat');if(!FEATURES.heatBar){el.innerHTML='';return}
+  var cnt={},has={};
+  rows.forEach(function(x){has[x.f.date]=1;if(!x.f.waitlist&&x.f.price<CTX.avg[x.b.id])cnt[x.f.date]=(cnt[x.f.date]||0)+1});
+  var pos=Object.keys(cnt).map(function(k){return cnt[k]}).sort(function(a,b){return a-b});
+  function q(p){return pos.length?pos[Math.min(pos.length-1,Math.floor((pos.length-1)*p))]:0}
+  var t=[q(.25),q(.5),q(.75)];
+  function lv(n){return !n?0:n<=t[0]?1:n<=t[1]?2:n<=t[2]?3:4}
+  var t0=pd(TODAY),rowsH='',strip='';
+  for(var i=0;i<HEAT_MONTHS;i++){
+    var y=t0.getFullYear(),m=t0.getMonth()+i,first=new Date(y,m,1),ym=fmt(first).slice(0,7),n=new Date(first.getFullYear(),first.getMonth()+1,0).getDate(),label=(first.getMonth()+1)+'月',cells='';
+    for(var d=1;d<=31;d++){
+      if(d>n){cells+='<span class="hc2 x"></span>';continue}
+      var ds=ym+'-'+('0'+d).slice(-2);
+      if(ds<TODAY||!has[ds]){cells+='<span class="hc2 no"></span>';continue}
+      cells+='<button type="button" class="hc2 hd'+lv(cnt[ds])+'" data-heat="'+ds+'" title="'+mdw(ds)+'：'+(cnt[ds]||0)+' 張低於平常價" aria-label="'+mdw(ds)+' '+(cnt[ds]||0)+' 張低於平常價"></button>';
+    }
+    rowsH+='<div class="hb-row'+(ym===st.month?' cur':'')+'"><span class="ml">'+label+'</span>'+cells+'</div>';
+    strip+='<div class="hs-m"><span class="ml">'+label+'</span><div class="hs-d">'+cells.replace(/<span class="hc2 x"><\/span>/g,'')+'</div></div>';
+  }
+  el.innerHTML='<div class="hb"><div class="hb-h"><span><b>哪幾天便宜票多</b><span class="hb-ex">　顏色越深，當天低於該航線平常價的票越多（點一格跳到那天）</span></span><span class="hb-scale">少<i class="hd1"></i><i class="hd2"></i><i class="hd3"></i><i class="hd4"></i>多</span></div><div class="hb-rows">'+rowsH+'</div><div class="hb-strip">'+strip+'</div></div>';
+  var cur=el.querySelector('.hb-strip .hs-m:nth-child('+(monthDiff(TODAY.slice(0,7),st.month)+1)+')');if(cur)cur.parentNode.scrollLeft=cur.offsetLeft-cur.parentNode.offsetLeft;
+}
+function monthDiff(a,b){return (+b.slice(0,4)-+a.slice(0,4))*12+(+b.slice(5)-+a.slice(5))}
+function jumpTo(ds){
+  st.month=ds.slice(0,7);render();
+  var mobile=window.matchMedia&&matchMedia('(max-width:760px)').matches,el=document.getElementById((mobile?'l-':'c-')+ds);
+  if(el){el.scrollIntoView({behavior:'smooth',block:'center'});el.classList.remove('flash');void el.offsetWidth;el.classList.add('flash')}
+}
+
+/* ===== 6 揪團候選：localStorage 被擋時只存在記憶體 ===== */
+function slLoad(){try{var v=JSON.parse(localStorage.getItem(SL_KEY)||'[]');return Array.isArray(v)?v.slice(0,SHORTLIST_MAX):[]}catch(e){return []}}
+function slSave(){try{localStorage.setItem(SL_KEY,JSON.stringify(SL))}catch(e){}}
+function slItems(){return SL.map(function(k){return ALL.filter(function(x){return x.b.id===k.id&&x.f.date===k.date})[0]}).filter(Boolean)}
+function slHas(id,date){return SL.some(function(k){return k.id===id&&k.date===date})}
+function slToggle(id,date){if(slHas(id,date))SL=SL.filter(function(k){return !(k.id===id&&k.date===date)});else if(SL.length<SHORTLIST_MAX)SL.push({id:id,date:date});slSave();renderSL()}
+function renderSL(){
+  var bar=document.getElementById('slbar'),n=FEATURES.shortlist?slItems().length:0;
+  bar.hidden=!n;document.body.classList.toggle('has-sl',!!n);document.getElementById('sl-n').textContent=n;
+}
+var NUMS=['①','②','③','④','⑤'];
+function voteText(){var it=slItems();return '我們選哪個？\n'+it.map(function(x,i){return NUMS[i]+oneLine(x)+'\n'+tkUrl(x.b.id,x.f.date)}).join('\n')+'\n（'+md(F.updated)+' 資料，價格與位子以詢問為準）'}
+function openVote(d){
+  var it=slItems(),txt=voteText();
+  var h=topHtml(d)+'<h2 class="d-title" id="d-title">一起比</h2><p class="d-info" style="border:0;padding:4px 0 0">已選 '+it.length+'／'+SHORTLIST_MAX+' 張，傳給旅伴一起投票</p><ul class="vote-list">'
+    +it.map(function(x,i){return '<li><span>'+NUMS[i]+' '+esc(oneLine(x))+'</span><button type="button" data-slrm="'+esc(x.b.id)+'_'+x.f.date+'" aria-label="移除">×</button></li>'}).join('')+'</ul>'
+    +'<textarea class="vote-txt" id="vote-txt" readonly>'+esc(txt)+'</textarea>'
+    +'<div class="acts"><a class="act" href="'+share(txt)+'" target="_blank" rel="noopener">用 LINE 分享</a><button type="button" class="act" id="vote-copy">複製文字</button></div><p class="hint" id="vote-hint"></p>';
+  din.innerHTML=h;show();
+}
+
+/* ===== 7 價格走勢：history/ 每週快照 ===== */
+function loadHistory(){
+  var inl=document.getElementById('history-data');
+  if(inl){HIST=JSON.parse(inl.textContent);return}
+  fetch('history/index.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(ix){
+    return Promise.all(ix.weeks.map(function(w){return fetch('history/'+w+'.json').then(function(r){return r.json()}).then(function(j){return [w,j]})}))
+  }).then(function(a){HIST={weeks:{}};a.forEach(function(p){HIST.weeks[p[0]]=p[1]})}).catch(function(){HIST={weeks:{}}});
+}
+function trendHtml(b){
+  if(!FEATURES.priceHistory||!HIST)return '';
+  var pts=Object.keys(HIST.weeks).sort().map(function(w){var r=(HIST.weeks[w].r||{})[b.id];if(!r)return null;var ps=Object.keys(r).map(function(k){return r[k]});return ps.length?{w:w,p:Math.min.apply(null,ps)}:null}).filter(Boolean);
+  var h='<div class="trend"><h3>這班的價格走勢（每週最低價）</h3>';
+  if(pts.length<HISTORY_MIN_WEEKS)return h+'<p class="acc">價格紀錄累積中（已 '+pts.length+' 週）</p></div>';
+  var W=480,H=110,P=26,mn=Math.min.apply(null,pts.map(function(p){return p.p})),mx=Math.max.apply(null,pts.map(function(p){return p.p})),span=mx-mn||1;
+  var xy=pts.map(function(p,i){return [P+(W-2*P)*(pts.length===1?0:i/(pts.length-1)),P/2+(H-P*1.5)*(1-(p.p-mn)/span)]});
+  return h+'<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="每週最低價走勢"><polyline fill="none" stroke="#1C3A8A" stroke-width="2.5" points="'+xy.map(function(a){return a.join(',')}).join(' ')+'"/>'
+    +xy.map(function(a,i){return '<circle cx="'+a[0]+'" cy="'+a[1]+'" r="3.5" fill="#1C3A8A"/><text x="'+a[0]+'" y="'+(H-4)+'" font-size="11" text-anchor="middle" fill="#5E6B84">'+(+pts[i].w.slice(4,6))+'/'+(+pts[i].w.slice(6))+'</text>'}).join('')
+    +'<text x="'+P+'" y="12" font-size="11" fill="#46536F">'+money(mx)+'</text></svg></div>';
+}
+
+/* ===== 細節視窗的追加區塊：3 玩滿、4 前後比、7 走勢 ===== */
+function detailExtras(x){
+  var b=x.b,f=x.f,h='';
+  if(FEATURES.playFull&&isPlay(b))h+='<p class="d-play"><b>玩滿</b>　去程 '+esc(b.go.arr)+' 抵達、回程 '+esc(b.back.dep)+' 起飛，第一天和最後一天都能玩</p>';
+  if(FEATURES.nearbyDays){
+    var by={};ALL.forEach(function(y){if(y.b===b)by[y.f.date]=y});
+    var ds=[];for(var i=-NEARBY;i<=NEARBY;i++)ds.push(add(f.date,i));
+    var ps=ds.filter(function(d){return by[d]&&!by[d].f.waitlist}).map(function(d){return by[d].f.price}),lo=ps.length?Math.min.apply(null,ps):null;
+    h+='<div class="near"><h3>前後幾天比一比</h3><div class="near-row">'+ds.map(function(d){var y=by[d],cls='nd'+(d===f.date?' on':'')+(y&&!y.f.waitlist&&y.f.price===lo?' cheap':'')+(y?'':' none');
+      var inner=md(d)+'（'+WD[pd(d).getDay()]+'）<b class="num">'+(y?'<i class="cur">$</i>'+y.f.price.toLocaleString('en-US'):'—')+'</b>';
+      return y?'<button type="button" class="'+cls+'" data-id="'+esc(b.id)+'" data-date="'+d+'">'+inner+'</button>':'<span class="'+cls+'">'+inner+'</span>'}).join('')+'</div></div>';
+  }
+  h+=trendHtml(b);
+  return h;
+}
+
+/* 細節視窗：每一層都記在瀏覽器歷史（pushState），返回鍵／手機返回＝回上一層，最上層再返回＝關閉 */
+var dlg=document.getElementById('dlg'),din=document.getElementById('dlg-in');
+var NAV=!!(window.history&&history.pushState);
+function hstate(){try{return history.state}catch(e){return null}}
+function depth(){var s=hstate();return s&&s.dlg?(s.d||1):0}
+function viewHash(v){return v.v==='t'?'#t='+encodeURIComponent(v.id)+'_'+v.date:v.v==='day'?'#day='+v.ds:location.hash}
+function show(){if(!dlg.open){dlg.showModal?dlg.showModal():dlg.setAttribute('open','')}din.scrollTop=0;dlg.scrollTop=0;din.focus({preventScroll:true})}
+function hardClose(){if(dlg.open){dlg.close?dlg.close():dlg.removeAttribute('open')}}
+/* 開新的一層 */
+function go(v){
+  var d=dlg.open?depth()+1:1;
+  if(NAV){try{history.pushState({dlg:v,d:d},'',viewHash(v))}catch(e){}}
+  if(!renderView(v,d)){if(NAV&&depth()===d){try{history.back()}catch(e){}}return}
+  if(v.v==='t'&&!v.more&&typeof gtag==='function'){var b=F.byId[v.id];gtag('event','ticket_open',{dest:b.dest,airline:b.airline,days:b.days,dep_date:v.date,price:(curX||{f:{}}).f.price})}
+}
+/* 重畫目前這層（例如加入一起比之後） */
+function redraw(){var s=hstate();if(s&&s.dlg)renderView(s.dlg,s.d);}
+function back(){if(depth()>1){try{history.back();return}catch(e){}}closeAll()}
+function closeAll(){var d=depth();if(NAV&&d>0){try{history.go(-d);return}catch(e){}}hardClose()}
+window.addEventListener('popstate',function(e){var s=e.state;if(s&&s.dlg&&F)renderView(s.dlg,s.d);else hardClose()});
+/* Esc／Android 返回手勢：只退一層；瀏覽器若硬關掉視窗，就把歷史也退乾淨 */
+dlg.addEventListener('cancel',function(e){if(depth()>0){e.preventDefault();back()}});
+dlg.addEventListener('close',function(){if(dlg.open)return;var d=depth();if(NAV&&d>0){try{history.go(-d)}catch(e){}}});
+function renderView(v,d){
+  if(!v)return false;
+  if(v.v==='t')return openTicket(v.id,v.date,!!v.more,d);
+  if(v.v==='day'){openDay(v.ds,d);return true}
+  if(v.v==='vote'){if(!slItems().length)return false;openVote(d);return true}
+  return false;
+}
+function topHtml(d){return '<button class="x" type="button" aria-label="關閉" data-close>×</button>'+(d>1?'<div class="d-nav"><button type="button" class="d-back" data-back>‹ 返回</button></div>':'')}
+var curX=null;
+function openTicket(id,date,more,d){
+  var b=F.byId[id];if(!b)return false;
+  var x=ALL.filter(function(y){return y.b===b&&y.f.date===date})[0]||ALL.filter(function(y){return y.b===b})[0];if(!x)return false;
+  curX=x;
+  var f=x.f,bag=(b.baggage||'').replace(/^含稅[、，]?/,'');
+  var tags=promoOf(x,true).replace(/<span class="bd drop">[^<]*<\/span>/,'')+statusOf(x)+reqBadge(b);
+  var where='<div class="d-where"><span class="city" style="--c:'+color(b.dest)+'">'+esc(b.dest)+'</span><span class="d-days">'+b.days+'日</span></div>';
+  var h=topHtml(d);
+  if(more){
+    /* 第二層「更多」：分享、前後比一比、這班全部出發日 */
+    h+='<div class="d-head">'+where+'<div class="pp num">'+money(f.price)+'</div></div>'
+     +'<p class="d-sub" id="d-title"><span class="nw">'+esc(mdw(f.date)+' 去 → '+mdw(x.ret)+' 回')+'</span> · <span class="nw">'+esc(b.airline+' '+b.go.flight+'／'+b.back.flight)+'</span></p>';
+    h+=shareHtml(x)+detailExtras(x);
+    var bym={},others=ALL.filter(function(y){return y.b===b});
+    others.forEach(function(y){(bym[y.f.date.slice(0,7)]=bym[y.f.date.slice(0,7)]||[]).push(y)});
+    h+='<details class="d-dates"><summary>這班全部出發日（共 '+others.length+' 天）</summary>';
+    Object.keys(bym).sort().forEach(function(m){
+      h+='<p class="mh">'+mlabel(m)+'</p><div class="dchips">';
+      bym[m].forEach(function(y){h+='<button type="button" class="dchip'+(y.f.date===f.date?' on':'')+(y.f.waitlist?' w':'')+'" data-id="'+b.id+'" data-date="'+y.f.date+'">'+md(y.f.date)+' <b class="num">'+money(y.f.price)+'</b>'+(y.f.waitlist?' 候補':'')+'</button>'});
+      h+='</div>';
+    });
+    h+='</details>';
+  }else{
+    /* 第一層：哪裡＋幾天＋價格 → 標籤 → 航空與去回程航班 → 需求單／行李 → 更多 */
+    h+='<div class="d-head">'+where+'<div class="pp num">'+money(f.price)+(f.prevPrice>f.price?'<small class="save">比上週便宜 '+money(f.prevPrice-f.price)+'</small>':'')+'</div></div>'
+     +'<div class="d-when" id="d-title">'+esc(mdw(f.date))+' 去 → '+esc(mdw(x.ret))+' 回<small>'+esc(b.from+'出發'+(holName(f.date)?' · '+holName(f.date)+'出發':''))+'</small></div>'
+     +'<div class="d-tags">'+tags+'</div>'
+     +'<div class="d-air"><div class="an">'+esc(b.airline)+'<small>'+esc(b.go.flight+'／'+b.back.flight)+'</small></div><div class="legs">'
+     +'<div class="leg"><span class="lb">去程</span><span class="fn">'+esc(b.go.flight)+'<small>'+esc(b.go.route||'')+'</small></span><span class="tm">'+esc(md(f.date)+' '+b.go.dep+' → '+b.go.arr)+(redT(b.go.dep)?'<span class="rd">紅眼</span>':'')+'</span></div>'
+     +'<div class="leg back"><span class="lb">回程</span><span class="fn">'+esc(b.back.flight)+'<small>'+esc(b.back.route||'')+'</small></span><span class="tm">'+esc(md(x.ret)+' '+b.back.dep+' → '+b.back.arr)+(redT(b.back.dep)?'<span class="rd">紅眼</span>':'')+'</span></div></div></div>'
+     +(isReq(b)?'<p class="d-req"><b>'+esc(REQ_LABEL)+'：</b>'+esc(REQ_NOTE)+'</p>':'')
+     +'<p class="d-info"><b>含稅含行李</b>'+(bag?'：'+esc(bag):'')+(b.notes.length?'。'+esc(b.notes.join('、')):'')+'</p>'
+     +'<button type="button" class="d-morebtn" data-more="'+esc(b.id)+'_'+f.date+'"><span>更多<small>分享、前後幾天比一比、全部出發日</small></span><span aria-hidden="true">›</span></button>';
+  }
+  var msg='我想詢問 '+md(f.date)+'→'+md(x.ret)+' '+b.dest+' '+sa(b.airline)+' '+b.days+'日 '+money(f.price)+'（'+b.from+'出發 '+b.go.flight+'/'+b.back.flight+'）';
+  h+='<div class="d-cta"><a class="btn-line" href="'+LINE+'" target="_blank" rel="noopener" data-msg="'+esc(msg)+'">LINE 詢問這張票</a><p class="hint" id="hint">會先幫你複製詢問文字，開 LINE 後貼上即可</p><a class="join-mini" href="'+COMMUNITY+'" target="_blank" rel="noopener">想等更便宜？加入 LINE 社群，每週三第一手更新 ›</a></div>';
+  din.innerHTML=h;show();
+  return true;
+}
+/* 「分享」一個按鈕，點開兩個選項：傳這張給朋友／加入多張一起比 */
+function shareHtml(x){
+  var opts='';
+  if(FEATURES.shareFriend){var t=oneLine(x)+'（'+md(F.updated)+' 資料，以詢問為準）\n'+tkUrl(x.b.id,x.f.date);opts+='<a class="act" href="'+share(t)+'" target="_blank" rel="noopener">傳這張給朋友</a>'}
+  if(FEATURES.shortlist){var on=slHas(x.b.id,x.f.date),full=!on&&SL.length>=SHORTLIST_MAX;opts+='<button type="button" class="act'+(on?' on':'')+'" data-sl="'+esc(x.b.id)+'_'+x.f.date+'"'+(full?' disabled':'')+'>'+(on?'已加入一起比 ✓（點一下移除）':full?'一起比已滿 '+SHORTLIST_MAX+' 張':'加入多張一起比')+'</button>'}
+  if(!opts)return '';
+  return '<div class="shr"><button type="button" class="act" id="shr-btn" aria-expanded="false" style="width:100%">分享</button><div class="shr-menu" id="shr-menu" hidden>'+opts+'</div></div>';
+}
+function openDay(ds,d){
+  var list=ALL.filter(function(x){return x.f.date===ds&&pass(x)}).sort(sortFn),hn=holName(ds);
+  var h=topHtml(d)+'<h2 class="d-title" id="d-title">'+esc(mdw(ds))+(hn?' '+esc(hn):'')+' 出發</h2><p class="d-info" style="border:0;padding:4px 0 0">共 '+list.length+' 筆，點票看細節</p><div class="day-list">';
+  list.forEach(function(x){h+=card(x)});
+  din.innerHTML=h+'</div>';show();
+}
+function qfReset(){st.cap=0;st.wd={};st.days={};st.play=false;st.goR=[0,TIME_N];st.backR=[0,TIME_N];st.al={};st.red=false}
+document.addEventListener('click',function(e){
+  var q=e.target.closest('[data-qf]');
+  if(q){var k=q.getAttribute('data-qf'),v=+q.getAttribute('data-v');
+    if(k==='cap')st.cap=v;else if(k==='play')st.play=!st.play;else{var o=st[k];if(o[v])delete o[v];else o[v]=1}
+    render();return}
+  var qa=e.target.closest('[data-qal]');if(qa){var an=qa.getAttribute('data-qal');if(st.al[an])delete st.al[an];else st.al[an]=1;render();return}
+  var qr=e.target.closest('[data-qred]');if(qr){st.red=!st.red;render();return}
+  var hb=e.target.closest('[data-heat]');if(hb){jumpTo(hb.getAttribute('data-heat'));return}
+  if(e.target.closest('[data-back]')){back();return}
+  var mo=e.target.closest('[data-more]');if(mo){var pm=mo.getAttribute('data-more').split('_');go({v:'t',id:pm[0],date:pm[1],more:true});return}
+  var sl=e.target.closest('[data-sl]');if(sl){var p=sl.getAttribute('data-sl').split('_');slToggle(p[0],p[1]);redraw();var mn=document.getElementById('shr-menu');if(mn){mn.hidden=false;var sb0=document.getElementById('shr-btn');if(sb0)sb0.setAttribute('aria-expanded','true')}return}
+  var sb=e.target.closest('#shr-btn');if(sb){var mm=document.getElementById('shr-menu');mm.hidden=!mm.hidden;sb.setAttribute('aria-expanded',mm.hidden?'false':'true');return}
+  if(e.target.closest('#qf-clear')){qfReset();render();return}
+  var ib=e.target.closest('#ibtn');if(ib){var ip=document.getElementById('ipanel'),o=ip.hidden;ip.hidden=!o;ib.setAttribute('aria-expanded',o?'true':'false');return}
+  var rm=e.target.closest('[data-slrm]');if(rm){var p2=rm.getAttribute('data-slrm').split('_');slToggle(p2[0],p2[1]);if(slItems().length)redraw();else closeAll();return}
+  if(e.target.closest('#sl-go')){go({v:'vote'});return}
+  if(e.target.closest('#vote-copy')){var ta=document.getElementById('vote-txt'),vh=document.getElementById('vote-hint');
+    try{navigator.clipboard.writeText(ta.value).then(function(){vh.textContent='已複製，貼到群組就可以投票'},function(){ta.select();vh.textContent='已選取文字，請按複製'})}catch(err){ta.select();vh.textContent='已選取文字，請按複製'}return}
+  var fb=e.target.closest('#fbtn');if(fb){var pn=document.getElementById('mpanel'),open=pn.hidden;pn.hidden=!open;fb.setAttribute('aria-expanded',open?'true':'false');return}
+  var t=e.target.closest('.tk,.tk2,.dchip,button.nd');if(t){go({v:'t',id:t.getAttribute('data-id'),date:t.getAttribute('data-date')});return}
+  var m=e.target.closest('.more,.showall');if(m){go({v:'day',ds:m.getAttribute('data-day')});return}
+  if(e.target.closest('[data-close]')||e.target===dlg){closeAll();return}
+  var l=e.target.closest('a[data-msg]');
+  if(l){var msg=l.getAttribute('data-msg'),hint=document.getElementById('hint');
+    try{navigator.clipboard.writeText(msg).then(function(){hint.textContent='已複製：'+msg},function(){hint.textContent='請在 LINE 輸入：'+msg})}catch(err){hint.textContent='請在 LINE 輸入：'+msg}}
+});
+/* 時間拉桿：拖的時候只更新文字與月曆，不重畫篩選面板（不然手指會被打斷） */
+document.addEventListener('input',function(e){
+  var w=e.target.closest&&e.target.closest('[data-rg]');if(!w)return;
+  var k=w.getAttribute('data-rg'),lo=w.querySelector('.rg-lo'),hi=w.querySelector('.rg-hi'),a=+lo.value,b=+hi.value;
+  if(a>b-1){if(e.target===lo){a=Math.max(0,b-1);lo.value=a}else{b=Math.min(TIME_N,a+1);hi.value=b}}
+  st[k]=[a,b];rangeSync(w);
+  clearTimeout(rgTimer);rgTimer=setTimeout(function(){render({keepQF:true})},80);
+});
+var mq=window.matchMedia&&matchMedia('(max-width:760px)');if(mq&&mq.addEventListener)mq.addEventListener('change',function(){if(F)render()});
+
+function fail(){var e=document.getElementById('empty');e.hidden=false;e.textContent='票價暫時載入不了，請直接 LINE 詢問。'}
+var fi=document.getElementById('fares-data'),hi=document.getElementById('holidays-data');
+if(fi){init(JSON.parse(fi.textContent),hi?JSON.parse(hi.textContent):null)}
+else{Promise.all([fetch('fares.json',{cache:'no-cache'}).then(function(r){return r.json()}),fetch('holidays.json',{cache:'no-cache'}).then(function(r){return r.json()}).catch(function(){return null})]).then(function(a){init(a[0],a[1])}).catch(fail)}
+})();
+</script>
+<script>
+/* LINE 點擊追蹤（GA4 事件）：與其他頁相同；社群連結送 line_community_click */
+(function(){
+function send(name,p){if(typeof gtag==='function'){p=p||{};p.page=location.pathname;p.transport_type='beacon';gtag('event',name,p)}}
+document.addEventListener('click',function(e){
+  var a=e.target.closest&&e.target.closest('a[href*="line.me"]');if(!a)return;
+  var sec=a.closest('section,nav,footer,header,dialog'),where=sec?(sec.id||sec.className||sec.tagName).toString().split(' ')[0]:'';
+  send(a.href.indexOf('/ti/g2/')>-1?'line_community_click':'line_chat_click',{link_location:where,link_text:(a.textContent||'').trim().slice(0,40)});
+},true);
+})();
+</script>
+</body>
+</html>

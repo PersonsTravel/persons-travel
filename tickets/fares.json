@@ -1,0 +1,10346 @@
+{
+ "updated": "2026-12-23",
+ "demo": false,
+ "blocks": [
+  {
+   "id": "MM6200225-MM627-4",
+   "dest": "東京",
+   "from": "台北",
+   "airline": "樂桃航空",
+   "days": 4,
+   "go": {
+    "flight": "MM620",
+    "dep": "02:25",
+    "arr": "06:30",
+    "route": "桃園→成田"
+   },
+   "back": {
+    "flight": "MM627",
+    "dep": "22:05",
+    "arr": "01:25+1",
+    "route": "成田→桃園"
+   },
+   "baggage": "含稅、20KG託運＋7KG手提",
+   "notes": [],
+   "fares": [
+    {
+     "date": "2027-02-07",
+     "price": 23999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-04",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-11",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    }
+   ],
+   "isNewBlock": false
+  },
+  {
+   "id": "MM6200200-MM627-4",
+   "dest": "東京",
+   "from": "台北",
+   "airline": "樂桃航空",
+   "days": 4,
+   "go": {
+    "flight": "MM620",
+    "dep": "02:00",
+    "arr": "06:30",
+    "route": "桃園→成田"
+   },
+   "back": {
+    "flight": "MM627",
+    "dep": "22:10",
+    "arr": "01:00+1",
+    "route": "成田→桃園"
+   },
+   "baggage": "含稅、20KG託運＋7KG手提",
+   "notes": [
+    "夏季時刻"
+   ],
+   "fares": [
+    {
+     "date": "2027-03-04",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-11",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-18",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false,
+     "isNew": true
+    },
+    {
+     "date": "2027-04-03",
+     "price": 28900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-08",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-06",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-13",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-20",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-27",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-03",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-24",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-01",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-29",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-26",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-02",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-09",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-30",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    }
+   ],
+   "isNewBlock": false
+  },
+  {
+   "id": "MM6200225-MM627-5",
+   "dest": "東京",
+   "from": "台北",
+   "airline": "樂桃航空",
+   "days": 5,
+   "go": {
+    "flight": "MM620",
+    "dep": "02:25",
+    "arr": "06:30",
+    "route": "桃園→成田"
+   },
+   "back": {
+    "flight": "MM627",
+    "dep": "22:05",
+    "arr": "01:25+1",
+    "route": "成田→桃園"
+   },
+   "baggage": "含稅、20KG託運＋7KG手提",
+   "notes": [],
+   "fares": [
+    {
+     "date": "2027-02-07",
+     "price": 24999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    }
+   ],
+   "isNewBlock": false
+  },
+  {
+   "id": "MM6261040-MM623-5",
+   "dest": "東京",
+   "from": "台北",
+   "airline": "樂桃航空",
+   "days": 5,
+   "go": {
+    "flight": "MM626",
+    "dep": "10:40",
+    "arr": "14:55",
+    "route": "桃園→成田"
+   },
+   "back": {
+    "flight": "MM623",
+    "dep": "16:40",
+    "arr": "20:00",
+    "route": "成田→桃園"
+   },
+   "baggage": "含稅、20KG託運＋7KG手提",
+   "notes": [],
+   "fares": [
+    {
+     "date": "2027-01-09",
+     "price": 11999,
+     "waitlist": true,
+     "seats": null,
+     "promo": false,
+     "isNew": true
+    },
+    {
+     "date": "2027-01-16",
+     "price": 13299,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-01-21",
+     "price": 14099,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-01-24",
+     "price": 14299,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-01-26",
+     "price": 14299,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-07",
+     "price": 29500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-13",
+     "price": 12000,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-15",
+     "price": 11500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-16",
+     "price": 12000,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-17",
+     "price": 12000,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-18",
+     "price": 12799,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-21",
+     "price": 11999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-22",
+     "price": 11999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-23",
+     "price": 11999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-24",
+     "price": 13499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-25",
+     "price": 15999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-26",
+     "price": 15899,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-28",
+     "price": 12499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-01",
+     "price": 11500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-02",
+     "price": 12000,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-03",
+     "price": 12000,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-04",
+     "price": 12000,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-05",
+     "price": 12000,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-06",
+     "price": 12000,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-07",
+     "price": 12000,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-08",
+     "price": 11500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-09",
+     "price": 12000,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-10",
+     "price": 12000,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-11",
+     "price": 12000,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-12",
+     "price": 12000,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-13",
+     "price": 12199,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-14",
+     "price": 12000,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-15",
+     "price": 12000,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-16",
+     "price": 12000,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-17",
+     "price": 12199,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-18",
+     "price": 12199,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-19",
+     "price": 12199,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-20",
+     "price": 12399,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-21",
+     "price": 12399,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-22",
+     "price": 13000,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-23",
+     "price": 13099,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-28",
+     "price": 13900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-29",
+     "price": 13900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-30",
+     "price": 13900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-31",
+     "price": 14400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-03",
+     "price": 26900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-04",
+     "price": 16900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-06",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-07",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-08",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-09",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-10",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-11",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-12",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-13",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-06",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-07",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-16",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-17",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-18",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-19",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-20",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-21",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-23",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-24",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-25",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-26",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-27",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-28",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-30",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-31",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-01",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-02",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-03",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-07",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-08",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-09",
+     "price": 16900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-10",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-11",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-13",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-14",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-15",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-16",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-17",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-20",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-21",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-22",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-23",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-24",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-25",
+     "price": 13400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-26",
+     "price": 14400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-27",
+     "price": 13400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-28",
+     "price": 13400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-29",
+     "price": 13400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-30",
+     "price": 14400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-01",
+     "price": 14400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-02",
+     "price": 14400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-03",
+     "price": 14400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-04",
+     "price": 13900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-05",
+     "price": 13900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-06",
+     "price": 13900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-07",
+     "price": 14400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-11",
+     "price": 13400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-12",
+     "price": 13400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-13",
+     "price": 13400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-14",
+     "price": 14400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-15",
+     "price": 13900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-16",
+     "price": 13900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-17",
+     "price": 14400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-18",
+     "price": 13400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-19",
+     "price": 13400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-20",
+     "price": 13400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-21",
+     "price": 14400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-22",
+     "price": 13900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-23",
+     "price": 13900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-24",
+     "price": 14400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-25",
+     "price": 13400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-26",
+     "price": 13400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-27",
+     "price": 13400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-28",
+     "price": 13900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-29",
+     "price": 13900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-30",
+     "price": 13900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-01",
+     "price": 13400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-17",
+     "price": 13400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-19",
+     "price": 13900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-20",
+     "price": 13900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-22",
+     "price": 13400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-24",
+     "price": 13400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-25",
+     "price": 13900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-26",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-27",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-28",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-29",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-30",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-31",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-01",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-02",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-03",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-04",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-05",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-06",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-07",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-08",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-09",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-10",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-28",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-29",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-30",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-01",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-02",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-04",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-05",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-08",
+     "price": 15900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-11",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-12",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-14",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-15",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-17",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-18",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-19",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-22",
+     "price": 15900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-25",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-26",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    }
+   ],
+   "isNewBlock": false
+  },
+  {
+   "id": "TR8660650-TR867-5",
+   "dest": "東京",
+   "from": "台北",
+   "airline": "酷航",
+   "days": 5,
+   "go": {
+    "flight": "TR866",
+    "dep": "06:50",
+    "arr": "10:55",
+    "route": "桃園→成田"
+   },
+   "back": {
+    "flight": "TR867",
+    "dep": "12:10",
+    "arr": "15:10",
+    "route": "成田→桃園"
+   },
+   "baggage": "含稅、20KG託運＋7KG手提",
+   "notes": [],
+   "fares": [
+    {
+     "date": "2026-12-25",
+     "price": 16000,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-01-01",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-01-02",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-01-03",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    }
+   ],
+   "isNewBlock": false
+  },
+  {
+   "id": "D73781540-D7379-4",
+   "dest": "大阪",
+   "from": "台北",
+   "airline": "亞洲航空",
+   "days": 4,
+   "go": {
+    "flight": "D7378",
+    "dep": "15:40",
+    "arr": "19:20",
+    "route": "桃園→關西"
+   },
+   "back": {
+    "flight": "D7379",
+    "dep": "20:45",
+    "arr": "23:05",
+    "route": "關西→桃園"
+   },
+   "baggage": "含稅、20KG託運＋7KG手提",
+   "notes": [],
+   "fares": [
+    {
+     "date": "2027-02-04",
+     "price": 25900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-11",
+     "price": 16900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-04",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    }
+   ],
+   "isNewBlock": false
+  },
+  {
+   "id": "AK1761540-AK177-5",
+   "dest": "大阪",
+   "from": "台北",
+   "airline": "亞洲航空",
+   "days": 5,
+   "go": {
+    "flight": "AK176",
+    "dep": "15:40",
+    "arr": "19:30",
+    "route": "桃園→關西"
+   },
+   "back": {
+    "flight": "AK177",
+    "dep": "20:55",
+    "arr": "23:15",
+    "route": "關西→桃園"
+   },
+   "baggage": "含稅、20KG託運＋7KG手提",
+   "notes": [],
+   "fares": [
+    {
+     "date": "2027-02-20",
+     "price": 10499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-27",
+     "price": 13999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-06",
+     "price": 10999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-25",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-01",
+     "price": 14900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-12",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-15",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-19",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-22",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-06",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-10",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-13",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-17",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-20",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-24",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-27",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-31",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-03",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-10",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-14",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-17",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-21",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-24",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-28",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-01",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-05",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-08",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-12",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-15",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-19",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-22",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-26",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    }
+   ],
+   "isNewBlock": false
+  },
+  {
+   "id": "MM0240940-MM027-5",
+   "dest": "大阪",
+   "from": "台北",
+   "airline": "樂桃航空",
+   "days": 5,
+   "go": {
+    "flight": "MM024",
+    "dep": "09:40",
+    "arr": "13:10",
+    "route": "桃園→關西"
+   },
+   "back": {
+    "flight": "MM027",
+    "dep": "15:25",
+    "arr": "17:55",
+    "route": "關西→桃園"
+   },
+   "baggage": "含稅、20KG託運＋7KG手提",
+   "notes": [],
+   "fares": [
+    {
+     "date": "2027-01-06",
+     "price": 8999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false,
+     "prevPrice": 11499
+    },
+    {
+     "date": "2027-01-07",
+     "price": 8999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false,
+     "prevPrice": 11499
+    },
+    {
+     "date": "2027-01-08",
+     "price": 8999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false,
+     "prevPrice": 11499
+    },
+    {
+     "date": "2027-01-09",
+     "price": 12000,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-01-13",
+     "price": 11999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-01-14",
+     "price": 11499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false,
+     "prevPrice": 11999
+    },
+    {
+     "date": "2027-01-15",
+     "price": 11499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false,
+     "prevPrice": 11999
+    },
+    {
+     "date": "2027-01-16",
+     "price": 11999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-01-17",
+     "price": 11799,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-07",
+     "price": 30500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-17",
+     "price": 12500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-19",
+     "price": 12500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-20",
+     "price": 12500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-26",
+     "price": 15999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-27",
+     "price": 15999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-28",
+     "price": 11999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-01",
+     "price": 12000,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-02",
+     "price": 12000,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-03",
+     "price": 11999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-04",
+     "price": 11999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-05",
+     "price": 11999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-06",
+     "price": 12500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-07",
+     "price": 12000,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-09",
+     "price": 12000,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-10",
+     "price": 11999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-11",
+     "price": 11999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-12",
+     "price": 12500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-13",
+     "price": 11999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-14",
+     "price": 12000,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-15",
+     "price": 11499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-16",
+     "price": 12000,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-17",
+     "price": 11999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-18",
+     "price": 11999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-19",
+     "price": 11999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-20",
+     "price": 11999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-21",
+     "price": 11799,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-22",
+     "price": 11499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-23",
+     "price": 11799,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-24",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-25",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-26",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-29",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-30",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-31",
+     "price": 13900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-02",
+     "price": 27900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-03",
+     "price": 27900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-04",
+     "price": 16900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-05",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-06",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-07",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-08",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-09",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-10",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-11",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-12",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-13",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-14",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-15",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-16",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-17",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-18",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-19",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-20",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-21",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-22",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-23",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-24",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-25",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-26",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-06",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-07",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-08",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-09",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-10",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-11",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-12",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-13",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-14",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-15",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-16",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-17",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-18",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-19",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-20",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-21",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-22",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-23",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-24",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-25",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-26",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-27",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-28",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-29",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-30",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-31",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-01",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-02",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-03",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-04",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-05",
+     "price": 14900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-06",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-07",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-08",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-09",
+     "price": 14900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-10",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-11",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-12",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-13",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-14",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-15",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-16",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-17",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-18",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-19",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-20",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-21",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-22",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-23",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-24",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-25",
+     "price": 13900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-26",
+     "price": 14400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-27",
+     "price": 13900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-28",
+     "price": 13900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-29",
+     "price": 13900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-30",
+     "price": 13900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-01",
+     "price": 13900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-02",
+     "price": 13900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-03",
+     "price": 14400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-04",
+     "price": 13900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-05",
+     "price": 13900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-06",
+     "price": 13900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-07",
+     "price": 13900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-08",
+     "price": 13900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-09",
+     "price": 13900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-10",
+     "price": 14400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-11",
+     "price": 13400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-12",
+     "price": 13400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-13",
+     "price": 13400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-14",
+     "price": 13900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-15",
+     "price": 13900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-16",
+     "price": 13900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-18",
+     "price": 13400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-20",
+     "price": 13400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-21",
+     "price": 13900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-22",
+     "price": 13900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-23",
+     "price": 13900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-25",
+     "price": 13400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-26",
+     "price": 13400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-27",
+     "price": 13400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-28",
+     "price": 13900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-29",
+     "price": 13900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-30",
+     "price": 13900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-01",
+     "price": 13400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-02",
+     "price": 13400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-03",
+     "price": 13400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-05",
+     "price": 13900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-06",
+     "price": 13900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-15",
+     "price": 13400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-16",
+     "price": 13400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-17",
+     "price": 13400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-18",
+     "price": 13900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-19",
+     "price": 13900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-20",
+     "price": 13900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-22",
+     "price": 13400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-23",
+     "price": 13400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-24",
+     "price": 13400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-25",
+     "price": 13900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-26",
+     "price": 13400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-27",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-28",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-01",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-02",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-03",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-04",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-05",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-06",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-07",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-08",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-09",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-10",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-11",
+     "price": 14900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-12",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-13",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-14",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-15",
+     "price": 14900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-16",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-23",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-24",
+     "price": 15900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-25",
+     "price": 15900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-27",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-29",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-30",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-01",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-02",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-03",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-04",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-05",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-10",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-13",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-14",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-15",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-16",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-17",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-18",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-19",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-22",
+     "price": 16900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-23",
+     "price": 16900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-24",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-25",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-26",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    }
+   ],
+   "isNewBlock": false
+  },
+  {
+   "id": "MM0240940-MM025-6",
+   "dest": "大阪",
+   "from": "台北",
+   "airline": "樂桃航空",
+   "days": 6,
+   "go": {
+    "flight": "MM024",
+    "dep": "09:40",
+    "arr": "13:10",
+    "route": "桃園→關西"
+   },
+   "back": {
+    "flight": "MM025",
+    "dep": "10:10",
+    "arr": "12:40",
+    "route": "關西→桃園"
+   },
+   "baggage": "含稅、20KG託運＋7KG手提",
+   "notes": [],
+   "fares": [
+    {
+     "date": "2027-02-16",
+     "price": 11499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-24",
+     "price": 11799,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-02",
+     "price": 10999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-09",
+     "price": 10999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-16",
+     "price": 11299,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    }
+   ],
+   "isNewBlock": false
+  },
+  {
+   "id": "MM7240225-MM723-5",
+   "dest": "名古屋",
+   "from": "台北",
+   "airline": "樂桃航空",
+   "days": 5,
+   "go": {
+    "flight": "MM724",
+    "dep": "02:25",
+    "arr": "06:25",
+    "route": "桃園→中部"
+   },
+   "back": {
+    "flight": "MM723",
+    "dep": "22:55",
+    "arr": "01:30+1",
+    "route": "中部→桃園"
+   },
+   "baggage": "含稅、20KG託運＋7KG手提",
+   "notes": [],
+   "fares": [
+    {
+     "date": "2027-02-07",
+     "price": 24900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-25",
+     "price": 13999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-26",
+     "price": 14500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-27",
+     "price": 14500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-02",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-04",
+     "price": 10999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-07",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-09",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-14",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-16",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-18",
+     "price": 10999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-21",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-23",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-30",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-03",
+     "price": 21900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-04",
+     "price": 15900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-13",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-18",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-20",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-25",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-27",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-11",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-16",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-18",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-23",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-25",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-30",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-01",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-06",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-08",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-13",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-15",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-20",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-22",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-27",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-29",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-04",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-06",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-11",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-13",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-18",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-20",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-25",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-27",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-01",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-08",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-10",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-17",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-22",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-24",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-29",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-31",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-05",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-07",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-12",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-14",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-19",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-21",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-26",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-28",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-03",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-05",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-10",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-12",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-17",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-19",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-24",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-26",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    }
+   ],
+   "isNewBlock": false
+  },
+  {
+   "id": "AK15101155-AK1511-5",
+   "dest": "福岡",
+   "from": "台北",
+   "airline": "亞洲航空",
+   "days": 5,
+   "go": {
+    "flight": "AK1510",
+    "dep": "11:55",
+    "arr": "15:15",
+    "route": "桃園→福岡"
+   },
+   "back": {
+    "flight": "AK1511",
+    "dep": "16:05",
+    "arr": "17:55",
+    "route": "福岡→桃園"
+   },
+   "baggage": "含稅、20KG託運＋7KG手提",
+   "notes": [],
+   "fares": [
+    {
+     "date": "2027-02-02",
+     "price": 20900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-07",
+     "price": 25900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-09",
+     "price": 20900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-14",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-21",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-02",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-14",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-16",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-21",
+     "price": 14400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-23",
+     "price": 14400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-11",
+     "price": 13400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-12",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-13",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-14",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-18",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-19",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-20",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-21",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-09",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-10",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-11",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-12",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-16",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-17",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-18",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-19",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-23",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-24",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-25",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-26",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-30",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-31",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-01",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-02",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-06",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-07",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-08",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-09",
+     "price": 16900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-13",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-14",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-15",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-16",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-20",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-21",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-22",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-23",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-27",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-28",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-29",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-30",
+     "price": 13900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-04",
+     "price": 13900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-05",
+     "price": 13900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-06",
+     "price": 13900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-11",
+     "price": 14900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-13",
+     "price": 14900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-18",
+     "price": 14900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-20",
+     "price": 14900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-25",
+     "price": 14900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-26",
+     "price": 14900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-27",
+     "price": 14900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    }
+   ],
+   "isNewBlock": false
+  },
+  {
+   "id": "IT7360635-IT737-4",
+   "dest": "石垣島",
+   "from": "台北",
+   "airline": "台灣虎航",
+   "days": 4,
+   "go": {
+    "flight": "IT736",
+    "dep": "06:35",
+    "arr": "08:35",
+    "route": "桃園→石垣"
+   },
+   "back": {
+    "flight": "IT737",
+    "dep": "09:25",
+    "arr": "09:35",
+    "route": "石垣→桃園"
+   },
+   "baggage": "含稅、20KG託運＋7KG手提",
+   "notes": [],
+   "fares": [
+    {
+     "date": "2026-12-29",
+     "price": 9400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2026-12-30",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-01-05",
+     "price": 8900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-01-06",
+     "price": 8900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-01-12",
+     "price": 8900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-01-13",
+     "price": 8900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-01-19",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-01-20",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-01-26",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-01-27",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-02",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-03",
+     "price": 13900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-09",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-10",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-16",
+     "price": 8900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-17",
+     "price": 8900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-23",
+     "price": 8900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-24",
+     "price": 8900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-02",
+     "price": 8900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-03",
+     "price": 8900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-09",
+     "price": 8900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-10",
+     "price": 8900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-16",
+     "price": 8900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-17",
+     "price": 8900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-23",
+     "price": 8900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-24",
+     "price": 8900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    }
+   ],
+   "isNewBlock": false
+  },
+  {
+   "id": "IT7360635-IT737-5",
+   "dest": "石垣島",
+   "from": "台北",
+   "airline": "台灣虎航",
+   "days": 5,
+   "go": {
+    "flight": "IT736",
+    "dep": "06:35",
+    "arr": "08:35",
+    "route": "桃園→石垣"
+   },
+   "back": {
+    "flight": "IT737",
+    "dep": "09:25",
+    "arr": "09:35",
+    "route": "石垣→桃園"
+   },
+   "baggage": "含稅、20KG託運＋7KG手提",
+   "notes": [],
+   "fares": [
+    {
+     "date": "2026-12-25",
+     "price": 11500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2026-12-26",
+     "price": 9500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-01-01",
+     "price": 11500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-01-02",
+     "price": 9500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-01-08",
+     "price": 9500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-01-09",
+     "price": 9500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-01-15",
+     "price": 9500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-01-16",
+     "price": 9500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-01-22",
+     "price": 10500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-01-23",
+     "price": 10500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-01-29",
+     "price": 10500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-01-30",
+     "price": 10500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-12",
+     "price": 9500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-13",
+     "price": 9500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-19",
+     "price": 9500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-20",
+     "price": 9500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-26",
+     "price": 11500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-27",
+     "price": 11500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-05",
+     "price": 9500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-06",
+     "price": 9500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-12",
+     "price": 9500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-13",
+     "price": 9500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-19",
+     "price": 9500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-20",
+     "price": 9500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-26",
+     "price": 9500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-27",
+     "price": 9500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    }
+   ],
+   "isNewBlock": false
+  },
+  {
+   "id": "FD2301330-FD231-4",
+   "dest": "沖繩",
+   "from": "台北",
+   "airline": "亞洲航空",
+   "days": 4,
+   "go": {
+    "flight": "FD230",
+    "dep": "13:30",
+    "arr": "15:55",
+    "route": "桃園→那霸"
+   },
+   "back": {
+    "flight": "FD231",
+    "dep": "16:55",
+    "arr": "17:30",
+    "route": "那霸→桃園"
+   },
+   "baggage": "含稅、20KG託運＋7KG手提",
+   "notes": [],
+   "fares": [
+    {
+     "date": "2027-01-15",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-01-22",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-01-31",
+     "price": 10499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-14",
+     "price": 8799,
+     "waitlist": false,
+     "seats": null,
+     "promo": false,
+     "prevPrice": 9299
+    },
+    {
+     "date": "2027-02-19",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-21",
+     "price": 8799,
+     "waitlist": false,
+     "seats": null,
+     "promo": false,
+     "prevPrice": 9299
+    },
+    {
+     "date": "2027-03-05",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-07",
+     "price": 8799,
+     "waitlist": false,
+     "seats": null,
+     "promo": false,
+     "prevPrice": 9299
+    },
+    {
+     "date": "2027-03-12",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-14",
+     "price": 8799,
+     "waitlist": false,
+     "seats": null,
+     "promo": false,
+     "prevPrice": 9299
+    },
+    {
+     "date": "2027-03-19",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-21",
+     "price": 8799,
+     "waitlist": false,
+     "seats": null,
+     "promo": false,
+     "prevPrice": 9299
+    },
+    {
+     "date": "2027-04-02",
+     "price": 15900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-04",
+     "price": 14999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-09",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-11",
+     "price": 10499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-16",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-18",
+     "price": 10499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-23",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-25",
+     "price": 10499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-30",
+     "price": 14900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-02",
+     "price": 10499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-07",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-09",
+     "price": 10499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-14",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-16",
+     "price": 10499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-21",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-23",
+     "price": 10499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-28",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-30",
+     "price": 10499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-04",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-06",
+     "price": 10799,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-13",
+     "price": 10499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-18",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-20",
+     "price": 10499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false,
+     "isNew": true
+    },
+    {
+     "date": "2027-06-25",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-02",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-09",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-16",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    }
+   ],
+   "isNewBlock": false
+  },
+  {
+   "id": "MM9220935-MM929-4",
+   "dest": "沖繩",
+   "from": "台北",
+   "airline": "樂桃航空",
+   "days": 4,
+   "go": {
+    "flight": "MM922",
+    "dep": "09:35",
+    "arr": "12:20",
+    "route": "桃園→那霸"
+   },
+   "back": {
+    "flight": "MM929",
+    "dep": "16:45",
+    "arr": "17:20",
+    "route": "那霸→桃園"
+   },
+   "baggage": "含稅、20KG託運＋7KG手提",
+   "notes": [],
+   "fares": [
+    {
+     "date": "2027-02-07",
+     "price": 28900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-08",
+     "price": 22900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-14",
+     "price": 9400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-15",
+     "price": 8900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-16",
+     "price": 8900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-17",
+     "price": 9400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-18",
+     "price": 9999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-19",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-20",
+     "price": 9999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-21",
+     "price": 9400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-22",
+     "price": 8900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-23",
+     "price": 8900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-24",
+     "price": 9400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-26",
+     "price": 16900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-27",
+     "price": 16900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-28",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-01",
+     "price": 8900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-02",
+     "price": 8900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-03",
+     "price": 9400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-04",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-05",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-06",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-07",
+     "price": 9400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-08",
+     "price": 8900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-09",
+     "price": 8900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-10",
+     "price": 9400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-11",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-12",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-13",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-14",
+     "price": 9400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-15",
+     "price": 8900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-16",
+     "price": 8900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-17",
+     "price": 9400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-18",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-19",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-20",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-21",
+     "price": 9400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-22",
+     "price": 8900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-23",
+     "price": 8900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-24",
+     "price": 8999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-25",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-26",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-27",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-29",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-31",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-01",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-03",
+     "price": 25900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-04",
+     "price": 18900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-05",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-06",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-07",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-08",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-09",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-10",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-11",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-12",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-13",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-14",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-15",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-16",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-17",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-18",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-19",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-20",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-21",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-22",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-23",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-24",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-25",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-26",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-06",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-07",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-08",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-09",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-10",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-11",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-12",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-13",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-14",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-16",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-17",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-18",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-19",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-20",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-21",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-22",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-23",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-24",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-25",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-26",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-27",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-28",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-29",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-30",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-31",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-01",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-02",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-03",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-04",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-05",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-06",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-07",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-08",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-09",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-10",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-11",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-12",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-13",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-14",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-15",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-16",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-17",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-18",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-19",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-20",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-21",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-22",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-23",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-24",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-25",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-26",
+     "price": 13900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-27",
+     "price": 13400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-28",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-29",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-30",
+     "price": 13400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-01",
+     "price": 13900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-02",
+     "price": 13900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-03",
+     "price": 13900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-04",
+     "price": 13400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-05",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-06",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-07",
+     "price": 13400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-08",
+     "price": 13400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-09",
+     "price": 13400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-10",
+     "price": 13400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-11",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-12",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-13",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-14",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-15",
+     "price": 13400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-16",
+     "price": 13400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-17",
+     "price": 13400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-18",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-19",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-20",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-21",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-22",
+     "price": 13400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-23",
+     "price": 13400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-24",
+     "price": 13400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-25",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-26",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-27",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-28",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-29",
+     "price": 13400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-30",
+     "price": 13400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-31",
+     "price": 13400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-01",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-02",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-03",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-04",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-05",
+     "price": 13400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-06",
+     "price": 13400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-07",
+     "price": 13400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-08",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-09",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-10",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-11",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-12",
+     "price": 13400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-13",
+     "price": 13400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-14",
+     "price": 13400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-15",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-16",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-17",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-18",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-19",
+     "price": 13400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-20",
+     "price": 13400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-21",
+     "price": 13400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-22",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-23",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-24",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-25",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-26",
+     "price": 13400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-27",
+     "price": 13400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-28",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-29",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-30",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-31",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-01",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-02",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-03",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-04",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-05",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-06",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-07",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-08",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-09",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-10",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-11",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-12",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-13",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-14",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-15",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-16",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-17",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-18",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-19",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-20",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-21",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-22",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-23",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-24",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-26",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-27",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-28",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-29",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-30",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-01",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-02",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-03",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-04",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-05",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-06",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-09",
+     "price": 18900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-10",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-11",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-12",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-13",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-14",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-15",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-16",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-17",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-18",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-19",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-20",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-23",
+     "price": 18900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-24",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-25",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-26",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-27",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    }
+   ],
+   "isNewBlock": false
+  },
+  {
+   "id": "MM9261520-MM929-4",
+   "dest": "沖繩",
+   "from": "台北",
+   "airline": "樂桃航空",
+   "days": 4,
+   "go": {
+    "flight": "MM926",
+    "dep": "15:20",
+    "arr": "17:50",
+    "route": "桃園→那霸"
+   },
+   "back": {
+    "flight": "MM929",
+    "dep": "16:50",
+    "arr": "17:35",
+    "route": "那霸→桃園"
+   },
+   "baggage": "含稅、20KG託運＋7KG手提",
+   "notes": [],
+   "fares": [
+    {
+     "date": "2027-01-01",
+     "price": 9888,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-26",
+     "price": 14999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-28",
+     "price": 9999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    }
+   ],
+   "isNewBlock": false
+  },
+  {
+   "id": "MM9220945-MM925-5",
+   "dest": "沖繩",
+   "from": "台北",
+   "airline": "樂桃航空",
+   "days": 5,
+   "go": {
+    "flight": "MM922",
+    "dep": "09:45",
+    "arr": "12:25",
+    "route": "桃園→那霸"
+   },
+   "back": {
+    "flight": "MM925",
+    "dep": "13:35",
+    "arr": "14:20",
+    "route": "那霸→桃園"
+   },
+   "baggage": "含稅、20KG託運＋7KG手提",
+   "notes": [],
+   "fares": [
+    {
+     "date": "2027-01-06",
+     "price": 6499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false,
+     "prevPrice": 7499
+    },
+    {
+     "date": "2027-01-15",
+     "price": 8999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false,
+     "prevPrice": 9499
+    },
+    {
+     "date": "2027-01-29",
+     "price": 11999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-12",
+     "price": 9999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-13",
+     "price": 9199,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-19",
+     "price": 9799,
+     "waitlist": false,
+     "seats": null,
+     "promo": false,
+     "prevPrice": 9999
+    },
+    {
+     "date": "2027-02-26",
+     "price": 13499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-27",
+     "price": 12599,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-03",
+     "price": 8999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-05",
+     "price": 9499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-10",
+     "price": 8999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-12",
+     "price": 9499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-17",
+     "price": 8999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-19",
+     "price": 9199,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    }
+   ],
+   "isNewBlock": false
+  },
+  {
+   "id": "MM9261520-MM925-5",
+   "dest": "沖繩",
+   "from": "台北",
+   "airline": "樂桃航空",
+   "days": 5,
+   "go": {
+    "flight": "MM926",
+    "dep": "15:20",
+    "arr": "17:50",
+    "route": "桃園→那霸"
+   },
+   "back": {
+    "flight": "MM925",
+    "dep": "13:35",
+    "arr": "14:20",
+    "route": "那霸→桃園"
+   },
+   "baggage": "含稅、20KG託運＋7KG手提",
+   "notes": [],
+   "fares": [
+    {
+     "date": "2027-01-13",
+     "price": 8999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false,
+     "prevPrice": 9499
+    },
+    {
+     "date": "2027-02-07",
+     "price": 23500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-17",
+     "price": 9499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-24",
+     "price": 10500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-10",
+     "price": 10000,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-17",
+     "price": 10000,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-24",
+     "price": 9499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false,
+     "prevPrice": 9900
+    },
+    {
+     "date": "2027-03-25",
+     "price": 9499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false,
+     "prevPrice": 9900
+    },
+    {
+     "date": "2027-03-26",
+     "price": 9499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false,
+     "prevPrice": 9900
+    },
+    {
+     "date": "2027-03-27",
+     "price": 9499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false,
+     "prevPrice": 9900
+    }
+   ],
+   "isNewBlock": false
+  },
+  {
+   "id": "MM9261520-MM929-5",
+   "dest": "沖繩",
+   "from": "台北",
+   "airline": "樂桃航空",
+   "days": 5,
+   "go": {
+    "flight": "MM926",
+    "dep": "15:20",
+    "arr": "17:50",
+    "route": "桃園→那霸"
+   },
+   "back": {
+    "flight": "MM929",
+    "dep": "16:50",
+    "arr": "17:35",
+    "route": "那霸→桃園"
+   },
+   "baggage": "含稅、20KG託運＋7KG手提",
+   "notes": [],
+   "fares": [
+    {
+     "date": "2027-01-09",
+     "price": 7499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-01-14",
+     "price": 8999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-01-16",
+     "price": 8999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false,
+     "prevPrice": 9499
+    },
+    {
+     "date": "2027-01-26",
+     "price": 10999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-01-30",
+     "price": 10999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-13",
+     "price": 9999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-18",
+     "price": 9799,
+     "waitlist": false,
+     "seats": null,
+     "promo": false,
+     "prevPrice": 9999
+    },
+    {
+     "date": "2027-02-20",
+     "price": 9799,
+     "waitlist": false,
+     "seats": null,
+     "promo": false,
+     "prevPrice": 9999
+    },
+    {
+     "date": "2027-02-27",
+     "price": 13499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-04",
+     "price": 9499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-06",
+     "price": 8999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-12",
+     "price": 9199,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-13",
+     "price": 8999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-18",
+     "price": 9499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-20",
+     "price": 8999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    }
+   ],
+   "isNewBlock": false
+  },
+  {
+   "id": "MM9261435-MM925-5",
+   "dest": "沖繩",
+   "from": "台北",
+   "airline": "樂桃航空",
+   "days": 5,
+   "go": {
+    "flight": "MM926",
+    "dep": "14:35",
+    "arr": "17:20",
+    "route": "桃園→那霸"
+   },
+   "back": {
+    "flight": "MM925",
+    "dep": "13:15",
+    "arr": "13:50",
+    "route": "那霸→桃園"
+   },
+   "baggage": "含稅、20KG託運＋7KG手提",
+   "notes": [
+    "夏季時刻"
+   ],
+   "fares": [
+    {
+     "date": "2027-03-24",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-25",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-26",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-27",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-28",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-29",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-30",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-01",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-02",
+     "price": 19900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-03",
+     "price": 19900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-04",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-05",
+     "price": 10400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-06",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-07",
+     "price": 10400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-08",
+     "price": 10400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-09",
+     "price": 10400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-10",
+     "price": 10400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-11",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-12",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-13",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-14",
+     "price": 10400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-15",
+     "price": 10400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-16",
+     "price": 10400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-17",
+     "price": 10400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-18",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-19",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-20",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-21",
+     "price": 10400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-22",
+     "price": 10400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-23",
+     "price": 10400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-24",
+     "price": 10400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-25",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-26",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-06",
+     "price": 10400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-07",
+     "price": 10400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-08",
+     "price": 10400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-09",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-10",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-11",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-12",
+     "price": 10400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-13",
+     "price": 10400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-14",
+     "price": 10400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-15",
+     "price": 10400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-16",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-17",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-18",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-19",
+     "price": 10400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-20",
+     "price": 10400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-21",
+     "price": 10400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-22",
+     "price": 10400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-23",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-24",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-25",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-26",
+     "price": 10400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-27",
+     "price": 10400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-28",
+     "price": 10400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-29",
+     "price": 10400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-30",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-31",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-01",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-02",
+     "price": 10400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-03",
+     "price": 10400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-04",
+     "price": 10400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-05",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-06",
+     "price": 10400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-07",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-08",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-09",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-10",
+     "price": 10400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-11",
+     "price": 10400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-12",
+     "price": 10400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-13",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-14",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-15",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-16",
+     "price": 10400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-17",
+     "price": 10400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-18",
+     "price": 10400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-19",
+     "price": 10400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-20",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-21",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-22",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-23",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-24",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-25",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-26",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-27",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-28",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-29",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-30",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-01",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-02",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-03",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-04",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-05",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-06",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-07",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-08",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-09",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-10",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-11",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-12",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-13",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-14",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-15",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-16",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-17",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-18",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-19",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-20",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-21",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-22",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-23",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-24",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-25",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-26",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-27",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-28",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-29",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-30",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-31",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-01",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-02",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-03",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-04",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-05",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-06",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-07",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-08",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-09",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-10",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-11",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-12",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-13",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-14",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-16",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-17",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-18",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-19",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-20",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-21",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-22",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-23",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-24",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-25",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-26",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-27",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-28",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-29",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-30",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-31",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-01",
+     "price": 10400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-02",
+     "price": 10400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-03",
+     "price": 10400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-04",
+     "price": 10400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-05",
+     "price": 10400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-06",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-07",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-08",
+     "price": 10400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-09",
+     "price": 10400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-10",
+     "price": 10400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-11",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-12",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-13",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-14",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-15",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-16",
+     "price": 10400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-17",
+     "price": 10400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-18",
+     "price": 10400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-19",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-20",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-21",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-22",
+     "price": 10400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-23",
+     "price": 10400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-24",
+     "price": 10400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-25",
+     "price": 10400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-26",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-27",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-28",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-29",
+     "price": 10400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-30",
+     "price": 10400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-01",
+     "price": 10400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-02",
+     "price": 10400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-03",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-04",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-05",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-08",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-09",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-10",
+     "price": 10400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-11",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-12",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-13",
+     "price": 10400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-14",
+     "price": 10400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-15",
+     "price": 10400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-16",
+     "price": 10400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-17",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-18",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-19",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-22",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-23",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-24",
+     "price": 10400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-25",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-26",
+     "price": 9900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    }
+   ],
+   "isNewBlock": false
+  },
+  {
+   "id": "TR8921215-TR893-6",
+   "dest": "北海道",
+   "from": "台北",
+   "airline": "酷航",
+   "days": 6,
+   "go": {
+    "flight": "TR892",
+    "dep": "12:15",
+    "arr": "17:00",
+    "route": "桃園→新千歲"
+   },
+   "back": {
+    "flight": "TR893",
+    "dep": "18:15",
+    "arr": "23:05",
+    "route": "新千歲→桃園"
+   },
+   "baggage": "含稅、20KG託運＋7KG手提",
+   "notes": [],
+   "fares": [
+    {
+     "date": "2027-02-02",
+     "price": 29000,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-06",
+     "price": 38500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-16",
+     "price": 18000,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-17",
+     "price": 18000,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-18",
+     "price": 18000,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-19",
+     "price": 18000,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-21",
+     "price": 18000,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-22",
+     "price": 18000,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-24",
+     "price": 19500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-25",
+     "price": 19500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-28",
+     "price": 16500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-16",
+     "price": 14500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-19",
+     "price": 14500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-20",
+     "price": 14000,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-22",
+     "price": 14000,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    }
+   ],
+   "isNewBlock": false
+  },
+  {
+   "id": "TR8921245-TR893-6",
+   "dest": "北海道",
+   "from": "台北",
+   "airline": "酷航",
+   "days": 6,
+   "go": {
+    "flight": "TR892",
+    "dep": "12:45",
+    "arr": "17:45",
+    "route": "桃園→新千歲"
+   },
+   "back": {
+    "flight": "TR893",
+    "dep": "19:00",
+    "arr": "22:30",
+    "route": "新千歲→桃園"
+   },
+   "baggage": "含稅、20KG託運＋7KG手提",
+   "notes": [
+    "夏季時刻"
+   ],
+   "fares": [
+    {
+     "date": "2027-04-01",
+     "price": 24000,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-06",
+     "price": 16500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-08",
+     "price": 13000,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-10",
+     "price": 13000,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-17",
+     "price": 13000,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-22",
+     "price": 13000,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-27",
+     "price": 15500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-08",
+     "price": 13000,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-13",
+     "price": 13000,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-20",
+     "price": 13000,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-25",
+     "price": 13000,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-03",
+     "price": 13000,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-10",
+     "price": 13000,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-15",
+     "price": 13000,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-19",
+     "price": 14000,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-24",
+     "price": 15500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-29",
+     "price": 16500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-06",
+     "price": 17500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-15",
+     "price": 17500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-27",
+     "price": 16500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-17",
+     "price": 15500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-24",
+     "price": 15500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-04",
+     "price": 13000,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-14",
+     "price": 16500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-23",
+     "price": 16500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-02",
+     "price": 13000,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-09",
+     "price": 17500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-14",
+     "price": 13000,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-16",
+     "price": 13000,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    }
+   ],
+   "isNewBlock": false
+  },
+  {
+   "id": "TR8721815-TR873-5",
+   "dest": "首爾",
+   "from": "台北",
+   "airline": "酷航",
+   "days": 5,
+   "go": {
+    "flight": "TR872",
+    "dep": "18:15",
+    "arr": "21:45",
+    "route": "桃園→仁川"
+   },
+   "back": {
+    "flight": "TR873",
+    "dep": "23:00",
+    "arr": "00:45+1",
+    "route": "仁川→桃園"
+   },
+   "baggage": "含稅、20KG託運＋7KG手提",
+   "notes": [],
+   "fares": [
+    {
+     "date": "2027-01-14",
+     "price": 9388,
+     "waitlist": true,
+     "seats": null,
+     "promo": false,
+     "isNew": true
+    },
+    {
+     "date": "2027-01-24",
+     "price": 9999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-01-31",
+     "price": 10999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-09",
+     "price": 18500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-12",
+     "price": 9999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-18",
+     "price": 9000,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-20",
+     "price": 8499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-26",
+     "price": 11499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-03",
+     "price": 7999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-04",
+     "price": 7999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-05",
+     "price": 7999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-06",
+     "price": 7999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-07",
+     "price": 7799,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-08",
+     "price": 7799,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-09",
+     "price": 7799,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-11",
+     "price": 8500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-13",
+     "price": 7999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-16",
+     "price": 7799,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-17",
+     "price": 7999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-18",
+     "price": 7999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-21",
+     "price": 7799,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-22",
+     "price": 7799,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-23",
+     "price": 7799,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    }
+   ],
+   "isNewBlock": false
+  },
+  {
+   "id": "7C61640250-7C6163-5",
+   "dest": "釜山",
+   "from": "台北",
+   "airline": "濟州航空",
+   "days": 5,
+   "go": {
+    "flight": "7C6164",
+    "dep": "02:50",
+    "arr": "06:10",
+    "route": "桃園→釜山"
+   },
+   "back": {
+    "flight": "7C6163",
+    "dep": "22:00",
+    "arr": "23:50",
+    "route": "釜山→桃園"
+   },
+   "baggage": "含稅、20KG託運＋7KG手提",
+   "notes": [],
+   "fares": [
+    {
+     "date": "2027-01-02",
+     "price": 10999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-01-03",
+     "price": 10499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-01-04",
+     "price": 10499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-01-05",
+     "price": 10499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-01-06",
+     "price": 10999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-01-07",
+     "price": 10999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-01-08",
+     "price": 10999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-01-09",
+     "price": 10999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-01-10",
+     "price": 10499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-01-11",
+     "price": 10499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-01-12",
+     "price": 10499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-01-13",
+     "price": 10999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-01-14",
+     "price": 10999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-01-15",
+     "price": 10999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-01-16",
+     "price": 10999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-01-17",
+     "price": 10499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-01-18",
+     "price": 10499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-01-19",
+     "price": 10499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-01-20",
+     "price": 10999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-01-21",
+     "price": 12299,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-01-22",
+     "price": 12299,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-01-23",
+     "price": 12299,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-01-24",
+     "price": 11799,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-01-25",
+     "price": 11799,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-01-27",
+     "price": 12299,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-01-28",
+     "price": 12299,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-01-29",
+     "price": 12299,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-01-30",
+     "price": 12299,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-01-31",
+     "price": 11799,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-01",
+     "price": 11799,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-11",
+     "price": 11499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-12",
+     "price": 11499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-13",
+     "price": 11499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-14",
+     "price": 10999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-15",
+     "price": 10999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-16",
+     "price": 10999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-17",
+     "price": 11499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-18",
+     "price": 11499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-19",
+     "price": 11499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-20",
+     "price": 11499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-21",
+     "price": 10999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-22",
+     "price": 10999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-23",
+     "price": 10999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-24",
+     "price": 11499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-28",
+     "price": 10799,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-01",
+     "price": 10499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-02",
+     "price": 10499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-03",
+     "price": 10999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-04",
+     "price": 10999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-05",
+     "price": 10999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-06",
+     "price": 10999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-07",
+     "price": 10499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-08",
+     "price": 10499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-09",
+     "price": 10499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-10",
+     "price": 10999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-11",
+     "price": 10999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-12",
+     "price": 10999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-13",
+     "price": 10999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-14",
+     "price": 10499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-15",
+     "price": 10499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-16",
+     "price": 10499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-17",
+     "price": 10999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-18",
+     "price": 10999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-19",
+     "price": 10999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-20",
+     "price": 10999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-21",
+     "price": 10499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-22",
+     "price": 10499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-23",
+     "price": 10499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    }
+   ],
+   "requestOnly": true,
+   "isNewBlock": false
+  },
+  {
+   "id": "TR8730145-TR872-4",
+   "dest": "新加坡",
+   "from": "台北",
+   "airline": "酷航",
+   "days": 4,
+   "go": {
+    "flight": "TR873",
+    "dep": "01:45",
+    "arr": "06:25",
+    "route": "桃園→樟宜"
+   },
+   "back": {
+    "flight": "TR872",
+    "dep": "12:30",
+    "arr": "17:05",
+    "route": "樟宜→桃園"
+   },
+   "baggage": "含稅、20KG託運＋7KG手提",
+   "notes": [],
+   "fares": [
+    {
+     "date": "2027-01-07",
+     "price": 8900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-01-14",
+     "price": 8900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-14",
+     "price": 8900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-18",
+     "price": 8900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-19",
+     "price": 7700,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-04",
+     "price": 8900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-12",
+     "price": 7700,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-18",
+     "price": 8900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-19",
+     "price": 7700,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    }
+   ],
+   "isNewBlock": false
+  },
+  {
+   "id": "FD2340805-FD235-5",
+   "dest": "東京",
+   "from": "高雄",
+   "airline": "亞洲航空",
+   "days": 5,
+   "go": {
+    "flight": "FD234",
+    "dep": "08:05",
+    "arr": "12:30",
+    "route": "小港→成田"
+   },
+   "back": {
+    "flight": "FD235",
+    "dep": "13:30",
+    "arr": "17:00",
+    "route": "成田→小港"
+   },
+   "baggage": "含稅、20KG託運＋7KG手提",
+   "notes": [],
+   "fares": [
+    {
+     "date": "2027-02-02",
+     "price": 17900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-09",
+     "price": 22900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-16",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-23",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-02",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-09",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-16",
+     "price": 13400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-23",
+     "price": 13900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    }
+   ],
+   "isNewBlock": false
+  },
+  {
+   "id": "MM0321420-MM031-6",
+   "dest": "大阪",
+   "from": "高雄",
+   "airline": "樂桃航空",
+   "days": 6,
+   "go": {
+    "flight": "MM032",
+    "dep": "14:20",
+    "arr": "18:05",
+    "route": "小港→關西"
+   },
+   "back": {
+    "flight": "MM031",
+    "dep": "10:35",
+    "arr": "13:20",
+    "route": "關西→小港"
+   },
+   "baggage": "含稅、20KG託運＋7KG手提",
+   "notes": [],
+   "fares": [
+    {
+     "date": "2027-02-16",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-18",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-25",
+     "price": 14900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-02",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-09",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-11",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-16",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-18",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-23",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-26",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-30",
+     "price": 13900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-02",
+     "price": 22900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-06",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-08",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-09",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-13",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-15",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-16",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-20",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-22",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-04-23",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-06",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-07",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-13",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-14",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-18",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-20",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-21",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-25",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-27",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-05-28",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-01",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-03",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-04",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-08",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-10",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-11",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-15",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-17",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-18",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-22",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-24",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-06-25",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-01",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-02",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-06",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-09",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-13",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-16",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-20",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-22",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-23",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-27",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-29",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-07-30",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-03",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-05",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-06",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-10",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-12",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-13",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-17",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-19",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-20",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-24",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-26",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-27",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-08-31",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-02",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-03",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-07",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-09",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-10",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-14",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-24",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-28",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-09-30",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-01",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-05",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-07",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-08",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-12",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-14",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-15",
+     "price": 10900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-19",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-21",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-22",
+     "price": 12900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-10-24",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    }
+   ],
+   "isNewBlock": false
+  }
+ ]
+}
