@@ -150,6 +150,13 @@ main{max-width:var(--wrap);margin:0 auto;padding:28px 6% 0;box-sizing:content-bo
 /* 促銷標籤（一張一個）＋狀態文字（一張一個） */
 .bd{font-size:.7rem;font-weight:700;padding:0 6px;border-radius:5px;line-height:1.6;white-space:nowrap}
 .bd.promo{background:var(--orange-ink);color:#fff}
+.bd.cny{background:var(--gold);color:var(--navy)}
+.cnybar{display:flex;align-items:center;gap:6px 14px;flex-wrap:wrap;background:#fff;border-radius:var(--r-md);box-shadow:var(--sh-sm);padding:14px 20px;text-decoration:none;color:var(--navy);margin-bottom:4px}
+.cnybar[hidden]{display:none}
+.cnybar .bd{font-size:.82rem;padding:1px 10px}
+.cnybar .go{margin-left:auto;font-weight:700;color:var(--blue);white-space:nowrap}
+.d-cny{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:10px 0;padding:11px 16px;border-radius:14px;background:#FBF4E0;color:var(--navy);text-decoration:none;font-size:.95rem}
+.d-cny b{font-size:1.1rem}
 .bd.low{background:var(--gold);color:var(--navy)}
 .bd.drop{background:var(--drop-bg);color:var(--drop-ink)}
 .bd.cheap{background:#E7EEF9;color:var(--blue)}
@@ -574,6 +581,7 @@ button.nd:hover{box-shadow:inset 0 0 0 1px var(--navy)}
   <p class="meta">含稅含行李 · 每週更新 · 位子以詢問為準 · <b id="upd">—</b> 更新</p>
 </div></header>
 <main>
+  <a class="cnybar" id="cnybar" href="newyear/" hidden></a>
   <section class="cal" id="cal" aria-label="月曆">
     <div class="tools">
       <h2 class="sr-only" id="m-title" aria-live="polite">—</h2>
@@ -625,7 +633,11 @@ var REQUEST_ONLY=[];
 var REQ_LABEL='需求單',REQ_NOTE='需先向航空公司申請，確認有位後才算訂位成功';
 var HOL_SHORT={'開國紀念日':'元旦','和平紀念日':'228','除夕前一日':'小年夜','臺灣光復節':'光復節','清明節':'清明'};
 /* 促銷標籤：一張最多 1 個，由上到下優先。v7 只留 特促 > 降價 > NEW（本月最低改由格子金框表示） */
+/* 春節促銷（newyear/promo.json）：只加標籤和連結，不改月曆原價；過期自動消失 */
+var CNY={};
+function cnyOf(x){return CNY[x.b.go.flight+'|'+x.b.days+'|'+x.f.date]}
 var PROMO=[
+  {id:'cny',on:true,label:'春節促銷',test:function(x){return !!cnyOf(x)}},
   {id:'promo',on:true,label:'特促',test:function(x){return x.f.promo}},
   {id:'drop',on:true,label:'↓',test:function(x){return x.f.prevPrice>x.f.price}},
   {id:'low',on:false,label:'本月最低',test:function(x,c){return !!c.low[x.b.id+'|'+x.f.date]}},
@@ -705,6 +717,11 @@ function oneLine(x){return x.b.from+'→'+x.b.dest+' '+sa(x.b.airline)+' '+x.b.d
 /* v8：格子內一律依價格由低到高（候補放最後），第一張就是右上角的「最低 $X」 */
 function sortFn(a,b){return (a.f.waitlist-b.f.waitlist)||(a.f.price-b.f.price)}
 
+function loadCny(j){
+  if(!j||!j.items)return;var t=fmt(new Date()),on=j.items.filter(function(i){return i.date>t});if(!on.length)return;
+  on.forEach(function(i){CNY[i.go+'|'+i.days+'|'+i.date]=i});
+  var e=document.getElementById('cnybar');e.innerHTML='<span class="bd cny">'+esc(j.label)+'</span><span>'+md(on.map(function(i){return i.date}).sort()[0])+'–'+md(j.until)+' 出發，機票 <b class="num">'+money(Math.min.apply(null,on.map(function(i){return i.price})))+'</b> 起</span><span class="go">看促銷 ›</span>';e.hidden=false;
+}
 function init(f,h){
   F=f;TODAY=fmt(new Date());if(TODAY<F.updated)TODAY=F.updated;
   (h&&h.holidays||[]).forEach(function(x){HOL[x.date]=x.name});
@@ -1029,6 +1046,7 @@ function openTicket(id,date,more,d){
     h+='<div class="d-head">'+where+'<div class="pp num">'+money(f.price)+(f.prevPrice>f.price?'<small class="save">'+(f.priceCut?'降價 ':'比上週便宜 ')+money(f.prevPrice-f.price)+'</small>':'')+'</div></div>'
      +'<div class="d-when" id="d-title">'+esc(mdw(f.date))+' 去 → '+esc(mdw(x.ret))+' 回<small>'+esc(b.from+'出發'+(holName(f.date)?' · '+holName(f.date)+'出發':''))+'</small></div>'
      +'<div class="d-tags">'+tags+'</div>'
+     +(cnyOf(x)?'<a class="d-cny" href="newyear/#'+cnyOf(x).id+'"><span>同班機春節促銷 <b class="num">'+money(cnyOf(x).price)+'</b></span><span>看促銷 ›</span></a>':'')
      +'<div class="d-air"><div class="an">'+esc(b.airline)+'<small>'+esc(b.go.flight+'／'+b.back.flight)+'</small></div><div class="legs">'
      +'<div class="leg"><span class="lb">去程</span><span class="fn">'+esc(b.go.flight)+'<small>'+esc(b.go.route||'')+'</small></span><span class="tm">'+esc(md(f.date)+' '+b.go.dep+' → '+b.go.arr)+(redT(b.go.dep)?'<span class="rd">紅眼</span>':'')+'</span></div>'
      +'<div class="leg back"><span class="lb">回程</span><span class="fn">'+esc(b.back.flight)+'<small>'+esc(b.back.route||'')+'</small></span><span class="tm">'+esc(md(x.ret)+' '+b.back.dep+' → '+b.back.arr)+(redT(b.back.dep)?'<span class="rd">紅眼</span>':'')+'</span></div></div></div>'
@@ -1095,7 +1113,7 @@ var mq=window.matchMedia&&matchMedia('(max-width:760px)');if(mq&&mq.addEventList
 function fail(){var e=document.getElementById('empty');e.hidden=false;e.textContent='票價暫時載入不了，請直接 LINE 詢問。'}
 var fi=document.getElementById('fares-data'),hi=document.getElementById('holidays-data');
 if(fi){init(JSON.parse(fi.textContent),hi?JSON.parse(hi.textContent):null)}
-else{Promise.all([fetch('fares.json',{cache:'no-cache'}).then(function(r){return r.json()}),fetch('holidays.json',{cache:'no-cache'}).then(function(r){return r.json()}).catch(function(){return null})]).then(function(a){init(a[0],a[1])}).catch(fail)}
+else{Promise.all([fetch('fares.json',{cache:'no-cache'}).then(function(r){return r.json()}),fetch('holidays.json',{cache:'no-cache'}).then(function(r){return r.json()}).catch(function(){return null}),fetch('newyear/promo.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).catch(function(){return null})]).then(function(a){try{loadCny(a[2])}catch(e){}init(a[0],a[1])}).catch(fail)}
 })();
 </script>
 <script>
