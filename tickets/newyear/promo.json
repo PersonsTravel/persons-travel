@@ -3,6 +3,474 @@
  "until": "2027-02-09",
  "label": "春節促銷",
  "min": 14900,
+ "blocks": [
+  {
+   "id": "cny-osa6",
+   "dest": "大阪",
+   "from": "台北",
+   "airline": "樂桃航空",
+   "days": 6,
+   "go": {
+    "flight": "MM026",
+    "route": "桃園→關西",
+    "dep": "13:40",
+    "arr": "17:10"
+   },
+   "back": {
+    "flight": "MM025",
+    "route": "關西→桃園",
+    "dep": "10:10",
+    "arr": "12:40"
+   },
+   "baggage": "托運 20KG＋手提 7KG",
+   "fares": [
+    {
+     "date": "2027-02-05",
+     "price": 24900,
+     "seats": null,
+     "waitlist": false,
+     "promo": false,
+     "cny": "osa6",
+     "pkg": 28900
+    },
+    {
+     "date": "2027-02-06",
+     "price": 24900,
+     "seats": null,
+     "waitlist": false,
+     "promo": false,
+     "cny": "osa6",
+     "pkg": 28900
+    },
+    {
+     "date": "2027-02-09",
+     "price": 15900,
+     "seats": null,
+     "waitlist": false,
+     "promo": false,
+     "cny": "osa6",
+     "pkg": 19900
+    }
+   ]
+  },
+  {
+   "id": "cny-osa5",
+   "dest": "大阪",
+   "from": "台北",
+   "airline": "樂桃航空",
+   "days": 5,
+   "go": {
+    "flight": "MM024",
+    "route": "桃園→關西",
+    "dep": "09:40",
+    "arr": "13:10"
+   },
+   "back": {
+    "flight": "MM027",
+    "route": "關西→桃園",
+    "dep": "15:25",
+    "arr": "17:55"
+   },
+   "baggage": "托運 20KG＋手提 7KG",
+   "fares": [
+    {
+     "date": "2027-02-07",
+     "price": 23900,
+     "seats": 9,
+     "waitlist": false,
+     "promo": false,
+     "cny": "osa5",
+     "pkg": 26900
+    }
+   ]
+  },
+  {
+   "id": "cny-osa4",
+   "dest": "大阪",
+   "from": "台北",
+   "airline": "亞洲航空",
+   "days": 4,
+   "go": {
+    "flight": "AK176",
+    "route": "桃園→關西",
+    "dep": "15:40",
+    "arr": "19:30"
+   },
+   "back": {
+    "flight": "AK177",
+    "route": "關西→桃園",
+    "dep": "20:55",
+    "arr": "23:15"
+   },
+   "baggage": "托運 20KG＋手提 7KG",
+   "fares": [
+    {
+     "date": "2027-02-04",
+     "price": 19900,
+     "seats": 8,
+     "waitlist": false,
+     "promo": false,
+     "cny": "osa4",
+     "pkg": 22900
+    }
+   ]
+  },
+  {
+   "id": "cny-tyo5",
+   "dest": "東京",
+   "from": "台北",
+   "airline": "樂桃航空",
+   "days": 5,
+   "go": {
+    "flight": "MM620",
+    "route": "桃園→成田",
+    "dep": "02:10",
+    "arr": "06:40"
+   },
+   "back": {
+    "flight": "MM627",
+    "route": "成田→桃園",
+    "dep": "22:10",
+    "arr": "01:00+1"
+   },
+   "baggage": "托運 20KG＋手提 7KG",
+   "fares": [
+    {
+     "date": "2027-02-07",
+     "price": 19900,
+     "seats": null,
+     "waitlist": false,
+     "promo": false,
+     "cny": "tyo5",
+     "pkg": 25900
+    }
+   ]
+  },
+  {
+   "id": "cny-tyo5k",
+   "dest": "東京",
+   "from": "高雄",
+   "airline": "亞洲航空",
+   "days": 5,
+   "go": {
+    "flight": "FD234",
+    "route": "高雄→成田",
+    "dep": "08:15",
+    "arr": "12:30"
+   },
+   "back": {
+    "flight": "FD235",
+    "route": "成田→高雄",
+    "dep": "13:30",
+    "arr": "17:00"
+   },
+   "baggage": "托運 20KG＋手提 7KG",
+   "fares": [
+    {
+     "date": "2027-02-09",
+     "price": 16900,
+     "seats": null,
+     "waitlist": false,
+     "promo": false,
+     "cny": "tyo5k",
+     "pkg": 22900
+    }
+   ]
+  },
+  {
+   "id": "cny-oka5",
+   "dest": "沖繩",
+   "from": "台北",
+   "airline": "樂桃航空",
+   "days": 5,
+   "go": {
+    "flight": "MM926",
+    "route": "桃園→那霸",
+    "dep": "15:20",
+    "arr": "17:50"
+   },
+   "back": {
+    "flight": "MM925",
+    "route": "那霸→桃園",
+    "dep": "13:35",
+    "arr": "14:20"
+   },
+   "baggage": "托運 20KG＋手提 7KG",
+   "fares": [
+    {
+     "date": "2027-02-04",
+     "price": 19900,
+     "seats": 2,
+     "waitlist": false,
+     "promo": false,
+     "cny": "oka5",
+     "pkg": 24900
+    },
+    {
+     "date": "2027-02-05",
+     "price": 19900,
+     "seats": 1,
+     "waitlist": false,
+     "promo": false,
+     "cny": "oka5",
+     "pkg": 24900
+    },
+    {
+     "date": "2027-02-06",
+     "price": 20900,
+     "seats": 6,
+     "waitlist": false,
+     "promo": false,
+     "cny": "oka5",
+     "pkg": 25900
+    }
+   ]
+  },
+  {
+   "id": "cny-oka5b",
+   "dest": "沖繩",
+   "from": "台北",
+   "airline": "樂桃航空",
+   "days": 5,
+   "go": {
+    "flight": "MM926",
+    "route": "桃園→那霸",
+    "dep": "15:20",
+    "arr": "17:50"
+   },
+   "back": {
+    "flight": "MM925",
+    "route": "那霸→桃園",
+    "dep": "13:35",
+    "arr": "14:20"
+   },
+   "baggage": "托運 20KG＋手提 7KG",
+   "fares": [
+    {
+     "date": "2027-02-07",
+     "price": 15900,
+     "seats": 6,
+     "waitlist": false,
+     "promo": false,
+     "cny": "oka5b",
+     "pkg": 19900
+    }
+   ]
+  },
+  {
+   "id": "cny-oka4",
+   "dest": "沖繩",
+   "from": "台北",
+   "airline": "樂桃航空",
+   "days": 4,
+   "go": {
+    "flight": "MM922",
+    "route": "桃園→那霸",
+    "dep": "09:45",
+    "arr": "12:25"
+   },
+   "back": {
+    "flight": "MM929",
+    "route": "那霸→桃園",
+    "dep": "16:50",
+    "arr": "17:35"
+   },
+   "baggage": "托運 20KG＋手提 7KG",
+   "fares": [
+    {
+     "date": "2027-02-07",
+     "price": 25900,
+     "seats": null,
+     "waitlist": false,
+     "promo": false,
+     "cny": "oka4",
+     "pkg": 28900
+    },
+    {
+     "date": "2027-02-08",
+     "price": 17900,
+     "seats": null,
+     "waitlist": false,
+     "promo": false,
+     "cny": "oka4",
+     "pkg": 20900
+    }
+   ]
+  },
+  {
+   "id": "cny-ngo5",
+   "dest": "名古屋",
+   "from": "台北",
+   "airline": "樂桃航空",
+   "days": 5,
+   "go": {
+    "flight": "MM724",
+    "route": "桃園→中部",
+    "dep": "02:55",
+    "arr": "06:25"
+   },
+   "back": {
+    "flight": "MM723",
+    "route": "中部→桃園",
+    "dep": "22:50",
+    "arr": "01:30+1"
+   },
+   "baggage": "托運 20KG＋手提 7KG",
+   "fares": [
+    {
+     "date": "2027-02-07",
+     "price": 19900,
+     "seats": null,
+     "waitlist": false,
+     "promo": false,
+     "cny": "ngo5",
+     "pkg": 23900
+    }
+   ]
+  },
+  {
+   "id": "cny-fuk5",
+   "dest": "福岡",
+   "from": "台北",
+   "airline": "亞洲航空",
+   "days": 5,
+   "go": {
+    "flight": "AK1510",
+    "route": "桃園→福岡",
+    "dep": "11:45",
+    "arr": "15:10"
+   },
+   "back": {
+    "flight": "AK1511",
+    "route": "福岡→桃園",
+    "dep": "16:20",
+    "arr": "18:10"
+   },
+   "baggage": "托運 20KG＋手提 7KG",
+   "fares": [
+    {
+     "date": "2027-02-02",
+     "price": 17900,
+     "seats": null,
+     "waitlist": false,
+     "promo": false,
+     "cny": "fuk5",
+     "pkg": 23900
+    },
+    {
+     "date": "2027-02-09",
+     "price": 18900,
+     "seats": 5,
+     "waitlist": false,
+     "promo": false,
+     "cny": "fuk5",
+     "pkg": 24900
+    }
+   ]
+  },
+  {
+   "id": "cny-fuk5b",
+   "dest": "福岡",
+   "from": "台北",
+   "airline": "亞洲航空",
+   "days": 5,
+   "go": {
+    "flight": "AK1510",
+    "route": "桃園→福岡",
+    "dep": "12:00",
+    "arr": "15:20"
+   },
+   "back": {
+    "flight": "AK1511",
+    "route": "福岡→桃園",
+    "dep": "16:40",
+    "arr": "18:30"
+   },
+   "baggage": "托運 20KG＋手提 7KG",
+   "fares": [
+    {
+     "date": "2027-02-07",
+     "price": 21900,
+     "seats": 4,
+     "waitlist": false,
+     "promo": false,
+     "cny": "fuk5",
+     "pkg": 27900
+    }
+   ]
+  },
+  {
+   "id": "cny-sel5",
+   "dest": "首爾",
+   "from": "台北",
+   "airline": "酷航",
+   "days": 5,
+   "go": {
+    "flight": "TR872",
+    "route": "桃園→仁川",
+    "dep": "18:10",
+    "arr": "21:40"
+   },
+   "back": {
+    "flight": "TR873",
+    "route": "仁川→桃園",
+    "dep": "22:55",
+    "arr": "00:35+1"
+   },
+   "baggage": "托運 20KG＋手提 10KG",
+   "fares": [
+    {
+     "date": "2027-02-09",
+     "price": 14900,
+     "seats": null,
+     "waitlist": false,
+     "promo": false,
+     "cny": "sel5",
+     "pkg": 20900
+    }
+   ]
+  },
+  {
+   "id": "cny-hkd6",
+   "dest": "北海道",
+   "from": "台北",
+   "airline": "亞洲航空",
+   "days": 6,
+   "go": {
+    "flight": "FD242",
+    "route": "桃園→新千歲",
+    "dep": "05:55",
+    "arr": "10:40"
+   },
+   "back": {
+    "flight": "FD243",
+    "route": "新千歲→桃園",
+    "dep": "14:00",
+    "arr": "17:55"
+   },
+   "baggage": "托運 20KG＋手提 7KG",
+   "fares": [
+    {
+     "date": "2027-02-02",
+     "price": 21900,
+     "seats": null,
+     "waitlist": false,
+     "promo": false,
+     "cny": "hkd6",
+     "pkg": 38900
+    },
+    {
+     "date": "2027-02-09",
+     "price": 21900,
+     "seats": null,
+     "waitlist": false,
+     "promo": false,
+     "cny": "hkd6",
+     "pkg": 38900
+    }
+   ]
+  }
+ ],
  "items": [
   {
    "id": "osa6",
