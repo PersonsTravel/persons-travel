@@ -175,7 +175,8 @@ h3{font-size:.95rem;margin:12px 0 2px;padding-top:12px;border-top:1px solid var(
 /* 到了出發日就不顯示（台北時間）；全部過期就顯示結束 */
 var today=new Date(Date.now()+288e5).toISOString().slice(0,10),tours=[].slice.call(document.querySelectorAll('.tour'));
 document.querySelectorAll('[data-date]').forEach(function(x){if(x.dataset.date<=today)x.hidden=true});
-tours.forEach(function(t){t.dead=!t.querySelector('.fr:not([hidden])')});
+var ended=today>'2026-12-31';
+tours.forEach(function(t){t.dead=ended||!t.querySelector('.fr:not([hidden])')});
 var chips=document.querySelectorAll('.chip');
 function pick(d){tours.forEach(function(t){t.hidden=t.dead||(!!d&&t.dataset.dest!==d)});chips.forEach(function(c){c.setAttribute('aria-pressed',c.dataset.d===d?'true':'false');c.hidden=!!c.dataset.d&&!tours.some(function(t){return !t.dead&&t.dataset.dest===c.dataset.d})})}
 chips.forEach(function(c){c.addEventListener('click',function(){pick(c.dataset.d)})});
