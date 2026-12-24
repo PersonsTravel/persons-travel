@@ -85,7 +85,7 @@ footer{max-width:var(--wrap);margin:64px auto 0;padding:36px 6% 44px;display:fle
 .footer-links a[aria-current]{background:var(--navy);color:#fff}
 
 main{max-width:1080px;margin:0 auto;padding:24px 6% 0;box-sizing:content-box}
-.bd-cny{display:inline-block;background:var(--gold);color:var(--navy);font-weight:700;font-size:.82rem;padding:2px 12px;border-radius:var(--pill);margin-bottom:10px}
+.bd-cny{display:inline-block;background:var(--orange-ink);color:#fff;font-weight:700;font-size:.82rem;padding:2px 12px;border-radius:var(--pill);margin-bottom:10px}
 .chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:2px 0 14px}
 .chips::-webkit-scrollbar{display:none}
 .chip{flex-shrink:0;padding:7px 16px;border-radius:var(--pill);background:#fff;border:1px solid var(--line);font-size:.9rem;color:var(--navy)}
@@ -150,9 +150,9 @@ h3{font-size:.95rem;margin:12px 0 2px;padding-top:12px;border-top:1px solid var(
 </nav>
 <header class="page-head"><div class="page-head-in">
   <p class="crumb"><a href="../../">首頁</a> ／ <a href="../">團體機票日曆</a> ／ 春節促銷</p>
-  <span class="bd-cny">短期促銷</span>
+  <span class="bd-cny">特促</span>
   <h1>2027 春節促銷</h1>
-  <p class="meta">2/2–2/9 出發 · 位子以詢問為準 · <b>12/24</b> 更新</p>
+  <p class="meta">2/2–2/9 出發 · 含稅含行李 · 位子以詢問為準 · <b>12/24</b> 更新</p>
 </div></header>
 <main>
   <div id="live">
@@ -175,8 +175,7 @@ h3{font-size:.95rem;margin:12px 0 2px;padding-top:12px;border-top:1px solid var(
 /* 到了出發日就不顯示（台北時間）；全部過期就顯示結束 */
 var today=new Date(Date.now()+288e5).toISOString().slice(0,10),tours=[].slice.call(document.querySelectorAll('.tour'));
 document.querySelectorAll('[data-date]').forEach(function(x){if(x.dataset.date<=today)x.hidden=true});
-var ended=today>'2026-12-31';
-tours.forEach(function(t){t.dead=ended||!t.querySelector('.fr:not([hidden])')});
+tours.forEach(function(t){t.dead=!t.querySelector('.fr:not([hidden])')});
 var chips=document.querySelectorAll('.chip');
 function pick(d){tours.forEach(function(t){t.hidden=t.dead||(!!d&&t.dataset.dest!==d)});chips.forEach(function(c){c.setAttribute('aria-pressed',c.dataset.d===d?'true':'false');c.hidden=!!c.dataset.d&&!tours.some(function(t){return !t.dead&&t.dataset.dest===c.dataset.d})})}
 chips.forEach(function(c){c.addEventListener('click',function(){pick(c.dataset.d)})});

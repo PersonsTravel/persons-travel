@@ -1,6 +1,5 @@
 {
  "updated": "2026-12-24",
- "show_until": "2026-12-31",
  "until": "2027-02-09",
  "label": "春節促銷",
  "min": 14900,
@@ -30,7 +29,7 @@
      "price": 24900,
      "seats": null,
      "waitlist": false,
-     "promo": false,
+     "promo": true,
      "cny": "osa6",
      "pkg": 28900
     },
@@ -39,7 +38,7 @@
      "price": 24900,
      "seats": null,
      "waitlist": false,
-     "promo": false,
+     "promo": true,
      "cny": "osa6",
      "pkg": 28900
     },
@@ -48,7 +47,7 @@
      "price": 15900,
      "seats": null,
      "waitlist": false,
-     "promo": false,
+     "promo": true,
      "cny": "osa6",
      "pkg": 19900
     }
@@ -79,7 +78,7 @@
      "price": 23900,
      "seats": 9,
      "waitlist": false,
-     "promo": false,
+     "promo": true,
      "cny": "osa5",
      "pkg": 26900
     }
@@ -110,7 +109,7 @@
      "price": 19900,
      "seats": 8,
      "waitlist": false,
-     "promo": false,
+     "promo": true,
      "cny": "osa4",
      "pkg": 22900
     }
@@ -141,7 +140,7 @@
      "price": 19900,
      "seats": null,
      "waitlist": false,
-     "promo": false,
+     "promo": true,
      "cny": "tyo5",
      "pkg": 25900
     }
@@ -172,7 +171,7 @@
      "price": 16900,
      "seats": null,
      "waitlist": false,
-     "promo": false,
+     "promo": true,
      "cny": "tyo5k",
      "pkg": 22900
     }
@@ -203,7 +202,7 @@
      "price": 19900,
      "seats": 2,
      "waitlist": false,
-     "promo": false,
+     "promo": true,
      "cny": "oka5",
      "pkg": 24900
     },
@@ -212,7 +211,7 @@
      "price": 19900,
      "seats": 1,
      "waitlist": false,
-     "promo": false,
+     "promo": true,
      "cny": "oka5",
      "pkg": 24900
     },
@@ -221,7 +220,7 @@
      "price": 20900,
      "seats": 6,
      "waitlist": false,
-     "promo": false,
+     "promo": true,
      "cny": "oka5",
      "pkg": 25900
     }
@@ -252,7 +251,7 @@
      "price": 15900,
      "seats": 6,
      "waitlist": false,
-     "promo": false,
+     "promo": true,
      "cny": "oka5b",
      "pkg": 19900
     }
@@ -283,7 +282,7 @@
      "price": 25900,
      "seats": null,
      "waitlist": false,
-     "promo": false,
+     "promo": true,
      "cny": "oka4",
      "pkg": 28900
     },
@@ -292,7 +291,7 @@
      "price": 17900,
      "seats": null,
      "waitlist": false,
-     "promo": false,
+     "promo": true,
      "cny": "oka4",
      "pkg": 20900
     }
@@ -323,7 +322,7 @@
      "price": 19900,
      "seats": null,
      "waitlist": false,
-     "promo": false,
+     "promo": true,
      "cny": "ngo5",
      "pkg": 23900
     }
@@ -354,7 +353,7 @@
      "price": 17900,
      "seats": null,
      "waitlist": false,
-     "promo": false,
+     "promo": true,
      "cny": "fuk5",
      "pkg": 23900
     },
@@ -363,7 +362,7 @@
      "price": 18900,
      "seats": 5,
      "waitlist": false,
-     "promo": false,
+     "promo": true,
      "cny": "fuk5",
      "pkg": 24900
     }
@@ -394,7 +393,7 @@
      "price": 21900,
      "seats": 4,
      "waitlist": false,
-     "promo": false,
+     "promo": true,
      "cny": "fuk5",
      "pkg": 27900
     }
@@ -425,7 +424,7 @@
      "price": 14900,
      "seats": null,
      "waitlist": false,
-     "promo": false,
+     "promo": true,
      "cny": "sel5",
      "pkg": 20900
     }
@@ -456,7 +455,7 @@
      "price": 21900,
      "seats": null,
      "waitlist": false,
-     "promo": false,
+     "promo": true,
      "cny": "hkd6",
      "pkg": 38900
     },
@@ -465,7 +464,7 @@
      "price": 21900,
      "seats": null,
      "waitlist": false,
-     "promo": false,
+     "promo": true,
      "cny": "hkd6",
      "pkg": 38900
     }
