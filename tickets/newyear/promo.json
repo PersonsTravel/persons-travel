@@ -31,7 +31,7 @@
      "waitlist": false,
      "promo": true,
      "cny": "osa6",
-     "pkg": 28900
+     "pkg": 29500
     },
     {
      "date": "2027-02-06",
@@ -40,7 +40,7 @@
      "waitlist": false,
      "promo": true,
      "cny": "osa6",
-     "pkg": 28900
+     "pkg": 29500
     },
     {
      "date": "2027-02-09",
@@ -49,7 +49,7 @@
      "waitlist": false,
      "promo": true,
      "cny": "osa6",
-     "pkg": 19900
+     "pkg": 20500
     }
    ]
   },
@@ -80,7 +80,7 @@
      "waitlist": false,
      "promo": true,
      "cny": "osa5",
-     "pkg": 26900
+     "pkg": 27500
     }
    ]
   },
@@ -111,7 +111,7 @@
      "waitlist": false,
      "promo": true,
      "cny": "osa4",
-     "pkg": 22900
+     "pkg": 23500
     }
    ]
   },
@@ -142,7 +142,7 @@
      "waitlist": false,
      "promo": true,
      "cny": "tyo5",
-     "pkg": 25900
+     "pkg": 26500
     }
    ]
   },
@@ -173,7 +173,7 @@
      "waitlist": false,
      "promo": true,
      "cny": "tyo5k",
-     "pkg": 22900
+     "pkg": 23500
     }
    ]
   },
@@ -204,7 +204,7 @@
      "waitlist": false,
      "promo": true,
      "cny": "oka5",
-     "pkg": 24900
+     "pkg": 25500
     },
     {
      "date": "2027-02-05",
@@ -213,7 +213,7 @@
      "waitlist": false,
      "promo": true,
      "cny": "oka5",
-     "pkg": 24900
+     "pkg": 25500
     },
     {
      "date": "2027-02-06",
@@ -222,7 +222,7 @@
      "waitlist": false,
      "promo": true,
      "cny": "oka5",
-     "pkg": 25900
+     "pkg": 26500
     }
    ]
   },
@@ -253,7 +253,7 @@
      "waitlist": false,
      "promo": true,
      "cny": "oka5b",
-     "pkg": 19900
+     "pkg": 20500
     }
    ]
   },
@@ -284,7 +284,7 @@
      "waitlist": false,
      "promo": true,
      "cny": "oka4",
-     "pkg": 28900
+     "pkg": 29500
     },
     {
      "date": "2027-02-08",
@@ -293,7 +293,7 @@
      "waitlist": false,
      "promo": true,
      "cny": "oka4",
-     "pkg": 20900
+     "pkg": 21500
     }
    ]
   },
@@ -324,7 +324,7 @@
      "waitlist": false,
      "promo": true,
      "cny": "ngo5",
-     "pkg": 23900
+     "pkg": 24500
     }
    ]
   },
@@ -355,7 +355,7 @@
      "waitlist": false,
      "promo": true,
      "cny": "fuk5",
-     "pkg": 23900
+     "pkg": 24500
     },
     {
      "date": "2027-02-09",
@@ -364,7 +364,7 @@
      "waitlist": false,
      "promo": true,
      "cny": "fuk5",
-     "pkg": 24900
+     "pkg": 25500
     }
    ]
   },
@@ -395,7 +395,7 @@
      "waitlist": false,
      "promo": true,
      "cny": "fuk5",
-     "pkg": 27900
+     "pkg": 28500
     }
    ]
   },
@@ -426,7 +426,7 @@
      "waitlist": false,
      "promo": true,
      "cny": "sel5",
-     "pkg": 20900
+     "pkg": 21500
     }
    ]
   },
@@ -457,7 +457,7 @@
      "waitlist": false,
      "promo": true,
      "cny": "hkd6",
-     "pkg": 38900
+     "pkg": 39500
     },
     {
      "date": "2027-02-09",
@@ -466,7 +466,7 @@
      "waitlist": false,
      "promo": true,
      "cny": "hkd6",
-     "pkg": 38900
+     "pkg": 39500
     }
    ]
   }
