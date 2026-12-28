@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-29",
  "demo": false,
  "blocks": [
   {
@@ -89,8 +89,7 @@
      "price": 11900,
      "waitlist": false,
      "seats": null,
-     "promo": false,
-     "isNew": true
+     "promo": false
     },
     {
      "date": "2027-04-03",
@@ -216,10 +215,11 @@
    "fares": [
     {
      "date": "2027-02-07",
-     "price": 24999,
+     "price": 22999,
      "waitlist": false,
      "seats": null,
-     "promo": false
+     "promo": false,
+     "prevPrice": 24999
     }
    ],
    "isNewBlock": false
@@ -246,14 +246,6 @@
    "notes": [],
    "fares": [
     {
-     "date": "2027-01-09",
-     "price": 11999,
-     "waitlist": true,
-     "seats": null,
-     "promo": false,
-     "isNew": true
-    },
-    {
      "date": "2027-01-16",
      "price": 13299,
      "waitlist": false,
@@ -263,13 +255,6 @@
     {
      "date": "2027-01-21",
      "price": 14099,
-     "waitlist": false,
-     "seats": null,
-     "promo": false
-    },
-    {
-     "date": "2027-01-24",
-     "price": 14299,
      "waitlist": false,
      "seats": null,
      "promo": false
@@ -318,10 +303,11 @@
     },
     {
      "date": "2027-02-18",
-     "price": 12799,
+     "price": 12499,
      "waitlist": false,
      "seats": null,
-     "promo": false
+     "promo": false,
+     "prevPrice": 12799
     },
     {
      "date": "2027-02-21",
@@ -367,10 +353,11 @@
     },
     {
      "date": "2027-02-28",
-     "price": 12499,
+     "price": 11999,
      "waitlist": false,
      "seats": null,
-     "promo": false
+     "promo": false,
+     "prevPrice": 12499
     },
     {
      "date": "2027-03-01",
@@ -381,24 +368,27 @@
     },
     {
      "date": "2027-03-02",
-     "price": 12000,
+     "price": 11999,
      "waitlist": false,
      "seats": null,
-     "promo": false
+     "promo": false,
+     "prevPrice": 12000
     },
     {
      "date": "2027-03-03",
-     "price": 12000,
+     "price": 11999,
      "waitlist": false,
      "seats": null,
-     "promo": false
+     "promo": false,
+     "prevPrice": 12000
     },
     {
      "date": "2027-03-04",
-     "price": 12000,
+     "price": 11999,
      "waitlist": false,
      "seats": null,
-     "promo": false
+     "promo": false,
+     "prevPrice": 12000
     },
     {
      "date": "2027-03-05",
@@ -409,17 +399,19 @@
     },
     {
      "date": "2027-03-06",
-     "price": 12000,
+     "price": 11999,
      "waitlist": false,
      "seats": null,
-     "promo": false
+     "promo": false,
+     "prevPrice": 12000
     },
     {
      "date": "2027-03-07",
-     "price": 12000,
+     "price": 11999,
      "waitlist": false,
      "seats": null,
-     "promo": false
+     "promo": false,
+     "prevPrice": 12000
     },
     {
      "date": "2027-03-08",
@@ -430,45 +422,51 @@
     },
     {
      "date": "2027-03-09",
-     "price": 12000,
+     "price": 11999,
      "waitlist": false,
      "seats": null,
-     "promo": false
+     "promo": false,
+     "prevPrice": 12000
     },
     {
      "date": "2027-03-10",
-     "price": 12000,
+     "price": 11999,
      "waitlist": false,
      "seats": null,
-     "promo": false
+     "promo": false,
+     "prevPrice": 12000
     },
     {
      "date": "2027-03-11",
-     "price": 12000,
+     "price": 11999,
      "waitlist": false,
      "seats": null,
-     "promo": false
+     "promo": false,
+     "prevPrice": 12000
     },
     {
      "date": "2027-03-12",
-     "price": 12000,
+     "price": 11999,
      "waitlist": false,
      "seats": null,
-     "promo": false
+     "promo": false,
+     "prevPrice": 12000
     },
     {
      "date": "2027-03-13",
-     "price": 12199,
+     "price": 11999,
      "waitlist": false,
      "seats": null,
-     "promo": false
+     "promo": false,
+     "prevPrice": 12199
     },
     {
      "date": "2027-03-14",
-     "price": 12000,
+     "price": 11999,
      "waitlist": false,
      "seats": null,
-     "promo": false
+     "promo": false,
+     "prevPrice": 12000
     },
     {
      "date": "2027-03-15",
@@ -486,38 +484,43 @@
     },
     {
      "date": "2027-03-17",
-     "price": 12199,
+     "price": 11999,
      "waitlist": false,
      "seats": null,
-     "promo": false
+     "promo": false,
+     "prevPrice": 12199
     },
     {
      "date": "2027-03-18",
-     "price": 12199,
+     "price": 11999,
      "waitlist": false,
      "seats": null,
-     "promo": false
+     "promo": false,
+     "prevPrice": 12199
     },
     {
      "date": "2027-03-19",
-     "price": 12199,
+     "price": 11999,
      "waitlist": false,
      "seats": null,
-     "promo": false
+     "promo": false,
+     "prevPrice": 12199
     },
     {
      "date": "2027-03-20",
-     "price": 12399,
+     "price": 11999,
      "waitlist": false,
      "seats": null,
-     "promo": false
+     "promo": false,
+     "prevPrice": 12399
     },
     {
      "date": "2027-03-21",
-     "price": 12399,
+     "price": 11999,
      "waitlist": false,
      "seats": null,
-     "promo": false
+     "promo": false,
+     "prevPrice": 12399
     },
     {
      "date": "2027-03-22",
@@ -535,17 +538,19 @@
     },
     {
      "date": "2027-03-28",
-     "price": 13900,
+     "price": 12999,
      "waitlist": false,
      "seats": null,
-     "promo": false
+     "promo": false,
+     "prevPrice": 13900
     },
     {
      "date": "2027-03-29",
-     "price": 13900,
+     "price": 12999,
      "waitlist": false,
      "seats": null,
-     "promo": false
+     "promo": false,
+     "prevPrice": 13900
     },
     {
      "date": "2027-03-30",
@@ -1412,13 +1417,6 @@
    "notes": [],
    "fares": [
     {
-     "date": "2026-12-25",
-     "price": 16000,
-     "waitlist": false,
-     "seats": null,
-     "promo": false
-    },
-    {
      "date": "2027-01-01",
      "price": 12900,
      "waitlist": false,
@@ -1757,28 +1755,11 @@
    "notes": [],
    "fares": [
     {
-     "date": "2027-01-06",
-     "price": 8999,
-     "waitlist": false,
-     "seats": null,
-     "promo": false,
-     "prevPrice": 11499
-    },
-    {
-     "date": "2027-01-07",
-     "price": 8999,
-     "waitlist": false,
-     "seats": null,
-     "promo": false,
-     "prevPrice": 11499
-    },
-    {
      "date": "2027-01-08",
-     "price": 8999,
+     "price": 12000,
      "waitlist": false,
      "seats": null,
-     "promo": false,
-     "prevPrice": 11499
+     "promo": false
     },
     {
      "date": "2027-01-09",
@@ -1796,30 +1777,23 @@
     },
     {
      "date": "2027-01-14",
-     "price": 11499,
+     "price": 10999,
      "waitlist": false,
      "seats": null,
      "promo": false,
-     "prevPrice": 11999
+     "prevPrice": 11499
     },
     {
      "date": "2027-01-15",
-     "price": 11499,
+     "price": 10999,
      "waitlist": false,
      "seats": null,
      "promo": false,
-     "prevPrice": 11999
+     "prevPrice": 11499
     },
     {
      "date": "2027-01-16",
      "price": 11999,
-     "waitlist": false,
-     "seats": null,
-     "promo": false
-    },
-    {
-     "date": "2027-01-17",
-     "price": 11799,
      "waitlist": false,
      "seats": null,
      "promo": false
@@ -3263,13 +3237,6 @@
      "promo": false
     },
     {
-     "date": "2027-02-24",
-     "price": 11799,
-     "waitlist": false,
-     "seats": null,
-     "promo": false
-    },
-    {
      "date": "2027-03-02",
      "price": 10999,
      "waitlist": false,
@@ -4457,6 +4424,134 @@
      "waitlist": false,
      "seats": null,
      "promo": false
+    },
+    {
+     "date": "2027-03-30",
+     "price": 9799,
+     "waitlist": false,
+     "seats": null,
+     "promo": false,
+     "isNew": true
+    },
+    {
+     "date": "2027-03-31",
+     "price": 9999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false,
+     "isNew": true
+    },
+    {
+     "date": "2027-04-06",
+     "price": 9999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false,
+     "isNew": true
+    },
+    {
+     "date": "2027-04-07",
+     "price": 9999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false,
+     "isNew": true
+    },
+    {
+     "date": "2027-04-13",
+     "price": 9799,
+     "waitlist": false,
+     "seats": null,
+     "promo": false,
+     "isNew": true
+    },
+    {
+     "date": "2027-04-20",
+     "price": 9799,
+     "waitlist": false,
+     "seats": null,
+     "promo": false,
+     "isNew": true
+    },
+    {
+     "date": "2027-04-27",
+     "price": 9799,
+     "waitlist": false,
+     "seats": null,
+     "promo": false,
+     "isNew": true
+    },
+    {
+     "date": "2027-05-04",
+     "price": 9799,
+     "waitlist": false,
+     "seats": null,
+     "promo": false,
+     "isNew": true
+    },
+    {
+     "date": "2027-05-11",
+     "price": 9799,
+     "waitlist": false,
+     "seats": null,
+     "promo": false,
+     "isNew": true
+    },
+    {
+     "date": "2027-05-18",
+     "price": 9799,
+     "waitlist": false,
+     "seats": null,
+     "promo": false,
+     "isNew": true
+    },
+    {
+     "date": "2027-05-25",
+     "price": 9799,
+     "waitlist": false,
+     "seats": null,
+     "promo": false,
+     "isNew": true
+    },
+    {
+     "date": "2027-06-01",
+     "price": 9799,
+     "waitlist": false,
+     "seats": null,
+     "promo": false,
+     "isNew": true
+    },
+    {
+     "date": "2027-06-08",
+     "price": 9799,
+     "waitlist": false,
+     "seats": null,
+     "promo": false,
+     "isNew": true
+    },
+    {
+     "date": "2027-06-15",
+     "price": 9799,
+     "waitlist": false,
+     "seats": null,
+     "promo": false,
+     "isNew": true
+    },
+    {
+     "date": "2027-06-22",
+     "price": 9799,
+     "waitlist": false,
+     "seats": null,
+     "promo": false,
+     "isNew": true
+    },
+    {
+     "date": "2027-06-29",
+     "price": 10499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false,
+     "isNew": true
     }
    ],
    "isNewBlock": false
@@ -4482,23 +4577,6 @@
    "baggage": "含稅、20KG託運＋7KG手提",
    "notes": [],
    "fares": [
-    {
-     "date": "2026-12-25",
-     "price": 5500,
-     "waitlist": false,
-     "seats": null,
-     "promo": false,
-     "override": true,
-     "prevPrice": 11500,
-     "priceCut": true
-    },
-    {
-     "date": "2026-12-26",
-     "price": 9500,
-     "waitlist": false,
-     "seats": null,
-     "promo": false
-    },
     {
      "date": "2027-01-01",
      "price": 9000,
@@ -4678,6 +4756,118 @@
      "waitlist": false,
      "seats": null,
      "promo": false
+    },
+    {
+     "date": "2027-04-09",
+     "price": 10499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false,
+     "isNew": true
+    },
+    {
+     "date": "2027-04-16",
+     "price": 10499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false,
+     "isNew": true
+    },
+    {
+     "date": "2027-04-23",
+     "price": 10499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false,
+     "isNew": true
+    },
+    {
+     "date": "2027-04-24",
+     "price": 10499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false,
+     "isNew": true
+    },
+    {
+     "date": "2027-04-30",
+     "price": 12499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false,
+     "isNew": true
+    },
+    {
+     "date": "2027-05-01",
+     "price": 10499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false,
+     "isNew": true
+    },
+    {
+     "date": "2027-05-07",
+     "price": 10499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false,
+     "isNew": true
+    },
+    {
+     "date": "2027-05-14",
+     "price": 10499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false,
+     "isNew": true
+    },
+    {
+     "date": "2027-05-15",
+     "price": 10499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false,
+     "isNew": true
+    },
+    {
+     "date": "2027-05-21",
+     "price": 10499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false,
+     "isNew": true
+    },
+    {
+     "date": "2027-06-04",
+     "price": 10499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false,
+     "isNew": true
+    },
+    {
+     "date": "2027-06-11",
+     "price": 10499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false,
+     "isNew": true
+    },
+    {
+     "date": "2027-06-18",
+     "price": 10499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false,
+     "isNew": true
+    },
+    {
+     "date": "2027-06-25",
+     "price": 10499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false,
+     "isNew": true
     }
    ],
    "isNewBlock": false
@@ -4730,7 +4920,7 @@
      "waitlist": false,
      "seats": null,
      "promo": false,
-     "prevPrice": 9299
+     "prevPrice": 8799
     },
     {
      "date": "2027-02-19",
@@ -4745,7 +4935,7 @@
      "waitlist": false,
      "seats": null,
      "promo": false,
-     "prevPrice": 9299
+     "prevPrice": 8799
     },
     {
      "date": "2027-03-05",
@@ -4756,11 +4946,11 @@
     },
     {
      "date": "2027-03-07",
-     "price": 8799,
+     "price": 8499,
      "waitlist": false,
      "seats": null,
      "promo": false,
-     "prevPrice": 9299
+     "prevPrice": 8799
     },
     {
      "date": "2027-03-12",
@@ -4771,11 +4961,11 @@
     },
     {
      "date": "2027-03-14",
-     "price": 8799,
+     "price": 8499,
      "waitlist": false,
      "seats": null,
      "promo": false,
-     "prevPrice": 9299
+     "prevPrice": 8799
     },
     {
      "date": "2027-03-19",
@@ -4786,11 +4976,11 @@
     },
     {
      "date": "2027-03-21",
-     "price": 8799,
+     "price": 8499,
      "waitlist": false,
      "seats": null,
      "promo": false,
-     "prevPrice": 9299
+     "prevPrice": 8799
     },
     {
      "date": "2027-04-02",
@@ -4801,10 +4991,11 @@
     },
     {
      "date": "2027-04-04",
-     "price": 14999,
+     "price": 13999,
      "waitlist": false,
      "seats": null,
-     "promo": false
+     "promo": false,
+     "prevPrice": 14999
     },
     {
      "date": "2027-04-09",
@@ -4815,10 +5006,11 @@
     },
     {
      "date": "2027-04-11",
-     "price": 10499,
+     "price": 9999,
      "waitlist": false,
      "seats": null,
-     "promo": false
+     "promo": false,
+     "prevPrice": 10499
     },
     {
      "date": "2027-04-16",
@@ -4829,10 +5021,11 @@
     },
     {
      "date": "2027-04-18",
-     "price": 10499,
+     "price": 9999,
      "waitlist": false,
      "seats": null,
-     "promo": false
+     "promo": false,
+     "prevPrice": 10499
     },
     {
      "date": "2027-04-23",
@@ -4843,10 +5036,11 @@
     },
     {
      "date": "2027-04-25",
-     "price": 10499,
+     "price": 9999,
      "waitlist": false,
      "seats": null,
-     "promo": false
+     "promo": false,
+     "prevPrice": 10499
     },
     {
      "date": "2027-04-30",
@@ -4857,10 +5051,11 @@
     },
     {
      "date": "2027-05-02",
-     "price": 10499,
+     "price": 9999,
      "waitlist": false,
      "seats": null,
-     "promo": false
+     "promo": false,
+     "prevPrice": 10499
     },
     {
      "date": "2027-05-07",
@@ -4871,10 +5066,11 @@
     },
     {
      "date": "2027-05-09",
-     "price": 10499,
+     "price": 9999,
      "waitlist": false,
      "seats": null,
-     "promo": false
+     "promo": false,
+     "prevPrice": 10499
     },
     {
      "date": "2027-05-14",
@@ -4885,10 +5081,11 @@
     },
     {
      "date": "2027-05-16",
-     "price": 10499,
+     "price": 9999,
      "waitlist": false,
      "seats": null,
-     "promo": false
+     "promo": false,
+     "prevPrice": 10499
     },
     {
      "date": "2027-05-21",
@@ -4899,10 +5096,11 @@
     },
     {
      "date": "2027-05-23",
-     "price": 10499,
+     "price": 9999,
      "waitlist": false,
      "seats": null,
-     "promo": false
+     "promo": false,
+     "prevPrice": 10499
     },
     {
      "date": "2027-05-28",
@@ -4913,10 +5111,11 @@
     },
     {
      "date": "2027-05-30",
-     "price": 10499,
+     "price": 9999,
      "waitlist": false,
      "seats": null,
-     "promo": false
+     "promo": false,
+     "prevPrice": 10499
     },
     {
      "date": "2027-06-04",
@@ -4927,17 +5126,19 @@
     },
     {
      "date": "2027-06-06",
-     "price": 10799,
+     "price": 9999,
      "waitlist": false,
      "seats": null,
-     "promo": false
+     "promo": false,
+     "prevPrice": 10799
     },
     {
      "date": "2027-06-13",
-     "price": 10499,
+     "price": 9999,
      "waitlist": false,
      "seats": null,
-     "promo": false
+     "promo": false,
+     "prevPrice": 10499
     },
     {
      "date": "2027-06-18",
@@ -4948,11 +5149,11 @@
     },
     {
      "date": "2027-06-20",
-     "price": 10499,
+     "price": 9999,
      "waitlist": false,
      "seats": null,
      "promo": false,
-     "isNew": true
+     "prevPrice": 10499
     },
     {
      "date": "2027-06-25",
@@ -4960,6 +5161,14 @@
      "waitlist": false,
      "seats": null,
      "promo": false
+    },
+    {
+     "date": "2027-06-27",
+     "price": 9999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false,
+     "isNew": true
     },
     {
      "date": "2027-07-02",
@@ -6704,25 +6913,20 @@
    "notes": [],
    "fares": [
     {
-     "date": "2027-01-01",
-     "price": 9888,
-     "waitlist": false,
-     "seats": null,
-     "promo": false
-    },
-    {
      "date": "2027-02-26",
-     "price": 14999,
+     "price": 14499,
      "waitlist": false,
      "seats": null,
-     "promo": false
+     "promo": false,
+     "prevPrice": 14999
     },
     {
      "date": "2027-02-28",
-     "price": 9999,
+     "price": 9499,
      "waitlist": false,
      "seats": null,
-     "promo": false
+     "promo": false,
+     "prevPrice": 9999
     }
    ],
    "isNewBlock": false
@@ -6749,24 +6953,8 @@
    "notes": [],
    "fares": [
     {
-     "date": "2027-01-06",
-     "price": 6499,
-     "waitlist": false,
-     "seats": null,
-     "promo": false,
-     "prevPrice": 7499
-    },
-    {
      "date": "2027-01-15",
      "price": 8999,
-     "waitlist": false,
-     "seats": null,
-     "promo": false,
-     "prevPrice": 9499
-    },
-    {
-     "date": "2027-01-29",
-     "price": 11999,
      "waitlist": false,
      "seats": null,
      "promo": false
@@ -6780,18 +6968,19 @@
     },
     {
      "date": "2027-02-13",
-     "price": 9199,
-     "waitlist": false,
-     "seats": null,
-     "promo": false
-    },
-    {
-     "date": "2027-02-19",
-     "price": 9799,
+     "price": 8399,
      "waitlist": false,
      "seats": null,
      "promo": false,
-     "prevPrice": 9999
+     "prevPrice": 9199
+    },
+    {
+     "date": "2027-02-19",
+     "price": 9499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false,
+     "prevPrice": 9799
     },
     {
      "date": "2027-02-26",
@@ -6809,10 +6998,11 @@
     },
     {
      "date": "2027-03-03",
-     "price": 8999,
+     "price": 8499,
      "waitlist": false,
      "seats": null,
-     "promo": false
+     "promo": false,
+     "prevPrice": 8999
     },
     {
      "date": "2027-03-05",
@@ -6878,8 +7068,7 @@
      "price": 8999,
      "waitlist": false,
      "seats": null,
-     "promo": false,
-     "prevPrice": 9499
+     "promo": false
     },
     {
      "date": "2027-02-07",
@@ -6921,32 +7110,28 @@
      "price": 9499,
      "waitlist": false,
      "seats": null,
-     "promo": false,
-     "prevPrice": 9900
+     "promo": false
     },
     {
      "date": "2027-03-25",
      "price": 9499,
      "waitlist": false,
      "seats": null,
-     "promo": false,
-     "prevPrice": 9900
+     "promo": false
     },
     {
      "date": "2027-03-26",
      "price": 9499,
      "waitlist": false,
      "seats": null,
-     "promo": false,
-     "prevPrice": 9900
+     "promo": false
     },
     {
      "date": "2027-03-27",
      "price": 9499,
      "waitlist": false,
      "seats": null,
-     "promo": false,
-     "prevPrice": 9900
+     "promo": false
     }
    ],
    "isNewBlock": false
@@ -6974,7 +7159,7 @@
    "fares": [
     {
      "date": "2027-01-09",
-     "price": 7499,
+     "price": 8999,
      "waitlist": false,
      "seats": null,
      "promo": false
@@ -6991,45 +7176,30 @@
      "price": 8999,
      "waitlist": false,
      "seats": null,
-     "promo": false,
-     "prevPrice": 9499
-    },
-    {
-     "date": "2027-01-26",
-     "price": 10999,
-     "waitlist": false,
-     "seats": null,
-     "promo": false
-    },
-    {
-     "date": "2027-01-30",
-     "price": 10999,
-     "waitlist": false,
-     "seats": null,
      "promo": false
     },
     {
      "date": "2027-02-13",
-     "price": 9999,
-     "waitlist": false,
-     "seats": null,
-     "promo": false
-    },
-    {
-     "date": "2027-02-18",
      "price": 9799,
      "waitlist": false,
      "seats": null,
      "promo": false,
      "prevPrice": 9999
+    },
+    {
+     "date": "2027-02-18",
+     "price": 9499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false,
+     "prevPrice": 9799
     },
     {
      "date": "2027-02-20",
      "price": 9799,
      "waitlist": false,
      "seats": null,
-     "promo": false,
-     "prevPrice": 9999
+     "promo": false
     },
     {
      "date": "2027-02-27",
@@ -7047,10 +7217,11 @@
     },
     {
      "date": "2027-03-06",
-     "price": 8999,
+     "price": 8499,
      "waitlist": false,
      "seats": null,
-     "promo": false
+     "promo": false,
+     "prevPrice": 8999
     },
     {
      "date": "2027-03-12",
@@ -7061,10 +7232,11 @@
     },
     {
      "date": "2027-03-13",
-     "price": 8999,
+     "price": 8799,
      "waitlist": false,
      "seats": null,
-     "promo": false
+     "promo": false,
+     "prevPrice": 8999
     },
     {
      "date": "2027-03-18",
@@ -7075,10 +7247,11 @@
     },
     {
      "date": "2027-03-20",
-     "price": 8999,
+     "price": 8499,
      "waitlist": false,
      "seats": null,
-     "promo": false
+     "promo": false,
+     "prevPrice": 8999
     }
    ],
    "isNewBlock": false
@@ -8907,14 +9080,6 @@
      "price": 9388,
      "waitlist": true,
      "seats": null,
-     "promo": false,
-     "isNew": true
-    },
-    {
-     "date": "2027-01-24",
-     "price": 9999,
-     "waitlist": false,
-     "seats": null,
      "promo": false
     },
     {
@@ -9088,41 +9253,6 @@
    "baggage": "含稅、20KG託運＋7KG手提",
    "notes": [],
    "fares": [
-    {
-     "date": "2027-01-02",
-     "price": 10999,
-     "waitlist": false,
-     "seats": null,
-     "promo": false
-    },
-    {
-     "date": "2027-01-03",
-     "price": 10499,
-     "waitlist": false,
-     "seats": null,
-     "promo": false
-    },
-    {
-     "date": "2027-01-04",
-     "price": 10499,
-     "waitlist": false,
-     "seats": null,
-     "promo": false
-    },
-    {
-     "date": "2027-01-05",
-     "price": 10499,
-     "waitlist": false,
-     "seats": null,
-     "promo": false
-    },
-    {
-     "date": "2027-01-06",
-     "price": 10999,
-     "waitlist": false,
-     "seats": null,
-     "promo": false
-    },
     {
      "date": "2027-01-07",
      "price": 10999,
