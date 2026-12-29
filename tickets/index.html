@@ -723,7 +723,15 @@ function loadCny(j){
   var e=document.getElementById('cnybar'),ds=on.map(function(i){return i.date}).sort();
   e.innerHTML='<span class="bd promo">特促</span><span>春節 '+md(ds[0])+'–'+md(ds[ds.length-1])+' 出發，機票 <b class="num">'+money(Math.min.apply(null,on.map(function(i){return i.price})))+'</b> 起</span><span class="go">看機加酒 ›</span>';e.hidden=false;
 }
+/* 單筆特促（promo.json）：Owner 隨時轉來的促銷，獨立一列掛「特促」，出發日到了自動不顯示 */
+var DEALS=null;
+function loadDeals(j){
+  var t=fmt(new Date());if(!j||!j.blocks)return;
+  j.blocks.forEach(function(b){b.notes=b.notes||[];b.fares=b.fares.filter(function(x){return x.date>t})});
+  DEALS=j.blocks.filter(function(b){return b.fares.length});
+}
 function init(f,h){
+  if(DEALS)CNY=(CNY||[]).concat(DEALS);
   if(CNY){f.blocks.forEach(function(b){CNY.forEach(function(c){if(c.go.flight!==b.go.flight||c.days!==b.days)return;c.fares.forEach(function(p){b.fares.forEach(function(x){if(x.date===p.date)x.pair=p.price})})})});f.blocks=f.blocks.concat(CNY)}
   F=f;TODAY=fmt(new Date());if(TODAY<F.updated)TODAY=F.updated;
   (h&&h.holidays||[]).forEach(function(x){HOL[x.date]=x.name});
@@ -1054,6 +1062,7 @@ function openTicket(id,date,more,d){
      +(isReq(b)?'<p class="d-req"><b>'+esc(REQ_LABEL)+'：</b>'+esc(REQ_NOTE)+'</p>':'')
      +'<p class="d-info"><b>含稅含行李</b>'+(bag?'：'+esc(bag):'')+(b.notes.length?'。'+esc(b.notes.join('、')):'')+'</p>'
      +(f.cny?'<a class="d-morebtn" href="newyear/#'+f.cny+'"><span>機加酒 '+money(f.pkg)+' 起<small>看飯店</small></span><span aria-hidden="true">›</span></a>':'')
+     +(f.hotel?'<a class="d-morebtn" href="'+esc(f.hotel.url)+'" target="_blank" rel="noopener"><span>機加酒 '+money(f.pkg)+'／人<small style="display:block;margin:2px 0 0">'+esc(f.hotel.name+'｜'+f.hotel.info)+'</small></span><span aria-hidden="true">›</span></a>':'')
      +'<button type="button" class="d-morebtn" data-more="'+esc(b.id)+'_'+f.date+'"><span>更多<small>分享、前後幾天比一比、全部出發日</small></span><span aria-hidden="true">›</span></button>';
   }
   var msg='我想詢問 '+md(f.date)+'→'+md(x.ret)+' '+b.dest+' '+sa(b.airline)+' '+b.days+'日 '+money(f.price)+'（'+b.from+'出發 '+b.go.flight+'/'+b.back.flight+'）';
@@ -1115,7 +1124,7 @@ var mq=window.matchMedia&&matchMedia('(max-width:760px)');if(mq&&mq.addEventList
 function fail(){var e=document.getElementById('empty');e.hidden=false;e.textContent='票價暫時載入不了，請直接 LINE 詢問。'}
 var fi=document.getElementById('fares-data'),hi=document.getElementById('holidays-data');
 if(fi){init(JSON.parse(fi.textContent),hi?JSON.parse(hi.textContent):null)}
-else{Promise.all([fetch('fares.json',{cache:'no-cache'}).then(function(r){return r.json()}),fetch('holidays.json',{cache:'no-cache'}).then(function(r){return r.json()}).catch(function(){return null}),fetch('newyear/promo.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).catch(function(){return null})]).then(function(a){try{loadCny(a[2])}catch(e){CNY=null}init(a[0],a[1])}).catch(fail)}
+else{Promise.all([fetch('fares.json',{cache:'no-cache'}).then(function(r){return r.json()}),fetch('holidays.json',{cache:'no-cache'}).then(function(r){return r.json()}).catch(function(){return null}),fetch('newyear/promo.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).catch(function(){return null}),fetch('promo.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).catch(function(){return null})]).then(function(a){try{loadCny(a[2])}catch(e){CNY=null}try{loadDeals(a[3])}catch(e){DEALS=null}init(a[0],a[1])}).catch(fail)}
 })();
 </script>
 <script>

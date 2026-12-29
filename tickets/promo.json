@@ -1,0 +1,41 @@
+{
+ "_note": "單筆特促（Owner 轉來）。獨立一列掛「特促」，不動 fares.json；出發日到了自動不顯示。pkg＝機加酒每人價",
+ "updated": "2026-12-29",
+ "blocks": [
+  {
+   "id": "promo-fuk5-0119",
+   "dest": "福岡",
+   "from": "台北",
+   "airline": "亞洲航空",
+   "days": 5,
+   "go": {
+    "flight": "AK1510",
+    "route": "桃園→福岡",
+    "dep": "11:45",
+    "arr": "15:10"
+   },
+   "back": {
+    "flight": "AK1511",
+    "route": "福岡→桃園",
+    "dep": "16:20",
+    "arr": "18:10"
+   },
+   "baggage": "托運 20KG＋手提 7KG",
+   "fares": [
+    {
+     "date": "2027-01-19",
+     "price": 12900,
+     "seats": null,
+     "waitlist": false,
+     "promo": true,
+     "pkg": 18500,
+     "hotel": {
+      "name": "福萊斯塔飯店別館",
+      "info": "DBL・床寬 140cm・14 平方米，2026/12/27 開幕",
+      "url": "https://president-hotel.jp/foresta-hakata/"
+     }
+    }
+   ]
+  }
+ ]
+}
