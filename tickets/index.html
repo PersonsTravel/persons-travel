@@ -150,6 +150,18 @@ main{max-width:var(--wrap);margin:0 auto;padding:28px 6% 0;box-sizing:content-bo
 /* 促銷標籤（一張一個）＋狀態文字（一張一個） */
 .bd{font-size:.7rem;font-weight:700;padding:0 6px;border-radius:5px;line-height:1.6;white-space:nowrap}
 .bd.promo{background:var(--orange-ink);color:#fff}
+.mode{display:inline-flex;background:#fff;border:1px solid var(--line);border-radius:var(--pill);padding:4px;gap:4px;margin:0 0 14px}
+.mode[hidden]{display:none}
+.mode button{border-radius:var(--pill);padding:8px 22px;font-weight:700;font-size:.95rem;color:var(--ink-2)}
+.mode button[aria-pressed="true"]{background:var(--navy);color:#fff}
+.bd.hot{background:#EAF0FB;color:var(--blue)}
+.d-ho{list-style:none;margin:4px 0 0;padding:0}
+.d-ho li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 2px;border-top:1px solid var(--line)}
+.d-ho li:first-child{border-top:0}
+.d-ho small{display:block;color:var(--ink-3);font-size:.82rem;font-weight:400}
+.d-ho b.num{font-size:1.05rem;white-space:nowrap}
+.d-hh{margin:16px 0 2px;font-size:.95rem;font-weight:700;color:var(--navy)}
+.d-hm summary{cursor:pointer;padding:10px 2px;color:var(--blue);font-weight:700;font-size:.92rem;border-top:1px solid var(--line)}
 .cnybar{display:flex;align-items:center;gap:6px 12px;flex-wrap:wrap;background:#fff;border-radius:var(--r-md);box-shadow:var(--sh-sm);padding:14px 20px;text-decoration:none;color:var(--navy);margin-bottom:4px}
 .cnybar[hidden]{display:none}
 .cnybar .bd{font-size:.82rem;padding:1px 9px}
@@ -581,6 +593,7 @@ button.nd:hover{box-shadow:inset 0 0 0 1px var(--navy)}
 <main>
   <a class="cnybar" id="cnybar" href="newyear/" hidden></a>
   <section class="cal" id="cal" aria-label="月曆">
+    <div class="mode" id="mode" role="group" aria-label="顯示" hidden><button type="button" data-mode="tk" aria-pressed="true">純機票</button><button type="button" data-mode="pk" aria-pressed="false">機加酒</button></div>
     <div class="tools">
       <h2 class="sr-only" id="m-title" aria-live="polite">—</h2>
       <div class="m-tabs" id="m-tabs" aria-label="月份"></div>
@@ -634,6 +647,7 @@ var HOL_SHORT={'開國紀念日':'元旦','和平紀念日':'228','除夕前一�
 /* 春節特促（newyear/promo.json）：獨立一列、掛「特促」，排在同班原價票旁邊；fares.json 不動，促銷拿掉就只剩原價票 */
 var CNY=null;
 var PROMO=[
+  {id:'hot',on:true,label:function(x){return x.f.tag},test:function(x){return x.f.tag}},
   {id:'promo',on:true,label:'特促',test:function(x){return x.f.promo}},
   {id:'drop',on:true,label:'↓',test:function(x){return x.f.prevPrice>x.f.price}},
   {id:'low',on:false,label:'本月最低',test:function(x,c){return !!c.low[x.b.id+'|'+x.f.date]}},
@@ -669,13 +683,13 @@ var PLAY={arriveBy:'12:00',returnFrom:'15:00'};   /* 去程抵達不晚於、回
 var REDEYE={before:'06:00',after:'22:00'};         /* 去程或回程任一段在這時間前／後起飛 → 紅眼 */
 var TIME_STEP=30,TIME_N=1440/TIME_STEP;           /* 出發時間拉桿：每格 30 分鐘，00:00–24:00 */
 var CHEAP_PCT=0.25,CHEAP_MIN_FARES=4;              /* 同航線未來價格最低 25% → 便宜（該航線至少 4 個日期才算） */
-var PRICE_CAPS=[8000,10000,15000];                 /* 預算級距 */
+var PRICE_CAPS=[8000,10000,15000],CAPS={tk:PRICE_CAPS,pk:[15000,20000,25000]};                 /* 預算級距 */
 var HEAT_MONTHS=10,NEARBY=3,SHORTLIST_MAX=5,HISTORY_MIN_WEEKS=3;
 var SITE_URL='https://www.personstravel.com/tickets/';
 var SL_KEY='pt_tickets_shortlist';
 /* ===== 以下為程式 ===== */
 var WD=['日','一','二','三','四','五','六'];
-var F,HOL={},WORK={},ALL=[],TODAY,st={from:'',dest:'',month:'',cap:0,wd:{},days:{},play:false,goR:[0,1440/30],backR:[0,1440/30],al:{},red:false};
+var F,HOL={},WORK={},ALL=[],XS=[],PKG=null,MODE='tk',BK={},TODAY,st={from:'',dest:'',month:'',cap:0,wd:{},days:{},play:false,goR:[0,1440/30],backR:[0,1440/30],al:{},red:false};
 var HIST=null,SL=[],CTX={monthMin:{},low:{},cheap:{},avg:{},key:function(x){return x.b.from+'|'+x.b.dest+'|'+x.f.date.slice(0,7)}};
 
 function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
@@ -730,13 +744,31 @@ function loadDeals(j){
   j.blocks.forEach(function(b){b.notes=b.notes||[];b.fares=b.fares.filter(function(x){return x.date>t})});
   DEALS=j.blocks.filter(function(b){return b.fares.length});
 }
-function init(f,h){
-  if(DEALS)CNY=(CNY||[]).concat(DEALS);
-  if(CNY){f.blocks.forEach(function(b){CNY.forEach(function(c){if(c.go.flight!==b.go.flight||c.days!==b.days)return;c.fares.forEach(function(p){b.fares.forEach(function(x){if(x.date===p.date)x.pair=p.price})})})});f.blocks=f.blocks.concat(CNY)}
-  F=f;TODAY=fmt(new Date());if(TODAY<F.updated)TODAY=F.updated;
-  (h&&h.holidays||[]).forEach(function(x){HOL[x.date]=x.name});
-  (h&&h.makeup_workdays||[]).forEach(function(d){WORK[d]=1});
-  F.byId={};F.blocks.forEach(function(b){F.byId[b.id]=b;color(b.dest);b.fares.forEach(function(x){if(x.date>=TODAY)ALL.push({b:b,f:x,ret:add(x.date,b.days-1)})})});
+/* 機加酒（packages.json）：標準雙床房 TWIN、兩人一室每人價。一般票＝該班機加酒飯店；projects＝東京保證成團專案，只在「機加酒」出現 */
+function hp(n){n+=500;return n%1000===400?n+100:n}
+function buildPkg(f){
+  var out=[],lead=add(TODAY,PKG.lead||0);
+  f.blocks.forEach(function(b){
+    var fs=[];
+    b.fares.forEach(function(x){
+      if(x.waitlist||x.date<lead)return;
+      if(x.hotel){fs.push({date:x.date,price:x.pkg,promo:true,one:x.hotel,seats:x.seats});return}
+      if(x.cny){fs.push({date:x.date,price:x.pkg,promo:true,cny:x.cny,seats:x.seats});return}
+      if(x.promo)return;
+      var g=PKG.groups.filter(function(g){return g.flight===b.go.flight&&g.days===b.days&&(x.date in g.adds)})[0];
+      if(!g)return;
+      var hs=g.hotels.map(function(h){return [h[0],h[1],hp(h[2]+g.adds[x.date])]});
+      fs.push({date:x.date,price:hs[0][2],hotels:hs,seats:x.seats});
+      x.pk=hs[0][2];x.pkn=hs.length;
+    });
+    if(fs.length){var c={};Object.keys(b).forEach(function(k){c[k]=b[k]});c.id='P~'+b.id;c.pkg=true;c.fares=fs;out.push(c)}
+  });
+  PKG.projects.forEach(function(p){p.pkg=true;p.fares=p.fares.filter(function(x){return x.date>=lead});if(p.fares.length)out.push(p)});
+  return out;
+}
+function setMode(m){MODE=m;PRICE_CAPS=CAPS[m];st.cap=0;ALL=XS.filter(function(x){return !!x.b.pkg===(m==='pk')});F.blocks=BK[m];CTX.monthMin={};CTX.low={};stats();
+  Array.prototype.forEach.call(document.querySelectorAll('[data-mode]'),function(b){b.setAttribute('aria-pressed',b.getAttribute('data-mode')===m?'true':'false')})}
+function stats(){
   ALL.forEach(function(x){if(x.f.waitlist)return;var k=CTX.key(x);if(!(k in CTX.monthMin)||x.f.price<CTX.monthMin[k])CTX.monthMin[k]=x.f.price});
   /* 本月最低：每個出發地＋目的地＋月份的最低價，同價只標最早 LOW_DAYS 天 */
   var days={};ALL.slice().sort(function(a,b){return a.f.date<b.f.date?-1:1}).forEach(function(x){if(x.f.waitlist)return;var k=CTX.key(x);if(x.f.price!==CTX.monthMin[k])return;var d=days[k]=days[k]||[];if(d.indexOf(x.f.date)<0){if(d.length>=LOW_DAYS)return;d.push(x.f.date)}CTX.low[x.b.id+'|'+x.f.date]=1});
@@ -744,6 +776,17 @@ function init(f,h){
   var by={};ALL.forEach(function(x){if(!x.f.waitlist)(by[x.b.id]=by[x.b.id]||[]).push(x.f.price)});
   Object.keys(by).forEach(function(id){var p=by[id].sort(function(a,b){return a-b});CTX.avg[id]=p.reduce(function(a,b){return a+b},0)/p.length;
     if(p.length>=CHEAP_MIN_FARES&&p[0]<p[p.length-1])CTX.cheap[id]=p[Math.floor((p.length-1)*CHEAP_PCT)]});
+}
+function init(f,h){
+  if(DEALS)CNY=(CNY||[]).concat(DEALS);
+  if(CNY){f.blocks.forEach(function(b){CNY.forEach(function(c){if(c.go.flight!==b.go.flight||c.days!==b.days)return;c.fares.forEach(function(p){b.fares.forEach(function(x){if(x.date===p.date)x.pair=p.price})})})});f.blocks=f.blocks.concat(CNY)}
+  F=f;TODAY=fmt(new Date());if(TODAY<F.updated)TODAY=F.updated;
+  (h&&h.holidays||[]).forEach(function(x){HOL[x.date]=x.name});
+  (h&&h.makeup_workdays||[]).forEach(function(d){WORK[d]=1});
+  BK.tk=F.blocks;BK.pk=[];if(PKG){try{BK.pk=buildPkg(F)}catch(e){BK.pk=[]}}
+  F.byId={};BK.tk.concat(BK.pk).forEach(function(b){F.byId[b.id]=b;color(b.dest);b.fares.forEach(function(x){if(x.date>=TODAY)XS.push({b:b,f:x,ret:add(x.date,b.days-1)})})});
+  document.getElementById('mode').hidden=!BK.pk.length;
+  setMode(parseHash().v==='pk'&&BK.pk.length?'pk':'tk');
   if(FEATURES.shortlist)SL=slLoad();
   if(FEATURES.priceHistory)loadHistory();
   document.getElementById('upd').textContent=md(F.updated);
@@ -761,7 +804,7 @@ function defaultMonth(){
   return m;
 }
 function parseHash(){var o={};location.hash.replace(/^#/,'').split('&').forEach(function(kv){var p=kv.split('=');if(p[1])o[p[0]]=decodeURIComponent(p[1])});return o}
-function setHash(){if(depth()>0||!NAV)return;var p=[];if(st.month)p.push('m='+st.month);if(st.from)p.push('from='+encodeURIComponent(st.from));if(st.dest)p.push('dest='+encodeURIComponent(st.dest));try{history.replaceState(null,'','#'+p.join('&'))}catch(e){}}
+function setHash(){if(depth()>0||!NAV)return;var p=[];if(MODE==='pk')p.push('v=pk');if(st.month)p.push('m='+st.month);if(st.from)p.push('from='+encodeURIComponent(st.from));if(st.dest)p.push('dest='+encodeURIComponent(st.dest));try{history.replaceState(null,'','#'+p.join('&'))}catch(e){}}
 function pass(x,ign){
   if(ign!=='from'&&st.from&&x.b.from!==st.from)return false;
   if(ign!=='dest'&&st.dest&&x.b.dest!==st.dest)return false;
@@ -943,7 +986,7 @@ function jumpTo(ds){
 /* ===== 6 揪團候選：localStorage 被擋時只存在記憶體 ===== */
 function slLoad(){try{var v=JSON.parse(localStorage.getItem(SL_KEY)||'[]');return Array.isArray(v)?v.slice(0,SHORTLIST_MAX):[]}catch(e){return []}}
 function slSave(){try{localStorage.setItem(SL_KEY,JSON.stringify(SL))}catch(e){}}
-function slItems(){return SL.map(function(k){return ALL.filter(function(x){return x.b.id===k.id&&x.f.date===k.date})[0]}).filter(Boolean)}
+function slItems(){return SL.map(function(k){return XS.filter(function(x){return x.b.id===k.id&&x.f.date===k.date})[0]}).filter(Boolean)}
 function slHas(id,date){return SL.some(function(k){return k.id===id&&k.date===date})}
 function slToggle(id,date){if(slHas(id,date))SL=SL.filter(function(k){return !(k.id===id&&k.date===date)});else if(SL.length<SHORTLIST_MAX)SL.push({id:id,date:date});slSave();renderSL()}
 function renderSL(){
@@ -986,7 +1029,7 @@ function detailExtras(x){
   var b=x.b,f=x.f,h='';
   if(FEATURES.playFull&&isPlay(b))h+='<p class="d-play"><b>玩滿</b>　去程 '+esc(b.go.arr)+' 抵達、回程 '+esc(b.back.dep)+' 起飛，第一天和最後一天都能玩</p>';
   if(FEATURES.nearbyDays){
-    var by={};ALL.forEach(function(y){if(y.b===b)by[y.f.date]=y});
+    var by={};XS.forEach(function(y){if(y.b===b)by[y.f.date]=y});
     var ds=[];for(var i=-NEARBY;i<=NEARBY;i++)ds.push(add(f.date,i));
     var ps=ds.filter(function(d){return by[d]&&!by[d].f.waitlist}).map(function(d){return by[d].f.price}),lo=ps.length?Math.min.apply(null,ps):null;
     h+='<div class="near"><h3>前後幾天比一比</h3><div class="near-row">'+ds.map(function(d){var y=by[d],cls='nd'+(d===f.date?' on':'')+(y&&!y.f.waitlist&&y.f.price===lo?' cheap':'')+(y?'':' none');
@@ -1031,18 +1074,19 @@ function topHtml(d){return '<button class="x" type="button" aria-label="關閉" 
 var curX=null;
 function openTicket(id,date,more,d){
   var b=F.byId[id];if(!b)return false;
-  var x=ALL.filter(function(y){return y.b===b&&y.f.date===date})[0]||ALL.filter(function(y){return y.b===b})[0];if(!x)return false;
+  var x=XS.filter(function(y){return y.b===b&&y.f.date===date})[0]||XS.filter(function(y){return y.b===b})[0];if(!x)return false;
   curX=x;
   var f=x.f,bag=(b.baggage||'').replace(/^含稅[、，]?/,'');
   var tags=promoOf(x,true).replace(/<span class="bd drop">[^<]*<\/span>/,'')+statusOf(x)+reqBadge(b);
+  var pr=money(f.price)+(b.pkg?'<small class="save" style="color:var(--ink-3)">'+(f.hotels&&f.hotels.length>1||f.cny?'起，':'')+'每人</small>':'');
   var where='<div class="d-where"><span class="city" style="--c:'+color(b.dest)+'">'+esc(b.dest)+'</span><span class="d-days">'+b.days+'日</span></div>';
   var h=topHtml(d);
   if(more){
     /* 第二層「更多」：分享、前後比一比、這班全部出發日 */
-    h+='<div class="d-head">'+where+'<div class="pp num">'+money(f.price)+'</div></div>'
+    h+='<div class="d-head">'+where+'<div class="pp num">'+pr+'</div></div>'
      +'<p class="d-sub" id="d-title"><span class="nw">'+esc(mdw(f.date)+' 去 → '+mdw(x.ret)+' 回')+'</span> · <span class="nw">'+esc(b.airline+' '+b.go.flight+'／'+b.back.flight)+'</span></p>';
     h+=shareHtml(x)+detailExtras(x);
-    var bym={},others=ALL.filter(function(y){return y.b===b});
+    var bym={},others=XS.filter(function(y){return y.b===b});
     others.forEach(function(y){(bym[y.f.date.slice(0,7)]=bym[y.f.date.slice(0,7)]||[]).push(y)});
     h+='<details class="d-dates"><summary>這班全部出發日（共 '+others.length+' 天）</summary>';
     Object.keys(bym).sort().forEach(function(m){
@@ -1053,7 +1097,7 @@ function openTicket(id,date,more,d){
     h+='</details>';
   }else{
     /* 第一層：哪裡＋幾天＋價格 → 標籤 → 航空與去回程航班 → 需求單／行李 → 更多 */
-    h+='<div class="d-head">'+where+'<div class="pp num">'+money(f.price)+(f.prevPrice>f.price?'<small class="save">'+(f.priceCut?'降價 ':'比上週便宜 ')+money(f.prevPrice-f.price)+'</small>':'')+'</div></div>'
+    h+='<div class="d-head">'+where+'<div class="pp num">'+(b.pkg?pr:money(f.price))+(f.prevPrice>f.price?'<small class="save">'+(f.priceCut?'降價 ':'比上週便宜 ')+money(f.prevPrice-f.price)+'</small>':'')+'</div></div>'
      +'<div class="d-when" id="d-title">'+esc(mdw(f.date))+' 去 → '+esc(mdw(x.ret))+' 回<small>'+esc(b.from+'出發'+(holName(f.date)?' · '+holName(f.date)+'出發':''))+'</small></div>'
      +'<div class="d-tags">'+tags+'</div>'
      +'<div class="d-air"><div class="an">'+esc(b.airline)+'<small>'+esc(b.go.flight+'／'+b.back.flight)+'</small></div><div class="legs">'
@@ -1061,14 +1105,26 @@ function openTicket(id,date,more,d){
      +'<div class="leg back"><span class="lb">回程</span><span class="fn">'+esc(b.back.flight)+'<small>'+esc(b.back.route||'')+'</small></span><span class="tm">'+esc(md(x.ret)+' '+b.back.dep+' → '+b.back.arr)+(redT(b.back.dep)?'<span class="rd">紅眼</span>':'')+'</span></div></div></div>'
      +(isReq(b)?'<p class="d-req"><b>'+esc(REQ_LABEL)+'：</b>'+esc(REQ_NOTE)+'</p>':'')
      +'<p class="d-info"><b>含稅含行李</b>'+(bag?'：'+esc(bag):'')+(b.notes.length?'。'+esc(b.notes.join('、')):'')+'</p>'
-     +(f.cny?'<a class="d-morebtn" href="newyear/#'+f.cny+'"><span>機加酒 '+money(f.pkg)+' 起<small>看飯店</small></span><span aria-hidden="true">›</span></a>':'')
-     +(f.hotel?'<a class="d-morebtn" href="'+esc(f.hotel.url)+'" target="_blank" rel="noopener"><span>機加酒 '+money(f.pkg)+'／人<small style="display:block;margin:2px 0 0">'+esc(f.hotel.name+'｜'+f.hotel.info)+'</small></span><span aria-hidden="true">›</span></a>':'')
+     +(b.pkg?hotelHtml(b,f):'')
+     +(f.pk?'<button type="button" class="d-morebtn" data-id="P~'+esc(b.id)+'" data-pkd="'+f.date+'"><span>機加酒 '+money(f.pk)+' 起／人<small style="display:block;margin:2px 0 0">標準雙床房，'+f.pkn+' 間飯店可選</small></span><span aria-hidden="true">›</span></button>':'')
+     +(f.cny?'<a class="d-morebtn" href="newyear/#'+f.cny+'"><span>機加酒 '+money(b.pkg?f.price:f.pkg)+' 起<small>看飯店</small></span><span aria-hidden="true">›</span></a>':'')
+     +(f.hotel&&!b.pkg?'<a class="d-morebtn" href="'+esc(f.hotel.url)+'" target="_blank" rel="noopener"><span>機加酒 '+money(f.pkg)+'／人<small style="display:block;margin:2px 0 0">'+esc(f.hotel.name+'｜'+f.hotel.info)+'</small></span><span aria-hidden="true">›</span></a>':'')
      +'<button type="button" class="d-morebtn" data-more="'+esc(b.id)+'_'+f.date+'"><span>更多<small>分享、前後幾天比一比、全部出發日</small></span><span aria-hidden="true">›</span></button>';
   }
-  var msg='我想詢問 '+md(f.date)+'→'+md(x.ret)+' '+b.dest+' '+sa(b.airline)+' '+b.days+'日 '+money(f.price)+'（'+b.from+'出發 '+b.go.flight+'/'+b.back.flight+'）';
-  h+='<div class="d-cta"><a class="btn-line" href="'+LINE+'" target="_blank" rel="noopener" data-msg="'+esc(msg)+'">LINE 詢問這張票</a><p class="hint" id="hint">會先幫你複製詢問文字，開 LINE 後貼上即可</p><a class="join-mini" href="'+COMMUNITY+'" target="_blank" rel="noopener">想等更便宜？加入 LINE 社群，每週三第一手更新 ›</a></div>';
+  var kind=b.pkg?'機加酒'+(f.tag?'（'+f.hotels[0][0]+'）':''):'';
+  var msg='我想詢問'+(kind?kind:'')+' '+md(f.date)+'→'+md(x.ret)+' '+b.dest+' '+sa(b.airline)+' '+b.days+'日 '+money(f.price)+'（'+b.from+'出發 '+b.go.flight+'/'+b.back.flight+'）';
+  h+='<div class="d-cta"><a class="btn-line" href="'+LINE+'" target="_blank" rel="noopener" data-msg="'+esc(msg)+'">'+(b.pkg?'LINE 詢問機加酒':'LINE 詢問這張票')+'</a><p class="hint" id="hint">會先幫你複製詢問文字，開 LINE 後貼上即可</p><a class="join-mini" href="'+COMMUNITY+'" target="_blank" rel="noopener">想等更便宜？加入 LINE 社群，每週三第一手更新 ›</a></div>';
   din.innerHTML=h;show();
   return true;
+}
+function hotelHtml(b,f){
+  function li(h){return '<li><span>'+esc(h[0])+'<small>'+esc(h[1])+'</small></span><b class="num">'+money(h[2])+'</b></li>'}
+  if(f.one)return '<p class="d-hh">'+(b.days-1)+' 晚飯店，兩人一室</p><ul class="d-ho"><li><span><a href="'+esc(f.one.url)+'" target="_blank" rel="noopener">'+esc(f.one.name)+'</a><small>'+esc(f.one.info)+'</small></span><b class="num">'+money(f.price)+'</b></li></ul>';
+  if(!f.hotels)return '';
+  var a=f.hotels.slice(0,4),r=f.hotels.slice(4);
+  return '<p class="d-hh">'+(b.days-1)+' 晚飯店，標準雙床房，兩人一室每人價</p><ul class="d-ho">'+a.map(li).join('')+'</ul>'
+    +(r.length?'<details class="d-hm"><summary>再看 '+r.length+' 間飯店</summary><ul class="d-ho">'+r.map(li).join('')+'</ul></details>':'')
+    +(f.info?'<p class="d-info"><b>專案內容</b>：'+esc(f.info)+'</p>':'');
 }
 /* 「分享」一個按鈕，點開兩個選項：傳這張給朋友／加入多張一起比 */
 function shareHtml(x){
@@ -1106,6 +1162,8 @@ document.addEventListener('click',function(e){
   var fb=e.target.closest('#fbtn');if(fb){var pn=document.getElementById('mpanel'),open=pn.hidden;pn.hidden=!open;fb.setAttribute('aria-expanded',open?'true':'false');return}
   var t=e.target.closest('.tk,.tk2,.dchip,button.nd');if(t){go({v:'t',id:t.getAttribute('data-id'),date:t.getAttribute('data-date')});return}
   var m=e.target.closest('.more,.showall');if(m){go({v:'day',ds:m.getAttribute('data-day')});return}
+  var pd2=e.target.closest('[data-pkd]');if(pd2){go({v:'t',id:pd2.getAttribute('data-id'),date:pd2.getAttribute('data-pkd')});return}
+  var mo=e.target.closest('[data-mode]');if(mo){setMode(mo.getAttribute('data-mode'));if(st.dest&&!ALL.some(function(x){return x.b.dest===st.dest}))st.dest='';render();return}
   if(e.target.closest('[data-close]')||e.target===dlg){closeAll();return}
   var l=e.target.closest('a[data-msg]');
   if(l){var msg=l.getAttribute('data-msg'),hint=document.getElementById('hint');
@@ -1124,7 +1182,7 @@ var mq=window.matchMedia&&matchMedia('(max-width:760px)');if(mq&&mq.addEventList
 function fail(){var e=document.getElementById('empty');e.hidden=false;e.textContent='票價暫時載入不了，請直接 LINE 詢問。'}
 var fi=document.getElementById('fares-data'),hi=document.getElementById('holidays-data');
 if(fi){init(JSON.parse(fi.textContent),hi?JSON.parse(hi.textContent):null)}
-else{Promise.all([fetch('fares.json',{cache:'no-cache'}).then(function(r){return r.json()}),fetch('holidays.json',{cache:'no-cache'}).then(function(r){return r.json()}).catch(function(){return null}),fetch('newyear/promo.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).catch(function(){return null}),fetch('promo.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).catch(function(){return null})]).then(function(a){try{loadCny(a[2])}catch(e){CNY=null}try{loadDeals(a[3])}catch(e){DEALS=null}init(a[0],a[1])}).catch(fail)}
+else{Promise.all([fetch('fares.json',{cache:'no-cache'}).then(function(r){return r.json()}),fetch('holidays.json',{cache:'no-cache'}).then(function(r){return r.json()}).catch(function(){return null}),fetch('newyear/promo.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).catch(function(){return null}),fetch('promo.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).catch(function(){return null}),fetch('packages.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).catch(function(){return null})]).then(function(a){try{loadCny(a[2])}catch(e){CNY=null}try{loadDeals(a[3])}catch(e){DEALS=null}PKG=a[4];init(a[0],a[1])}).catch(fail)}
 })();
 </script>
 <script>
