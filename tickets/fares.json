@@ -3,6 +3,58 @@
  "demo": false,
  "blocks": [
   {
+   "id": "MM6200225-MM627-4",
+   "dest": "東京",
+   "from": "台北",
+   "airline": "樂桃航空",
+   "days": 4,
+   "go": {
+    "flight": "MM620",
+    "dep": "02:25",
+    "arr": "06:30",
+    "route": "桃園→成田"
+   },
+   "back": {
+    "flight": "MM627",
+    "dep": "22:05",
+    "arr": "01:25+1",
+    "route": "成田→桃園"
+   },
+   "baggage": "含稅、20KG託運＋7KG手提",
+   "notes": [],
+   "fares": [
+    {
+     "date": "2027-02-07",
+     "price": 23999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-04",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-11",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-18",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    }
+   ],
+   "isNewBlock": false
+  },
+  {
    "id": "MM6200200-MM627-4",
    "dest": "東京",
    "from": "台北",
@@ -118,58 +170,6 @@
     },
     {
      "date": "2027-09-30",
-     "price": 11900,
-     "waitlist": false,
-     "seats": null,
-     "promo": false
-    }
-   ],
-   "isNewBlock": false
-  },
-  {
-   "id": "MM6200225-MM627-4",
-   "dest": "東京",
-   "from": "台北",
-   "airline": "樂桃航空",
-   "days": 4,
-   "go": {
-    "flight": "MM620",
-    "dep": "02:25",
-    "arr": "06:30",
-    "route": "桃園→成田"
-   },
-   "back": {
-    "flight": "MM627",
-    "dep": "22:05",
-    "arr": "01:25+1",
-    "route": "成田→桃園"
-   },
-   "baggage": "含稅、20KG託運＋7KG手提",
-   "notes": [],
-   "fares": [
-    {
-     "date": "2027-02-07",
-     "price": 23999,
-     "waitlist": false,
-     "seats": null,
-     "promo": false
-    },
-    {
-     "date": "2027-03-04",
-     "price": 11400,
-     "waitlist": false,
-     "seats": null,
-     "promo": false
-    },
-    {
-     "date": "2027-03-11",
-     "price": 11400,
-     "waitlist": false,
-     "seats": null,
-     "promo": false
-    },
-    {
-     "date": "2027-03-18",
      "price": 11900,
      "waitlist": false,
      "seats": null,
@@ -1783,17 +1783,19 @@
     },
     {
      "date": "2027-02-26",
-     "price": 15999,
+     "price": 14999,
      "waitlist": false,
      "seats": null,
-     "promo": false
+     "promo": false,
+     "prevPrice": 15999
     },
     {
      "date": "2027-02-27",
-     "price": 15999,
+     "price": 14999,
      "waitlist": false,
      "seats": null,
-     "promo": false
+     "promo": false,
+     "prevPrice": 15999
     },
     {
      "date": "2027-02-28",
@@ -3216,6 +3218,121 @@
    "isNewBlock": false
   },
   {
+   "id": "MM7240255-MM723-5",
+   "dest": "名古屋",
+   "from": "台北",
+   "airline": "樂桃航空",
+   "days": 5,
+   "go": {
+    "flight": "MM724",
+    "dep": "02:55",
+    "arr": "06:25",
+    "route": "桃園→中部"
+   },
+   "back": {
+    "flight": "MM723",
+    "dep": "22:55",
+    "arr": "01:30+1",
+    "route": "中部→桃園"
+   },
+   "baggage": "含稅、20KG託運＋7KG手提",
+   "notes": [],
+   "fares": [
+    {
+     "date": "2027-02-07",
+     "price": 24900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-25",
+     "price": 13999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-26",
+     "price": 14500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-27",
+     "price": 14500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-02",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-04",
+     "price": 10999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-07",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-09",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-14",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-16",
+     "price": 11400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-18",
+     "price": 10999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-21",
+     "price": 12400,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-23",
+     "price": 11900,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    }
+   ],
+   "isNewBlock": false
+  },
+  {
    "id": "MM7240225-MM723-5",
    "dest": "名古屋",
    "from": "台北",
@@ -3234,7 +3351,9 @@
     "route": "中部→桃園"
    },
    "baggage": "含稅、20KG託運＋7KG手提",
-   "notes": [],
+   "notes": [
+    "夏季時刻"
+   ],
    "fares": [
     {
      "date": "2027-03-30",
@@ -3617,121 +3736,6 @@
     {
      "date": "2027-10-26",
      "price": 11400,
-     "waitlist": false,
-     "seats": null,
-     "promo": false
-    }
-   ],
-   "isNewBlock": false
-  },
-  {
-   "id": "MM7240255-MM723-5",
-   "dest": "名古屋",
-   "from": "台北",
-   "airline": "樂桃航空",
-   "days": 5,
-   "go": {
-    "flight": "MM724",
-    "dep": "02:55",
-    "arr": "06:25",
-    "route": "桃園→中部"
-   },
-   "back": {
-    "flight": "MM723",
-    "dep": "22:55",
-    "arr": "01:30+1",
-    "route": "中部→桃園"
-   },
-   "baggage": "含稅、20KG託運＋7KG手提",
-   "notes": [],
-   "fares": [
-    {
-     "date": "2027-02-07",
-     "price": 24900,
-     "waitlist": false,
-     "seats": null,
-     "promo": false
-    },
-    {
-     "date": "2027-02-25",
-     "price": 13999,
-     "waitlist": false,
-     "seats": null,
-     "promo": false
-    },
-    {
-     "date": "2027-02-26",
-     "price": 14500,
-     "waitlist": false,
-     "seats": null,
-     "promo": false
-    },
-    {
-     "date": "2027-02-27",
-     "price": 14500,
-     "waitlist": false,
-     "seats": null,
-     "promo": false
-    },
-    {
-     "date": "2027-03-02",
-     "price": 11400,
-     "waitlist": false,
-     "seats": null,
-     "promo": false
-    },
-    {
-     "date": "2027-03-04",
-     "price": 10999,
-     "waitlist": false,
-     "seats": null,
-     "promo": false
-    },
-    {
-     "date": "2027-03-07",
-     "price": 11400,
-     "waitlist": false,
-     "seats": null,
-     "promo": false
-    },
-    {
-     "date": "2027-03-09",
-     "price": 11400,
-     "waitlist": false,
-     "seats": null,
-     "promo": false
-    },
-    {
-     "date": "2027-03-14",
-     "price": 11400,
-     "waitlist": false,
-     "seats": null,
-     "promo": false
-    },
-    {
-     "date": "2027-03-16",
-     "price": 11400,
-     "waitlist": false,
-     "seats": null,
-     "promo": false
-    },
-    {
-     "date": "2027-03-18",
-     "price": 10999,
-     "waitlist": false,
-     "seats": null,
-     "promo": false
-    },
-    {
-     "date": "2027-03-21",
-     "price": 12400,
-     "waitlist": false,
-     "seats": null,
-     "promo": false
-    },
-    {
-     "date": "2027-03-23",
-     "price": 11900,
      "waitlist": false,
      "seats": null,
      "promo": false
@@ -5119,10 +5123,11 @@
     },
     {
      "date": "2027-01-31",
-     "price": 10499,
+     "price": 9999,
      "waitlist": false,
      "seats": null,
-     "promo": false
+     "promo": false,
+     "prevPrice": 10499
     },
     {
      "date": "2027-02-14",
@@ -5695,6 +5700,46 @@
    "isNewBlock": false
   },
   {
+   "id": "MM9261520-MM929-4",
+   "dest": "沖繩",
+   "from": "台北",
+   "airline": "樂桃航空",
+   "days": 4,
+   "go": {
+    "flight": "MM926",
+    "dep": "15:20",
+    "arr": "17:50",
+    "route": "桃園→那霸"
+   },
+   "back": {
+    "flight": "MM929",
+    "dep": "16:50",
+    "arr": "17:35",
+    "route": "那霸→桃園"
+   },
+   "baggage": "含稅、20KG託運＋7KG手提",
+   "notes": [],
+   "fares": [
+    {
+     "date": "2027-02-26",
+     "price": 14499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false,
+     "prevPrice": 14999
+    },
+    {
+     "date": "2027-02-28",
+     "price": 9499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false,
+     "prevPrice": 9999
+    }
+   ],
+   "isNewBlock": false
+  },
+  {
    "id": "MM9220935-MM929-4",
    "dest": "沖繩",
    "from": "台北",
@@ -5713,7 +5758,9 @@
     "route": "那霸→桃園"
    },
    "baggage": "含稅、20KG託運＋7KG手提",
-   "notes": [],
+   "notes": [
+    "夏季時刻"
+   ],
    "fares": [
     {
      "date": "2027-03-25",
@@ -7112,46 +7159,6 @@
    "isNewBlock": false
   },
   {
-   "id": "MM9261520-MM929-4",
-   "dest": "沖繩",
-   "from": "台北",
-   "airline": "樂桃航空",
-   "days": 4,
-   "go": {
-    "flight": "MM926",
-    "dep": "15:20",
-    "arr": "17:50",
-    "route": "桃園→那霸"
-   },
-   "back": {
-    "flight": "MM929",
-    "dep": "16:50",
-    "arr": "17:35",
-    "route": "那霸→桃園"
-   },
-   "baggage": "含稅、20KG託運＋7KG手提",
-   "notes": [],
-   "fares": [
-    {
-     "date": "2027-02-26",
-     "price": 14499,
-     "waitlist": false,
-     "seats": null,
-     "promo": false,
-     "prevPrice": 14999
-    },
-    {
-     "date": "2027-02-28",
-     "price": 9499,
-     "waitlist": false,
-     "seats": null,
-     "promo": false,
-     "prevPrice": 9999
-    }
-   ],
-   "isNewBlock": false
-  },
-  {
    "id": "MM9220945-MM925-5",
    "dest": "沖繩",
    "from": "台北",
@@ -7258,6 +7265,213 @@
      "waitlist": false,
      "seats": null,
      "promo": false
+    }
+   ],
+   "isNewBlock": false
+  },
+  {
+   "id": "MM9261520-MM925-5",
+   "dest": "沖繩",
+   "from": "台北",
+   "airline": "樂桃航空",
+   "days": 5,
+   "go": {
+    "flight": "MM926",
+    "dep": "15:20",
+    "arr": "17:50",
+    "route": "桃園→那霸"
+   },
+   "back": {
+    "flight": "MM925",
+    "dep": "13:35",
+    "arr": "14:20",
+    "route": "那霸→桃園"
+   },
+   "baggage": "含稅、20KG託運＋7KG手提",
+   "notes": [],
+   "fares": [
+    {
+     "date": "2027-01-13",
+     "price": 8999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-07",
+     "price": 23500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-17",
+     "price": 9499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-24",
+     "price": 10500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-10",
+     "price": 10000,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-17",
+     "price": 10000,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-24",
+     "price": 9499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-25",
+     "price": 9499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-26",
+     "price": 9499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-27",
+     "price": 9499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    }
+   ],
+   "isNewBlock": false
+  },
+  {
+   "id": "MM9261520-MM929-5",
+   "dest": "沖繩",
+   "from": "台北",
+   "airline": "樂桃航空",
+   "days": 5,
+   "go": {
+    "flight": "MM926",
+    "dep": "15:20",
+    "arr": "17:50",
+    "route": "桃園→那霸"
+   },
+   "back": {
+    "flight": "MM929",
+    "dep": "16:50",
+    "arr": "17:35",
+    "route": "那霸→桃園"
+   },
+   "baggage": "含稅、20KG託運＋7KG手提",
+   "notes": [],
+   "fares": [
+    {
+     "date": "2027-01-14",
+     "price": 8999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-01-16",
+     "price": 8999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-13",
+     "price": 9799,
+     "waitlist": false,
+     "seats": null,
+     "promo": false,
+     "prevPrice": 9999
+    },
+    {
+     "date": "2027-02-18",
+     "price": 9499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false,
+     "prevPrice": 9799
+    },
+    {
+     "date": "2027-02-20",
+     "price": 9799,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-27",
+     "price": 13499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-04",
+     "price": 9499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-06",
+     "price": 8499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false,
+     "prevPrice": 8999
+    },
+    {
+     "date": "2027-03-12",
+     "price": 9199,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-13",
+     "price": 8799,
+     "waitlist": false,
+     "seats": null,
+     "promo": false,
+     "prevPrice": 8999
+    },
+    {
+     "date": "2027-03-18",
+     "price": 9499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-03-20",
+     "price": 8499,
+     "waitlist": false,
+     "seats": null,
+     "promo": false,
+     "prevPrice": 8999
     }
    ],
    "isNewBlock": false
@@ -8670,206 +8884,6 @@
      "waitlist": false,
      "seats": null,
      "promo": false
-    }
-   ],
-   "isNewBlock": false
-  },
-  {
-   "id": "MM9261520-MM925-5",
-   "dest": "沖繩",
-   "from": "台北",
-   "airline": "樂桃航空",
-   "days": 5,
-   "go": {
-    "flight": "MM926",
-    "dep": "15:20",
-    "arr": "17:50",
-    "route": "桃園→那霸"
-   },
-   "back": {
-    "flight": "MM925",
-    "dep": "13:35",
-    "arr": "14:20",
-    "route": "那霸→桃園"
-   },
-   "baggage": "含稅、20KG託運＋7KG手提",
-   "notes": [],
-   "fares": [
-    {
-     "date": "2027-01-13",
-     "price": 8999,
-     "waitlist": false,
-     "seats": null,
-     "promo": false
-    },
-    {
-     "date": "2027-02-07",
-     "price": 23500,
-     "waitlist": false,
-     "seats": null,
-     "promo": false
-    },
-    {
-     "date": "2027-02-17",
-     "price": 9499,
-     "waitlist": false,
-     "seats": null,
-     "promo": false
-    },
-    {
-     "date": "2027-02-24",
-     "price": 10500,
-     "waitlist": false,
-     "seats": null,
-     "promo": false
-    },
-    {
-     "date": "2027-03-10",
-     "price": 10000,
-     "waitlist": false,
-     "seats": null,
-     "promo": false
-    },
-    {
-     "date": "2027-03-17",
-     "price": 10000,
-     "waitlist": false,
-     "seats": null,
-     "promo": false
-    },
-    {
-     "date": "2027-03-24",
-     "price": 9499,
-     "waitlist": false,
-     "seats": null,
-     "promo": false
-    },
-    {
-     "date": "2027-03-25",
-     "price": 9499,
-     "waitlist": false,
-     "seats": null,
-     "promo": false
-    },
-    {
-     "date": "2027-03-26",
-     "price": 9499,
-     "waitlist": false,
-     "seats": null,
-     "promo": false
-    },
-    {
-     "date": "2027-03-27",
-     "price": 9499,
-     "waitlist": false,
-     "seats": null,
-     "promo": false
-    }
-   ],
-   "isNewBlock": false
-  },
-  {
-   "id": "MM9261520-MM929-5",
-   "dest": "沖繩",
-   "from": "台北",
-   "airline": "樂桃航空",
-   "days": 5,
-   "go": {
-    "flight": "MM926",
-    "dep": "15:20",
-    "arr": "17:50",
-    "route": "桃園→那霸"
-   },
-   "back": {
-    "flight": "MM929",
-    "dep": "16:50",
-    "arr": "17:35",
-    "route": "那霸→桃園"
-   },
-   "baggage": "含稅、20KG託運＋7KG手提",
-   "notes": [],
-   "fares": [
-    {
-     "date": "2027-01-16",
-     "price": 8999,
-     "waitlist": false,
-     "seats": null,
-     "promo": false
-    },
-    {
-     "date": "2027-02-13",
-     "price": 9799,
-     "waitlist": false,
-     "seats": null,
-     "promo": false,
-     "prevPrice": 9999
-    },
-    {
-     "date": "2027-02-18",
-     "price": 9499,
-     "waitlist": false,
-     "seats": null,
-     "promo": false,
-     "prevPrice": 9799
-    },
-    {
-     "date": "2027-02-20",
-     "price": 9799,
-     "waitlist": false,
-     "seats": null,
-     "promo": false
-    },
-    {
-     "date": "2027-02-27",
-     "price": 13499,
-     "waitlist": false,
-     "seats": null,
-     "promo": false
-    },
-    {
-     "date": "2027-03-04",
-     "price": 9499,
-     "waitlist": false,
-     "seats": null,
-     "promo": false
-    },
-    {
-     "date": "2027-03-06",
-     "price": 8499,
-     "waitlist": false,
-     "seats": null,
-     "promo": false,
-     "prevPrice": 8999
-    },
-    {
-     "date": "2027-03-12",
-     "price": 9199,
-     "waitlist": false,
-     "seats": null,
-     "promo": false
-    },
-    {
-     "date": "2027-03-13",
-     "price": 8799,
-     "waitlist": false,
-     "seats": null,
-     "promo": false,
-     "prevPrice": 8999
-    },
-    {
-     "date": "2027-03-18",
-     "price": 9499,
-     "waitlist": false,
-     "seats": null,
-     "promo": false
-    },
-    {
-     "date": "2027-03-20",
-     "price": 8499,
-     "waitlist": false,
-     "seats": null,
-     "promo": false,
-     "prevPrice": 8999
     }
    ],
    "isNewBlock": false
