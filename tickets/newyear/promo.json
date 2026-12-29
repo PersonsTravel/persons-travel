@@ -198,22 +198,13 @@
    "baggage": "托運 20KG＋手提 7KG",
    "fares": [
     {
-     "date": "2027-02-04",
-     "price": 19900,
-     "seats": 2,
+     "date": "2027-02-06",
+     "price": 20900,
+     "seats": 4,
      "waitlist": false,
      "promo": true,
      "cny": "oka5",
-     "pkg": 25500
-    },
-    {
-     "date": "2027-02-05",
-     "price": 19900,
-     "seats": 1,
-     "waitlist": false,
-     "promo": true,
-     "cny": "oka5",
-     "pkg": 25500
+     "pkg": 26500
     }
    ]
   },
@@ -516,15 +507,8 @@
    "id": "oka5",
    "go": "MM926",
    "days": 5,
-   "date": "2027-02-04",
-   "price": 19900
-  },
-  {
-   "id": "oka5",
-   "go": "MM926",
-   "days": 5,
-   "date": "2027-02-05",
-   "price": 19900
+   "date": "2027-02-06",
+   "price": 20900
   },
   {
    "id": "oka5b",
