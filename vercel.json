@@ -1,6 +1,7 @@
 {
   "redirects": [
     { "source": "/t", "destination": "/tickets/?utm_source=line_group&utm_medium=social&utm_campaign=calendar_launch", "permanent": false },
-    { "source": "/cal", "destination": "/tickets/?utm_source=line_cs&utm_medium=message&utm_campaign=cs_calendar", "permanent": false }
+    { "source": "/cal", "destination": "/tickets/?utm_source=line_cs&utm_medium=message&utm_campaign=cs_calendar", "permanent": false },
+    { "source": "/line", "destination": "https://line.me/ti/g2/rCnWWrXVJ0GzeaP7WMc6xzpjP1_yRmU4eNcdHg?utm_source=line_cs&utm_medium=message&utm_campaign=cs_back", "permanent": false }
   ]
 }
