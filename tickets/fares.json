@@ -254,7 +254,7 @@
     },
     {
      "date": "2027-02-07",
-     "price": 29500,
+     "price": 26999,
      "waitlist": false,
      "seats": null,
      "promo": false
@@ -1710,7 +1710,7 @@
     },
     {
      "date": "2027-02-07",
-     "price": 30500,
+     "price": 29999,
      "waitlist": false,
      "seats": null,
      "promo": false
@@ -3142,6 +3142,13 @@
    "notes": [],
    "fares": [
     {
+     "date": "2027-02-02",
+     "price": 20999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
      "date": "2027-02-16",
      "price": 11499,
      "waitlist": false,
@@ -3195,7 +3202,21 @@
    "fares": [
     {
      "date": "2027-02-07",
-     "price": 24900,
+     "price": 24500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-08",
+     "price": 24500,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-09",
+     "price": 24500,
      "waitlist": false,
      "seats": null,
      "promo": false
@@ -7253,8 +7274,15 @@
      "promo": false
     },
     {
+     "date": "2027-02-06",
+     "price": 22999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
      "date": "2027-02-07",
-     "price": 23500,
+     "price": 18999,
      "waitlist": false,
      "seats": null,
      "promo": false
@@ -9238,8 +9266,22 @@
      "promo": false
     },
     {
+     "date": "2027-01-29",
+     "price": 11999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
      "date": "2027-01-31",
      "price": 10999,
+     "waitlist": false,
+     "seats": null,
+     "promo": false
+    },
+    {
+     "date": "2027-02-06",
+     "price": 18999,
      "waitlist": false,
      "seats": null,
      "promo": false
