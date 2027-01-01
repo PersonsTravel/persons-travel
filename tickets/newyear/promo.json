@@ -107,7 +107,7 @@
     {
      "date": "2027-02-04",
      "price": 19900,
-     "seats": 8,
+     "seats": 6,
      "waitlist": false,
      "promo": true,
      "cny": "osa4",
@@ -174,37 +174,6 @@
      "promo": true,
      "cny": "tyo5k",
      "pkg": 23500
-    }
-   ]
-  },
-  {
-   "id": "cny-oka5",
-   "dest": "沖繩",
-   "from": "台北",
-   "airline": "樂桃航空",
-   "days": 5,
-   "go": {
-    "flight": "MM926",
-    "route": "桃園→那霸",
-    "dep": "15:20",
-    "arr": "17:50"
-   },
-   "back": {
-    "flight": "MM925",
-    "route": "那霸→桃園",
-    "dep": "13:35",
-    "arr": "14:20"
-   },
-   "baggage": "托運 20KG＋手提 7KG",
-   "fares": [
-    {
-     "date": "2027-02-06",
-     "price": 20900,
-     "seats": 4,
-     "waitlist": false,
-     "promo": true,
-     "cny": "oka5",
-     "pkg": 26500
     }
    ]
   },
@@ -342,7 +311,7 @@
     {
      "date": "2027-02-09",
      "price": 18900,
-     "seats": 5,
+     "seats": 3,
      "waitlist": false,
      "promo": true,
      "cny": "fuk5",
@@ -373,7 +342,7 @@
     {
      "date": "2027-02-07",
      "price": 21900,
-     "seats": 4,
+     "seats": 2,
      "waitlist": false,
      "promo": true,
      "cny": "fuk5",
@@ -502,13 +471,6 @@
    "days": 5,
    "date": "2027-02-09",
    "price": 16900
-  },
-  {
-   "id": "oka5",
-   "go": "MM926",
-   "days": 5,
-   "date": "2027-02-06",
-   "price": 20900
   },
   {
    "id": "oka5b",
